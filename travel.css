@@ -87,9 +87,23 @@ select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;b
 .pass .body p{margin-top:0}
 #net{max-width:580px;margin:0 auto 4px}
 @media(max-width:620px){#net{margin:0 20px 4px}}
-/* 첫 화면의 찾기와 카드 */
+/* 첫 화면: 보여 주는 카드가 얼굴이다 */
 .finder label{margin:0 0 12px}
 .hits{list-style:none;margin:0 0 16px;padding:0}
 .hits a{display:flex;align-items:center;min-height:48px;padding:8px 0;border-top:1px solid var(--line);color:var(--green);font-weight:600;text-decoration:none}
-.cards h2{margin:0 0 8px}
 .install{margin-top:28px}
+.brand img{vertical-align:-7px;margin-right:9px;border-radius:7px}
+.hero{font-size:clamp(2.3rem,10.5vw,3.2rem);line-height:1.08;letter-spacing:-.025em;margin:20px 0 10px}
+:lang(ja) .hero,:lang(zh) .hero{letter-spacing:0;font-size:clamp(2rem,9vw,2.8rem);line-height:1.2}
+.lead{text-wrap:balance;margin:0 0 22px;font-size:1.08rem;color:var(--soft)}
+.face{list-style:none;margin:0 0 32px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.face a{display:flex;flex-direction:column;justify-content:space-between;gap:18px;height:100%;min-height:148px;padding:18px 16px 16px;border-radius:16px;background:var(--green);color:#fff;text-decoration:none}
+.face b{font-size:clamp(1.3rem,6.2vw,1.7rem);line-height:1.3;word-break:keep-all}
+.face span{font-size:.95rem;line-height:1.35}
+.face .urgent{background:var(--red)}
+.finder label>span{font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+.passlink{background:var(--tint);color:var(--ink)}
+.passlink span{color:var(--soft)}
+.part{margin-top:40px}
+.line{margin-top:8px}
+:lang(ja) .lead,:lang(ja) .face span{word-break:auto-phrase}

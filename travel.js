@@ -249,10 +249,12 @@ function finder() {
   };
   i.oninput = draw; box.onsubmit = e => { e.preventDefault(); out.querySelector('a')?.focus(); }; box.append(l, out); return box;
 }
+// 첫 화면의 얼굴. 직원이 보게 될 한국어를 그대로 보여 주고, 누르면 카드를 만드는 곳으로 간다
+const FACE = [['eat/avoid', '알레르기가 있어요', 'c1'], ['move/taxi', '이곳으로 가 주세요', 'c2'], ['eat/order', '혼자 왔습니다', 'c3'], ['help/silent', '도와주세요', 'c4']];
 function cards() {
-  const box = el('section', 'box cards'), c = el('div', 'chips');
-  c.append(a('chip', '#eat/avoid', U('c1')), a('chip', '#move/taxi', U('c2')), a('chip', '#eat/order', U('c3')), a('chip', '#help/silent', U('c4')));
-  box.append(el('h2', null, U('cards')), c); return box;
+  const ul = el('ul', 'face');
+  ul.append(...FACE.map(([to, ko, k]) => { const li = el('li'), x = a(to === 'help/silent' ? 'urgent' : '', '#' + to), b = el('b', 'notranslate', ko); b.lang = 'ko'; b.translate = false; x.append(b); if (lang !== 'ko') x.append(el('span', null, U(k))); li.append(x); return li; }));
+  return ul;
 }
 // 설치 안내. 브라우저가 허락하면 단추로 바로 설치하고, 아니면 그 기기의 방법을 적는다. 이미 설치한 창에서는 보이지 않는다
 let asker = null;
@@ -276,7 +278,7 @@ function home() {
   if (stay.name || stay.addr) mine.append(el('p', 'small', U('mystay')), el('p', null, stay.name || stay.addr), naver('btn', stay.addr || stay.name, U('gostay')), action({ type: 'staysay' }));
   else mine.append(a('btn', '#stay/mine', U('addstay')));
   const pass = a('passlink', '#pass', ''); pass.append(el('b', null, U('passt')), el('span', null, U('passs')));
-  return [el('h1', null, U('title')), finder(), pass, cards(), line, el('h2', null, U('where')), TOOL.place(), mine, installer()];
+  return [el('h1', 'hero', U('hero')), el('p', 'lead', U('herosub')), cards(), finder(), pass, el('h2', 'part', U('trip')), line, TOOL.place(), mine, installer()];
 }
 // 막히는 순간 30가지. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다. id를 주면 그 답을 펼친다
 const passView = id => lazy(['pass'], (box, P) => {

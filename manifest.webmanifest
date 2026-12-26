@@ -2,7 +2,7 @@
  "id": "./",
  "name": "Korea Universe",
  "short_name": "Korea Universe",
- "description": "Free help for visitors to Korea: cards in Korean, taxis, payment and emergencies.",
+ "description": "Pick a card and show it in Korean. Food allergies, taxis, ordering and emergencies. Free, no sign-up.",
  "start_url": "index.html",
  "scope": "./",
  "display": "standalone",
