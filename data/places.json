@@ -1,0 +1,2663 @@
+{
+ "schema": 1,
+ "dataKind": "current",
+ "note": "2026-12-26에 공개 화면에서 확인한 자료. 실시간 정보가 아님",
+ "sources": {
+  "O01": {
+   "level": "operator",
+   "operator": {
+    "en": "The War Memorial of Korea",
+    "ko": "전쟁기념사업회",
+    "ja": "戦争記念館",
+    "zh": "战争纪念馆",
+    "tw": "戰爭紀念館"
+   },
+   "title": {
+    "en": "January 2027 opening hours",
+    "ko": "January 2027 Opening Hours(영어 공지)",
+    "ja": "2027年1月の開館案内",
+    "zh": "2027年1月开放时间",
+    "tw": "2027年1月開放時間"
+   },
+   "url": "https://www.warmemo.or.kr:8443/Eng/E40000/E40100/boardView?board_key=5701",
+   "lang": "en",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "Published 2026-12-22 / applies 2027-01",
+    "ko": "게시 2026-12-22 / 적용 2027-01",
+    "ja": "2026-12-22掲載 / 2027年1月に適用",
+    "zh": "2026-12-22发布 / 适用于2027年1月",
+    "tw": "2026-12-22發布 / 適用於2027年1月"
+   },
+   "summary": "휴관일: January 1 (Fri) New Year's Day, January 4·11·18·25 (Mon)",
+   "quote": "January 1 (Fri) New Year's Day"
+  },
+  "O19": {
+   "level": "operator",
+   "operator": {
+    "en": "The War Memorial of Korea",
+    "ko": "전쟁기념사업회",
+    "ja": "戦争記念館",
+    "zh": "战争纪念馆",
+    "tw": "戰爭紀念館"
+   },
+   "title": {
+    "en": "Visitor information",
+    "ko": "관람안내(한국어)",
+    "ja": "観覧案内",
+    "zh": "参观指南",
+    "tw": "參觀指南"
+   },
+   "url": "https://www.warmemo.or.kr:8443/Home/H10000/H10100/html",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "09:30~17:40, 입장 마감 17시. 매주 월요일, 월요일이 낀 연휴 다음 날, 1월 1일 휴관. 야외 전시의 휴관일 운영은 적혀 있지 않음",
+   "quote": "월요일이 포함된 연휴에는 연휴 다음날 휴관"
+  },
+  "O02": {
+   "level": "operator",
+   "operator": {
+    "en": "Seoul Hangang Headquarters",
+    "ko": "서울시 미래한강본부",
+    "ja": "ソウル市 未来漢江本部",
+    "zh": "首尔市未来汉江本部",
+    "tw": "首爾市未來漢江本部"
+   },
+   "title": {
+    "en": "Banpo Rainbow Fountain operation",
+    "ko": "반포 달빛무지개분수 안내(한국어)",
+    "ja": "盤浦大橋 月光虹の噴水の運営案内",
+    "zh": "盘浦月光彩虹喷泉运行信息",
+    "tw": "盤浦月光彩虹噴泉演出資訊"
+   },
+   "url": "https://hangang.seoul.go.kr/www/contents/856.do?mid=508",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "비수기 3월 15일~5월·10월 12:00, 19:30, 20:00, 20:30, 21:00(성수기 6~9월은 21:30 추가). 풍속 7m/s 이상, 강수 예보, 탁도 15NTU 이상이면 중지",
+   "quote": "3월 15일 ~ 10월"
+  },
+  "O03": {
+   "level": "public",
+   "operator": {
+    "en": "Jeju Tourism Organization",
+    "ko": "제주관광공사",
+    "ja": "済州観光公社",
+    "zh": "济州观光公社",
+    "tw": "濟州觀光公社"
+   },
+   "title": {
+    "en": "Manjanggul Cave (Visit Jeju)",
+    "ko": "만장굴(한국어)",
+    "ja": "万丈窟(Visit Jeju)",
+    "zh": "万丈窟(Visit Jeju)",
+    "tw": "萬丈窟(Visit Jeju)"
+   },
+   "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500182&menuId=DOM_000002016002000000",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "운영 09:00~18:00, 매표·입장 마감 17:00, 매월 첫 번째 수요일 휴무",
+   "quote": "매월 첫 번째 수요일 휴무"
+  },
+  "O04": {
+   "level": "operator",
+   "operator": {
+    "en": "Jeju World Heritage Office",
+    "ko": "제주도 세계유산본부",
+    "ja": "済州 世界遺産本部",
+    "zh": "济州世界遗产本部",
+    "tw": "濟州世界遺產本部"
+   },
+   "title": {
+    "en": "Manjanggul reopening notice",
+    "ko": "제주 세계유산본부 누리집",
+    "ja": "万丈窟の再開のお知らせ",
+    "zh": "万丈窟重新开放公告",
+    "tw": "萬丈窟重新開放公告"
+   },
+   "url": "https://www.jeju.go.kr/wnhcenter/index.htm",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "reopened applies 2026-05-30",
+    "ko": "재개방 적용 2026-05-30",
+    "ja": "2026-05-30から再開",
+    "zh": "2026-05-30起重新开放",
+    "tw": "2026-05-30起重新開放"
+   },
+   "summary": "만장굴 재개방 및 관람안내(26.5.30~). 관람시간 본문은 이 화면에서 확인하지 못함. 03 근거 P10",
+   "quote": "만장굴 재개방 및 관람안내"
+  },
+  "O05": {
+   "level": "operator",
+   "operator": {
+    "en": "Busan Tourism Organization",
+    "ko": "부산관광공사",
+    "ja": "釜山観光公社",
+    "zh": "釜山观光公社",
+    "tw": "釜山觀光公社"
+   },
+   "title": {
+    "en": "Taejongdae shuttle bus notice",
+    "ko": "태종대유원지 순환버스 안내(부산관광공사)",
+    "ja": "太宗台 循環バスのお知らせ",
+    "zh": "太宗台循环巴士公告",
+    "tw": "太宗台循環巴士公告"
+   },
+   "url": "https://bto.or.kr/kor/CMS/Contents/Contents.do?mCode=MN030",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "다누비열차는 안전점검으로 운행하지 않음. 무료 순환버스 운행, 매주 월·화 휴무(연휴 기간 변경 가능), 기상 악화 시 중단. 매표소에서 회차별 무료 승차권을 받아 탑승(선착순 마감)",
+   "quote": "다누비열차는 현재 안전점검으로 운행하지 않습니다"
+  },
+  "O06": {
+   "level": "operator",
+   "operator": {
+    "en": "Busan Infrastructure Corporation",
+    "ko": "부산시설공단",
+    "ja": "釜山施設公団",
+    "zh": "釜山设施公团",
+    "tw": "釜山設施公團"
+   },
+   "title": {
+    "en": "Taejongdae shuttle bus timetable",
+    "ko": "태종대유원지 순환버스 운행 안내(부산시설공단)",
+    "ja": "太宗台 循環バスの時刻表",
+    "zh": "太宗台循环巴士时刻表",
+    "tw": "太宗台循環巴士時刻表"
+   },
+   "url": "https://www.bisco.or.kr/taejongdae/sub/sub04/sub04_1/?bcIdx=152&MODE=V&bidx=63212",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T21:30",
+   "period": {
+    "en": "Published 2026-09-09",
+    "ko": "게시 2026-09-09",
+    "ja": "2026-09-09掲載",
+    "zh": "2026-09-09发布",
+    "tw": "2026-09-09發布"
+   },
+   "summary": "순환버스 수~일 09:30~17:30, 월·화 휴무. 03 근거 P15"
+  },
+  "O08": {
+   "level": "operator",
+   "operator": {
+    "en": "Royal Palaces and Tombs Center",
+    "ko": "궁능유적본부",
+    "ja": "宮陵遺跡本部",
+    "zh": "宫陵遗迹本部",
+    "tw": "宮陵遺跡本部"
+   },
+   "title": {
+    "en": "Palace notice board search",
+    "ko": "궁능유적본부 공지 검색",
+    "ja": "宮陵遺跡本部のお知らせ検索",
+    "zh": "宫陵遗迹本部公告搜索",
+    "tw": "宮陵遺跡本部公告搜尋"
+   },
+   "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schBcid=notice01&schStr=%EC%88%98%EB%AC%B8%EC%9E%A5",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "2027년 1월 경복궁 운영·교대의식 일정이나 변경 공지를 찾지 못함"
+  },
+  "O09": {
+   "level": "operator",
+   "operator": {
+    "en": "Mangwon Market",
+    "ko": "망원시장",
+    "ja": "望遠市場",
+    "zh": "望远市场",
+    "tw": "望遠市場"
+   },
+   "title": {
+    "en": "Mangwon Market website",
+    "ko": "망원시장 누리집",
+    "ja": "望遠市場の公式サイト",
+    "zh": "望远市场网站",
+    "tw": "望遠市場網站"
+   },
+   "url": "http://www.mangwonmarket.com/",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "첫 화면에서 시장·점포별 운영시간과 휴무 문구를 찾지 못함"
+  },
+  "O10": {
+   "level": "operator",
+   "operator": {
+    "en": "Starfield COEX Mall",
+    "ko": "스타필드 코엑스몰",
+    "ja": "スターフィールドCOEXモール",
+    "zh": "星空COEX购物中心",
+    "tw": "星空COEX購物中心"
+   },
+   "title": {
+    "en": "Starfield Library",
+    "ko": "별마당도서관 소개",
+    "ja": "ピョルマダン図書館の紹介",
+    "zh": "星空图书馆介绍",
+    "tw": "星空圖書館介紹"
+   },
+   "url": "https://www.starfield.co.kr/coexmall/starfieldLibrary/library.do",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "운영시간 10:30~22:00. 1월 1일 휴관이나 행사 이용 제한 문구를 찾지 못함"
+  },
+  "O11": {
+   "level": "operator",
+   "operator": {
+    "en": "Starfield COEX Mall",
+    "ko": "스타필드 코엑스몰",
+    "ja": "スターフィールドCOEXモール",
+    "zh": "星空COEX购物中心",
+    "tw": "星空COEX購物中心"
+   },
+   "title": {
+    "en": "COEX Mall notices",
+    "ko": "스타필드 코엑스몰 공지사항",
+    "ja": "COEXモールのお知らせ",
+    "zh": "COEX购物中心公告",
+    "tw": "COEX購物中心公告"
+   },
+   "url": "https://www.starfield.co.kr/coexmall/service/notice.do",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "도서관 휴관·대관 공지가 보이지 않음. 03 근거 P24"
+  },
+  "O12": {
+   "level": "public",
+   "operator": {
+    "en": "Jeju Tourism Organization",
+    "ko": "제주관광공사",
+    "ja": "済州観光公社",
+    "zh": "济州观光公社",
+    "tw": "濟州觀光公社"
+   },
+   "title": {
+    "en": "Yongmeori Coast (Visit Jeju)",
+    "ko": "Yongmeori Coast(영어)",
+    "ja": "龍頭海岸(Visit Jeju)",
+    "zh": "龙头海岸(Visit Jeju)",
+    "tw": "龍頭海岸(Visit Jeju)"
+   },
+   "url": "https://www.visitjeju.net/en/detail/view?contentsid=CONT_000000000500471",
+   "lang": "en",
+   "checkedAt": "2026-12-26T22:08",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "악천후·만조·강한 파도 때 접근 제한. 당일 관람 시간은 서귀포시 공영관광지 인스타그램에 게시(@6sot_official)"
+  },
+  "O13": {
+   "level": "operator",
+   "operator": {
+    "en": "Bosu-dong Book Street",
+    "ko": "보수동책방골목",
+    "ja": "宝水洞 本屋通り",
+    "zh": "宝水洞书店街",
+    "tw": "寶水洞書店街"
+   },
+   "title": {
+    "en": "Bosu-dong Book Street website",
+    "ko": "보수동책방골목 누리집",
+    "ja": "宝水洞 本屋通りの公式サイト",
+    "zh": "宝水洞书店街网站",
+    "tw": "寶水洞書店街網站"
+   },
+   "url": "http://bosubook.com/main",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "골목 전체의 현재 운영시간·휴무 안내를 찾지 못함(이용자 글과 화면에 보이지 않는 옛 문구는 근거로 쓰지 않음)"
+  },
+  "O14": {
+   "level": "operator",
+   "operator": {
+    "en": "Gyeongju Jungang Market merchants",
+    "ko": "경주중앙시장 상인회",
+    "ja": "慶州中央市場 商人会",
+    "zh": "庆州中央市场商人会",
+    "tw": "慶州中央市場商人會"
+   },
+   "title": {
+    "en": "Night market suspension notice",
+    "ko": "북편 아케이드 공사로 인한 야시장운영중단 안내(상인회)",
+    "ja": "夜市の休止のお知らせ",
+    "zh": "夜市暂停营业公告",
+    "tw": "夜市暫停營業公告"
+   },
+   "url": "http://www.gjcentermarket.com/?m=bbs&bid=event&uid=439",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "Published 2026-11-27 / applies 2026-11-23 onward",
+    "ko": "게시 2026-11-27 / 적용 2026-11-23부터",
+    "ja": "2026-11-27掲載 / 2026-11-23から適用",
+    "zh": "2026-11-27发布 / 2026-11-23起适用",
+    "tw": "2026-11-27發布 / 2026-11-23起適用"
+   },
+   "summary": "공사 기간 중 야시장 운영 중단. 재개일은 글에 없음"
+  },
+  "O15": {
+   "level": "public",
+   "operator": {
+    "en": "Gyeongju City",
+    "ko": "경주시",
+    "ja": "慶州市",
+    "zh": "庆州市",
+    "tw": "慶州市"
+   },
+   "title": {
+    "en": "Night market information",
+    "ko": "야시장 안내",
+    "ja": "夜市の案内",
+    "zh": "夜市信息",
+    "tw": "夜市資訊"
+   },
+   "url": "https://gyeongju.go.kr/tour/page.do?mnu_uid=4826&",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T21:30",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "동절기(12월 하순~2월 말) 금·토, 하절기(3월~12월 중순) 매일(1·15일 휴무), 18~23시. 상황에 따라 유동적. 상인회의 수~일 안내와 다름. 03 근거 P32"
+  },
+  "O17": {
+   "level": "operator",
+   "operator": {
+    "en": "Royal Palaces and Tombs Center",
+    "ko": "궁능유적본부",
+    "ja": "宮陵遺跡本部",
+    "zh": "宫陵遗迹本部",
+    "tw": "宮陵遺跡本部"
+   },
+   "title": {
+    "en": "Guard ceremony notice (Sept 2024)",
+    "ko": "2024년 9월 수문장 교대의식 행사 안내",
+    "ja": "守門将交代儀式のお知らせ(2024年9月)",
+    "zh": "守门将换岗仪式公告(2024年9月)",
+    "tw": "守門將換崗儀式公告(2024年9月)"
+   },
+   "url": "https://royal.khs.go.kr/ROYAL/contents/R403000000.do?schM=view&schBcid=notice01&id=20240828144135106092",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T21:30",
+   "period": {
+    "en": "Published 2024-08-28 / applies 2024-09",
+    "ko": "게시 2024-08-28 / 적용 2024-09",
+    "ja": "2024-08-28掲載 / 2024年9月に適用",
+    "zh": "2024-08-28发布 / 适用于2024年9月",
+    "tw": "2024-08-28發布 / 適用於2024年9月"
+   },
+   "summary": "우천·폭염 등 기상 상황에 따라 취소될 수 있음. 03 근거 P36"
+  },
+  "O18": {
+   "level": "public",
+   "operator": {
+    "en": "Seoul Metropolitan Government",
+    "ko": "서울시(비짓서울)",
+    "ja": "ソウル市(Visit Seoul)",
+    "zh": "首尔市(Visit Seoul)",
+    "tw": "首爾市(Visit Seoul)"
+   },
+   "title": {
+    "en": "Changing of the Royal Guard (Visit Seoul)",
+    "ko": "Changing of the Royal Guard(영어)",
+    "ja": "守門将交代儀式(Visit Seoul)",
+    "zh": "守门将换岗仪式(Visit Seoul)",
+    "tw": "守門將換崗儀式(Visit Seoul)"
+   },
+   "url": "https://english.visitseoul.net/events/Changing-of-the-Royal-Guard-at-Gyeongbokgung-Palace-en/ENP008256",
+   "lang": "en",
+   "checkedAt": "2026-12-26T21:30",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "10:00·14:00. 폭우·폭설 때 취소될 수 있음. 03 근거 P39. 화요일 휴무(Closed Tuesdays)"
+  },
+  "X01": {
+   "level": "reference",
+   "operator": {
+    "en": "News media",
+    "ko": "언론사",
+    "ja": "報道機関",
+    "zh": "新闻媒体",
+    "tw": "新聞媒體"
+   },
+   "title": {
+    "en": "2026 New Year road closure report",
+    "ko": "기장군, 해동용궁사 해안로 일부 통제",
+    "ja": "2026年元日の道路規制の報道",
+    "zh": "2026年元旦道路管制报道",
+    "tw": "2026年元旦道路管制報導"
+   },
+   "url": "https://localsegye.co.kr/news/view/1065577173129301",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T21:51",
+   "period": {
+    "en": "applies 2026-01-01 (previous year)",
+    "ko": "적용 2026-01-01(전년도)",
+    "ja": "2026-01-01に適用(前年)",
+    "zh": "适用于2026-01-01(上一年)",
+    "tw": "適用於2026-01-01(上一年)"
+   },
+   "summary": "2026-01-01 05~09시 방생터~국립수산과학원 옹벽 약 600m 통제. 2027년 계획이 아님"
+  },
+  "X03": {
+   "level": "reference",
+   "operator": {
+    "en": "Tourism information site",
+    "ko": "관광 정보 사이트",
+    "ja": "観光情報サイト",
+    "zh": "旅游信息网站",
+    "tw": "旅遊資訊網站"
+   },
+   "title": {
+    "en": "Bosu-dong Book Street",
+    "ko": "宝水洞书店街",
+    "ja": "宝水洞 本屋通り",
+    "zh": "宝水洞书店街",
+    "tw": "寶水洞書店街"
+   },
+   "url": "https://info.koreacharts.com/tour/zh-cn/2367012/contents.html",
+   "lang": "zh",
+   "checkedAt": "2026-12-26T21:30",
+   "period": {
+    "en": "No date shown (current page)",
+    "ko": "게시일 표시 없음(현재 화면)",
+    "ja": "掲載日の表示なし(現在の画面)",
+    "zh": "未显示发布日期(当前页面)",
+    "tw": "未顯示發布日期(目前頁面)"
+   },
+   "summary": "문화관 10:00~18:00, 월요일 휴관, 점포마다 다름. 03 근거 P29"
+  },
+  "N01": {
+   "level": "operator",
+   "operator": {
+    "en": "Royal Palaces and Tombs Center",
+    "ko": "궁능유적본부",
+    "ja": "宮陵遺跡本部",
+    "zh": "宫陵遗迹本部",
+    "tw": "宮陵遺跡本部"
+   },
+   "title": {
+    "en": "Palace hours by month",
+    "ko": "관람시간 안내(경복궁)",
+    "ja": "月別の観覧時間(景福宮)",
+    "zh": "各月参观时间(景福宫)",
+    "tw": "各月參觀時間(景福宮)"
+   },
+   "url": "https://royal.khs.go.kr/ROYAL/contents/R702000000.do?schGroupCode=gbg",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "경복궁 1~2월·11~12월 09:00~17:00(입장마감 16:00), 화요일 휴궁. 휴궁일이 공휴일·대체공휴일이면 열고 다음 첫 비공휴일에 휴궁",
+   "quote": "1월~2월, 11월~12월 09:00~17:00 (입장마감 16:00)"
+  },
+  "N02": {
+   "level": "operator",
+   "operator": {
+    "en": "Korea Heritage Service",
+    "ko": "국가유산청",
+    "ja": "国家遺産庁",
+    "zh": "国家遗产厅",
+    "tw": "國家遺產廳"
+   },
+   "title": {
+    "en": "Gyeongbokgung hours and closing days",
+    "ko": "경복궁 시간 및 요금",
+    "ja": "景福宮の時間と休館日",
+    "zh": "景福宫开放时间与闭馆日",
+    "tw": "景福宮開放時間與閉館日"
+   },
+   "url": "https://www.khs.go.kr/html/HtmlPage.do?pg=%2Fwatch_info%2FpalacesRoyalGuide.jsp&mn=NS_01_25",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "1~2월 09:00~17:00(입장마감 16:00). 기관 사정에 따라 관람시간 단축 및 조정이 있을 수 있음",
+   "quote": "기관 사정에 따라 관람시간 단축 및 조정이 있을 수 있습니다"
+  },
+  "N03": {
+   "level": "operator",
+   "operator": {
+    "en": "Royal Palaces and Tombs Center",
+    "ko": "궁능유적본부",
+    "ja": "宮陵遺跡本部",
+    "zh": "宫陵遗迹本部",
+    "tw": "宮陵遺跡本部"
+   },
+   "title": {
+    "en": "Changing of the guard (event page)",
+    "ko": "수문장 교대의식 행사 안내",
+    "ja": "守門将交代儀式(行事ページ)",
+    "zh": "守门将换岗仪式(活动页面)",
+    "tw": "守門將換崗儀式(活動頁面)"
+   },
+   "url": "https://royal.khs.go.kr/ROYAL/contents/R201000000.do?act=view&ceIdx=202401240062",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "1월 1일 ~ 12월 31일(연도 표시 없음)",
+    "ko": "1월 1일 ~ 12월 31일(연도 표시 없음)",
+    "ja": "1月1日〜12月31日(年の表示なし)",
+    "zh": "1月1日至12月31日(未注明年份)",
+    "tw": "1月1日至12月31日(未註明年份)"
+   },
+   "summary": "10:00·14:00, 20분. 매주 화요일 및 휴궁일 제외",
+   "quote": "매주 화요일 및 휴궁일 제외"
+  },
+  "N04": {
+   "level": "operator",
+   "operator": {
+    "en": "Korea Heritage Agency",
+    "ko": "국가유산진흥원",
+    "ja": "国家遺産振興院",
+    "zh": "国家遗产振兴院",
+    "tw": "國家遺產振興院"
+   },
+   "title": {
+    "en": "Changing of the guard programme",
+    "ko": "수문장 교대의식 프로그램 안내",
+    "ja": "守門将交代儀式のプログラム",
+    "zh": "守门将换岗仪式节目介绍",
+    "tw": "守門將換崗儀式節目介紹"
+   },
+   "url": "https://www.kh.or.kr/cms/content/view/221",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "수문장 교대의식 10:00, 14:00(소요시간 20분)",
+   "quote": "10:00, 14:00(소요시간 20분)"
+  },
+  "N05": {
+   "level": "operator",
+   "operator": {
+    "en": "Busan Infrastructure Corporation",
+    "ko": "부산시설공단",
+    "ja": "釜山施設公団",
+    "zh": "釜山设施公团",
+    "tw": "釜山設施公團"
+   },
+   "title": {
+    "en": "Taejongdae opening hours",
+    "ko": "태종대유원지 개방시간",
+    "ja": "太宗台の開放時間",
+    "zh": "太宗台开放时间",
+    "tw": "太宗台開放時間"
+   },
+   "url": "https://www.bisco.or.kr/taejongdae/sub/sub01/sub01_4/",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "2000년 3월 이용시간 조정(현재 화면)",
+    "ko": "2000년 3월 이용시간 조정(현재 화면)",
+    "ja": "2000年3月に利用時間を変更(現在の画面)",
+    "zh": "2000年3月调整开放时间(当前页面)",
+    "tw": "2000年3月調整開放時間(目前頁面)"
+   },
+   "summary": "입장 3~10월 04:00, 11~2월 05:00. 퇴장 24:00. 해안가는 20:00경 이후 민간인 출입 통제",
+   "quote": "동절기 11~2월(05:00)"
+  },
+  "N06": {
+   "level": "operator",
+   "operator": {
+    "en": "Jeju World Heritage Office",
+    "ko": "제주도 세계유산본부",
+    "ja": "済州 世界遺産本部",
+    "zh": "济州世界遗产本部",
+    "tw": "濟州世界遺產本部"
+   },
+   "title": {
+    "en": "Manjanggul reopening hours (image notice)",
+    "ko": "만장굴 재개방 및 관람안내(그림 공지)",
+    "ja": "万丈窟の再開後の時間(画像のお知らせ)",
+    "zh": "万丈窟重新开放后的时间(图片公告)",
+    "tw": "萬丈窟重新開放後的時間(圖片公告)"
+   },
+   "url": "https://www.jeju.go.kr/wnhcenter/news/notice.htm?act=view&seq=2019357",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:37",
+   "period": {
+    "en": "2026-05-30 reopened",
+    "ko": "2026-05-30 재개방",
+    "ja": "2026-05-30に再開",
+    "zh": "2026-05-30重新开放",
+    "tw": "2026-05-30重新開放"
+   },
+   "summary": "그림 원문: 매표시간 9시부터 17시까지, 관람시간 9시부터 18시까지"
+  },
+  "N07": {
+   "level": "operator",
+   "operator": {
+    "en": "Jeju World Heritage Office",
+    "ko": "제주도 세계유산본부",
+    "ja": "済州 世界遺産本部",
+    "zh": "济州世界遗产本部",
+    "tw": "濟州世界遺產本部"
+   },
+   "title": {
+    "en": "Manjanggul visitor guide",
+    "ko": "만장굴 탐방안내",
+    "ja": "万丈窟の見学案内",
+    "zh": "万丈窟参观指南",
+    "tw": "萬丈窟參觀指南"
+   },
+   "url": "https://www.jeju.go.kr/jejuwnh/heritage/lavatube/manjanggul.htm",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:37",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "휴관일: 매달 첫 번째 수요일",
+   "quote": "매달 첫 번째 수요일"
+  },
+  "N08": {
+   "level": "public",
+   "operator": {
+    "en": "Jeju Tourism Organization",
+    "ko": "제주관광공사",
+    "ja": "済州観光公社",
+    "zh": "济州观光公社",
+    "tw": "濟州觀光公社"
+   },
+   "title": {
+    "en": "Yongmeori Coast (Visit Jeju, Korean)",
+    "ko": "용머리해안(비짓제주 한국어)",
+    "ja": "龍頭海岸(Visit Jeju韓国語版)",
+    "zh": "龙头海岸(Visit Jeju韩语版)",
+    "tw": "龍頭海岸(Visit Jeju韓語版)"
+   },
+   "url": "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500471&menuId=DOM_000001718002000000",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "기본 관람시간 09:00~17:00, 입장 마감 16:30, 정기휴무 없음. 만조·파도·기상에 따라 변경 또는 전면 통제",
+   "quote": "입장 마감 16:30"
+  },
+  "N09": {
+   "level": "operator",
+   "operator": {
+    "en": "Busan Jung-gu Office",
+    "ko": "부산 중구청",
+    "ja": "釜山 中区庁",
+    "zh": "釜山中区厅",
+    "tw": "釜山中區廳"
+   },
+   "title": {
+    "en": "Bosu-dong Book Street Culture Hall",
+    "ko": "보수동책방골목문화관",
+    "ja": "宝水洞 本屋通り文化館",
+    "zh": "宝水洞书店街文化馆",
+    "tw": "寶水洞書店街文化館"
+   },
+   "url": "https://www.bsjunggu.go.kr/tour/index.junggu?menuCd=DOM_000000208005000000",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "화~일 10:00~18:00. 휴관일 1월 1일, 월요일, 설날과 추석 연휴",
+   "quote": "휴관일 : 1월1일, 월요일, 설날과 추석 연휴"
+  },
+  "N10": {
+   "level": "public",
+   "operator": {
+    "en": "Visit Busan",
+    "ko": "비짓부산",
+    "ja": "Visit Busan",
+    "zh": "Visit Busan",
+    "tw": "Visit Busan"
+   },
+   "title": {
+    "en": "Haedong Yonggungsa (Visit Busan)",
+    "ko": "해동용궁사(비짓부산)",
+    "ja": "海東龍宮寺(Visit Busan)",
+    "zh": "海东龙宫寺(Visit Busan)",
+    "tw": "海東龍宮寺(Visit Busan)"
+   },
+   "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000201001001000&uc_seq=261&lang_cd=ko",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "매일 04:30~19:20, 입장 18:50까지",
+   "quote": "04:30 ~ 19:20"
+  },
+  "N11": {
+   "level": "reference",
+   "operator": {
+    "en": "Seoul citizen reporter article",
+    "ko": "서울시 시민기자",
+    "ja": "ソウル市 市民記者の記事",
+    "zh": "首尔市市民记者报道",
+    "tw": "首爾市市民記者報導"
+   },
+   "title": {
+    "en": "Mangwon Market article (March 2024)",
+    "ko": "망원시장 기사",
+    "ja": "望遠市場の記事(2024年3月)",
+    "zh": "望远市场报道(2024年3月)",
+    "tw": "望遠市場報導(2024年3月)"
+   },
+   "url": "https://mediahub.seoul.go.kr/archives/2010536",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:36",
+   "period": {
+    "en": "2024-03-15 Published",
+    "ko": "2024-03-15 게시",
+    "ja": "2024-03-15掲載",
+    "zh": "2024-03-15发布",
+    "tw": "2024-03-15發布"
+   },
+   "summary": "10:00~20:00, 연중무휴. 휴일과 영업시간은 개별 점포로 문의",
+   "quote": "휴일과 영업시간은 개별 점포로 문의 요망"
+  },
+  "N12": {
+   "level": "public",
+   "operator": {
+    "en": "Gyeongju smart tourism site",
+    "ko": "경주 스마트관광",
+    "ja": "慶州スマート観光サイト",
+    "zh": "庆州智慧旅游网站",
+    "tw": "慶州智慧旅遊網站"
+   },
+   "title": {
+    "en": "Jungang Market (Gyeongju tourism)",
+    "ko": "중앙시장",
+    "ja": "中央市場(慶州観光)",
+    "zh": "中央市场(庆州旅游)",
+    "tw": "中央市場(慶州旅遊)"
+   },
+   "url": "https://gjsmarttour.kr/tour/ins.nm?menuCd=&shopId=SHOP000000000200",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:38",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "08:00~20:00, 매월 1일·15일 휴무, 상점별 상이. 같은 화면의 다른 칸은 연중무휴로 표시",
+   "quote": "매월 1일, 15일"
+  },
+  "N13": {
+   "level": "operator",
+   "operator": {
+    "en": "The War Memorial of Korea",
+    "ko": "전쟁기념사업회",
+    "ja": "戦争記念館",
+    "zh": "战争纪念馆",
+    "tw": "戰爭紀念館"
+   },
+   "title": {
+    "en": "Visitor questions and answers",
+    "ko": "자주하는 질문",
+    "ja": "よくある質問",
+    "zh": "常见问题",
+    "tw": "常見問題"
+   },
+   "url": "https://www.warmemo.or.kr:8443/Home/H40000/H40500/H40501/boardList",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "야외전시장은 일출부터 일몰까지 관람 가능. 휴관일의 야외 개방 여부는 적혀 있지 않음",
+   "quote": "일출부터 일몰시간 관람 가능"
+  },
+  "N14": {
+   "level": "operator",
+   "operator": {
+    "en": "Haedong Yonggungsa Temple",
+    "ko": "해동용궁사",
+    "ja": "海東龍宮寺",
+    "zh": "海东龙宫寺",
+    "tw": "海東龍宮寺"
+   },
+   "title": {
+    "en": "Visitor guide",
+    "ko": "참배안내",
+    "ja": "参拝案内",
+    "zh": "参拜指南",
+    "tw": "參拜指南"
+   },
+   "url": "http://yongkungsa.or.kr/bbs/content.php?co_id=8010",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "연중무휴, 365일 참배 가능. 입장 새벽 4시 30분, 퇴장 오후 8시 30분",
+   "quote": "연중무휴, 365일 참배가능"
+  },
+  "N15": {
+   "level": "operator",
+   "operator": {
+    "en": "Haedong Yonggungsa Temple",
+    "ko": "해동용궁사",
+    "ja": "海東龍宮寺",
+    "zh": "海东龙宫寺",
+    "tw": "海東龍宮寺"
+   },
+   "title": {
+    "en": "Opening and closing times (image notice)",
+    "ko": "해동용궁사 입출입시간(그림 공지)",
+    "ja": "開門・閉門時間(画像のお知らせ)",
+    "zh": "开门与关门时间(图片公告)",
+    "tw": "開門與關門時間(圖片公告)"
+   },
+   "url": "http://yongkungsa.or.kr/bbs/board.php?bo_table=5010&wr_id=432",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "2023-07-10 Published, 공지 고정",
+    "ko": "2023-07-10 게시, 공지 고정",
+    "ja": "2023-07-10掲載、固定のお知らせ",
+    "zh": "2023-07-10发布,置顶公告",
+    "tw": "2023-07-10發布,置頂公告"
+   },
+   "summary": "그림 원문: 문 여는 시간 오전 04:30, 문 닫는 시간 오후 20:30"
+  },
+  "N16": {
+   "level": "operator",
+   "operator": {
+    "en": "Gyeongju Jungang Market merchants",
+    "ko": "경주중앙시장 상인회",
+    "ja": "慶州中央市場 商人会",
+    "zh": "庆州中央市场商人会",
+    "tw": "慶州中央市場商人會"
+   },
+   "title": {
+    "en": "Market guide",
+    "ko": "시장 이용안내",
+    "ja": "市場の利用案内",
+    "zh": "市场使用指南",
+    "tw": "市場使用指南"
+   },
+   "url": "http://www.gjcentermarket.com/?c=1/12",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "휴무일 매월 1일, 15일 휴무. 운영시간은 적혀 있지 않음",
+   "quote": "매월 1일, 15일 휴무"
+  },
+  "N17": {
+   "level": "operator",
+   "operator": {
+    "en": "The War Memorial of Korea",
+    "ko": "전쟁기념사업회",
+    "ja": "戦争記念館",
+    "zh": "战争纪念馆",
+    "tw": "戰爭紀念館"
+   },
+   "title": {
+    "en": "January 2027 opening notice (Korean)",
+    "ko": "2027년 1월 개관안내(한국어)",
+    "ja": "2027年1月の開館案内(韓国語)",
+    "zh": "2027年1月开放公告(韩语)",
+    "tw": "2027年1月開放公告(韓語)"
+   },
+   "url": "https://www.warmemo.or.kr:8443/Home/H40000/H40200/H40201/boardView?board_key=5700",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:49",
+   "period": {
+    "en": "2026-12-22 Published / 2027-01 applies",
+    "ko": "2026-12-22 게시 / 2027-01 적용",
+    "ja": "2026-12-22掲載 / 2027年1月に適用",
+    "zh": "2026-12-22发布 / 适用于2027年1月",
+    "tw": "2026-12-22發布 / 適用於2027年1月"
+   },
+   "summary": "대상: 본관, 어린이박물관, 6·25전쟁 아카이브센터. 휴관일 1/1, 1/4, 1/11, 1/18, 1/25. 야외 전시장은 언급 없음",
+   "quote": "전쟁기념관 본관, 어린이박물관, 6·25전쟁 아카이브센터"
+  },
+  "V12": {
+   "level": "public",
+   "operator": {
+    "en": "Korea Tourism Organization",
+    "ko": "한국관광공사",
+    "ja": "韓国観光公社",
+    "zh": "韩国观光公社",
+    "tw": "韓國觀光公社"
+   },
+   "title": {
+    "en": "Yongmeori Coast (VisitKorea)",
+    "ko": "용머리해안(비짓코리아)",
+    "ja": "龍頭海岸(VisitKorea)",
+    "zh": "龙头海岸(VisitKorea)",
+    "tw": "龍頭海岸(VisitKorea)"
+   },
+   "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=110115",
+   "lang": "es",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "09:00-17:00, 입장 마감 16:30, Abre todo el año. 물때·파도 통제 문구 없음"
+  },
+  "V14": {
+   "level": "public",
+   "operator": {
+    "en": "Korea Tourism Organization",
+    "ko": "한국관광공사",
+    "ja": "韓国観光公社",
+    "zh": "韩国观光公社",
+    "tw": "韓國觀光公社"
+   },
+   "title": {
+    "en": "Gyeongju Jungang Market (VisitKorea)",
+    "ko": "경주 중앙시장(비짓코리아)",
+    "ja": "慶州中央市場(VisitKorea)",
+    "zh": "庆州中央市场(VisitKorea)",
+    "tw": "慶州中央市場(VisitKorea)"
+   },
+   "url": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=71439",
+   "lang": "es",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "시장 05:00-22:30, 매월 1일·15일 휴무. 야시장과 공사 중단 문구 없음"
+  },
+  "V05": {
+   "level": "public",
+   "operator": {
+    "en": "Korea Tourism Organization",
+    "ko": "한국관광공사",
+    "ja": "韓国観光公社",
+    "zh": "韩国观光公社",
+    "tw": "韓國觀光公社"
+   },
+   "title": {
+    "en": "Taejongdae (VisitKorea)",
+    "ko": "태종대(비짓코리아)",
+    "ja": "太宗台(VisitKorea)",
+    "zh": "太宗台(VisitKorea)",
+    "tw": "太宗台(VisitKorea)"
+   },
+   "url": "https://big5chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=92783",
+   "lang": "zh",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "공원 04:00~24:00. 시설 목록에 DANUBI遊園列車. 운행 중단·대체 버스 없음"
+  },
+  "G09": {
+   "level": "reference",
+   "operator": {
+    "en": "Google Maps",
+    "ko": "구글 지도",
+    "ja": "Googleマップ",
+    "zh": "谷歌地图",
+    "tw": "Google地圖"
+   },
+   "title": {
+    "en": "Hoonhoon Hotteok (Google Maps)",
+    "ko": "훈훈호떡(구글 지도)",
+    "ja": "フンフンホットク(Googleマップ)",
+    "zh": "薰薰糖饼(谷歌地图)",
+    "tw": "薰薰糖餅(Google地圖)"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=%ED%9B%88%ED%9B%88%ED%98%B8%EB%96%A1&hl=zh-CN",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "HoonHoon Hotteok 월요일 休息, 나머지 11:00~20:30. 1월 1일 营业时间可能不同"
+  },
+  "M12": {
+   "level": "reference",
+   "operator": {
+    "en": "KakaoMap",
+    "ko": "카카오맵",
+    "ja": "カカオマップ",
+    "zh": "Kakao地图",
+    "tw": "Kakao地圖"
+   },
+   "title": {
+    "en": "Hoonhoon Hotteok (KakaoMap)",
+    "ko": "훈훈호떡(카카오맵)",
+    "ja": "フンフンホットク(カカオマップ)",
+    "zh": "薰薰糖饼(Kakao地图)",
+    "tw": "薰薰糖餅(Kakao地圖)"
+   },
+   "url": "https://map.kakao.com/place/1110876391",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "12/28(월) 휴무일, 나머지 11:30~20:30(1/1 포함)"
+  },
+  "G08": {
+   "level": "reference",
+   "operator": {
+    "en": "Google Maps",
+    "ko": "구글 지도",
+    "ja": "Googleマップ",
+    "zh": "谷歌地图",
+    "tw": "Google地圖"
+   },
+   "title": {
+    "en": "Mangwon Market (Google Maps)",
+    "ko": "망원시장(구글 지도)",
+    "ja": "望遠市場(Googleマップ)",
+    "zh": "望远市场(谷歌地图)",
+    "tw": "望遠市場(Google地圖)"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Mangwon%20Market%2027%20Poeun-ro%206-gil&hl=zh-CN",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "시장 매일 09:00~21:00. 1월 1일 营业时间可能不同. 점포별 시간 없음"
+  },
+  "V08": {
+   "level": "public",
+   "operator": {
+    "en": "Korea Tourism Organization",
+    "ko": "한국관광공사",
+    "ja": "韓国観光公社",
+    "zh": "韩国观光公社",
+    "tw": "韓國觀光公社"
+   },
+   "title": {
+    "en": "Mangwon Market (VisitKorea)",
+    "ko": "망원시장(비짓코리아)",
+    "ja": "望遠市場(VisitKorea)",
+    "zh": "望远市场(VisitKorea)",
+    "tw": "望遠市場(VisitKorea)"
+   },
+   "url": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=64596",
+   "lang": "zh",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "10:00~22:00, 점포마다 운영시간과 휴무가 다름. 점포별 시간은 없음"
+  },
+  "G07": {
+   "level": "reference",
+   "operator": {
+    "en": "Google Maps",
+    "ko": "구글 지도",
+    "ja": "Googleマップ",
+    "zh": "谷歌地图",
+    "tw": "Google地圖"
+   },
+   "title": {
+    "en": "Gyeongbokgung (Google Maps)",
+    "ko": "경복궁(구글 지도)",
+    "ja": "景福宮(Googleマップ)",
+    "zh": "景福宫(谷歌地图)",
+    "tw": "景福宮(Google地圖)"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=%E6%99%AF%E7%A6%8F%E5%AE%AB&hl=zh-CN",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "화요일 休息. 나머지 09:00~18:00. 1월 1일 09:00~18:00, 营业时间可能不同"
+  },
+  "V07": {
+   "level": "public",
+   "operator": {
+    "en": "Korea Tourism Organization",
+    "ko": "한국관광공사",
+    "ja": "韓国観光公社",
+    "zh": "韩国观光公社",
+    "tw": "韓國觀光公社"
+   },
+   "title": {
+    "en": "Gyeongbokgung (VisitKorea)",
+    "ko": "경복궁(비짓코리아)",
+    "ja": "景福宮(VisitKorea)",
+    "zh": "景福宫(VisitKorea)",
+    "tw": "景福宮(VisitKorea)"
+   },
+   "url": "https://chinese.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=110766",
+   "lang": "zh",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "1~2월·11~12월 09:00~17:00, 매주 화요일 휴무. 지난 \"3月21日(六) 临时休息\" 문구가 연도 없이 남아 있음. 교대의식 10:00·14:00"
+  },
+  "P14": {
+   "level": "operator",
+   "operator": {
+    "en": "Busan Tourism Organization",
+    "ko": "부산관광공사",
+    "ja": "釜山観光公社",
+    "zh": "釜山观光公社",
+    "tw": "釜山觀光公社"
+   },
+   "title": {
+    "en": "Danubi train suspension notice",
+    "ko": "다누비열차 운행중단 안내",
+    "ja": "タヌビ列車の運休のお知らせ",
+    "zh": "Danubi列车停运公告",
+    "tw": "Danubi列車停駛公告"
+   },
+   "url": "https://bta.or.kr/noticeDetail?page=76&st=&keyword=&no=1637",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T21:35",
+   "period": {
+    "en": "Published 2026-07-10 / train suspended 2026-07-03 onward, bus 2026-07-04 onward",
+    "ko": "게시 2026-07-10 / 열차 중단 2026-07-03부터, 버스 2026-07-04부터",
+    "ja": "2026-07-10掲載 / 列車は2026-07-03から運休、バスは2026-07-04から",
+    "zh": "2026-07-10发布 / 列车自2026-07-03停运,巴士自2026-07-04起",
+    "tw": "2026-07-10發布 / 列車2026-07-03起停駛,巴士自2026-07-04起"
+   },
+   "summary": "버스 운행 (화-일) 09:30~17:30"
+  },
+  "P35": {
+   "level": "reference",
+   "operator": {
+    "en": "Personal travel guide",
+    "ko": "개인 안내 글",
+    "ja": "個人の旅行ガイド",
+    "zh": "个人旅行指南",
+    "tw": "個人旅行指南"
+   },
+   "title": {
+    "en": "Temple viewpoint works (personal guide)",
+    "ko": "전망 구역 공사 설명(개인 글)",
+    "ja": "展望区域の工事の説明(個人のガイド)",
+    "zh": "观景区施工说明(个人指南)",
+    "tw": "觀景區施工說明(個人指南)"
+   },
+   "url": "https://hongdiarytravel.com/haedong-yonggungsa-busan-en/",
+   "lang": "en",
+   "checkedAt": "2026-12-26T21:31",
+   "period": {
+    "en": "Published 2026-05-31, updated 2026-06-19",
+    "ko": "게시 2026-05-31, 수정 2026-06-19",
+    "ja": "2026-05-31掲載、2026-06-19更新",
+    "zh": "2026-05-31发布,2026-06-19更新",
+    "tw": "2026-05-31發布,2026-06-19更新"
+   },
+   "summary": "2026-02-27~06-26 공사로 해돋이 전망 구역 폐쇄라고 설명(보조 자료, 여행자 글보다 뒤에 게시)"
+  },
+  "G16": {
+   "level": "reference",
+   "operator": {
+    "en": "Google Maps",
+    "ko": "구글 지도",
+    "ja": "Googleマップ",
+    "zh": "谷歌地图",
+    "tw": "Google地圖"
+   },
+   "title": {
+    "en": "Haedong Yonggungsa (Google Maps)",
+    "ko": "해동용궁사(구글 지도)",
+    "ja": "海東龍宮寺(Googleマップ)",
+    "zh": "海东龙宫寺(谷歌地图)",
+    "tw": "海東龍宮寺(Google地圖)"
+   },
+   "url": "https://www.google.com/maps/search/?api=1&query=Haedong%20Yonggungsa&hl=es",
+   "lang": "ko",
+   "checkedAt": "2026-12-26T22:00",
+   "period": {
+    "en": "No date found (current page)",
+    "ko": "날짜를 찾지 못함(현재 화면)",
+    "ja": "日付は見つからず(現在の画面)",
+    "zh": "未找到日期(当前页面)",
+    "tw": "未找到日期(目前頁面)"
+   },
+   "summary": "매일 4:30~19:20. 1월 1일 El horario podría cambiar. 구역 통제 표시 없음"
+  }
+ },
+ "facilities": [
+  {
+   "id": "war-indoor",
+   "place": {
+    "id": "war",
+    "en": "War Memorial of Korea, Seoul",
+    "ko": "전쟁기념관(서울)",
+    "ja": "戦争記念館(ソウル)",
+    "zh": "战争纪念馆(首尔)",
+    "tw": "戰爭紀念館(首爾)"
+   },
+   "name": {
+    "en": "Indoor exhibition halls",
+    "ko": "실내 전시실",
+    "ja": "屋内展示室",
+    "zh": "室内展厅",
+    "tw": "室內展廳"
+   },
+   "type": "facility",
+   "mapQuery": "War Memorial of Korea",
+   "cases": [
+    "K022"
+   ],
+   "confirmedThrough": "2027-01-31",
+   "recheckBy": "2027-01-09",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "O19",
+     "also": [
+      "N17"
+     ],
+     "open": "09:30",
+     "close": "17:40",
+     "lastEntry": "17:00",
+     "closedWeekdays": [
+      1
+     ],
+     "closedDates": [
+      "01-01"
+     ],
+     "holidayRuns": [],
+     "holidaysCheckedThrough": "2027-01-31"
+    }
+   ],
+   "exceptions": [
+    {
+     "id": "war-0101",
+     "effect": "closed",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "source": "O01",
+     "text": {
+      "en": "Closed on New Year's Day",
+      "ko": "신정 휴관",
+      "ja": "元日は休館です",
+      "zh": "元旦闭馆",
+      "tw": "元旦閉館"
+     }
+    }
+   ],
+   "conditions": [],
+   "hints": [],
+   "alternatives": [
+    {
+     "kind": "unverified",
+     "when": [
+      "CLOSED",
+      "TOO_LATE",
+      "BEFORE_OPEN"
+     ],
+     "facility": "war-outdoor",
+     "text": {
+      "en": "Outdoor exhibition area. The museum does not say if it opens on days when the halls are closed.",
+      "ko": "야외 전시장. 휴관일에도 볼 수 있는지 기념관 안내에 없습니다.",
+      "ja": "屋外展示場。屋内の休館日に開いているかは、記念館の案内にありません。",
+      "zh": "室外展区。室内闭馆日是否开放,纪念馆没有说明。",
+      "tw": "戶外展區。室內閉館日是否開放,紀念館沒有說明。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "war-outdoor",
+   "place": {
+    "id": "war",
+    "en": "War Memorial of Korea, Seoul",
+    "ko": "전쟁기념관(서울)",
+    "ja": "戦争記念館(ソウル)",
+    "zh": "战争纪念馆(首尔)",
+    "tw": "戰爭紀念館(首爾)"
+   },
+   "name": {
+    "en": "Outdoor exhibition area",
+    "ko": "야외 전시장",
+    "ja": "屋外展示場",
+    "zh": "室外展区",
+    "tw": "戶外展區"
+   },
+   "type": "facility",
+   "mapQuery": "War Memorial of Korea",
+   "cases": [
+    "K022"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N13",
+     "also": [
+      "O19"
+     ],
+     "daylight": {
+      "lat": 37.5365,
+      "lon": 126.977
+     },
+     "closedWeekdays": [
+      1
+     ],
+     "closedDates": [
+      "01-01"
+     ],
+     "closedUnclear": true
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "N13",
+     "text": {
+      "en": "Open from sunrise to sunset. The times shown are calculated for Seoul, not published by the museum.",
+      "ko": "일출부터 일몰까지 볼 수 있습니다. 표시한 시각은 서울 기준으로 계산한 값이며 기념관이 공개한 시각이 아닙니다.",
+      "ja": "日の出から日没まで見られます。表示の時刻はソウルを基準に計算したもので、記念館が公表した時刻ではありません。",
+      "zh": "日出至日落开放。显示的时间是按首尔计算的,并非纪念馆公布的时间。",
+      "tw": "日出至日落開放。顯示的時間是按首爾計算的,並非紀念館公布的時間。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "N17",
+     "text": {
+      "en": "The January closing notice names the main building, children's museum and archive center. It does not mention the outdoor area.",
+      "ko": "1월 휴관 공지의 대상은 본관, 어린이박물관, 아카이브센터입니다. 야외 전시장은 적혀 있지 않습니다.",
+      "ja": "1月の休館のお知らせの対象は本館、子ども博物館、アーカイブセンターです。屋外展示場の記載はありません。",
+      "zh": "1月闭馆公告的对象是主馆、儿童博物馆和档案中心,没有提到室外展区。",
+      "tw": "1月閉館公告的對象是主館、兒童博物館和檔案中心,沒有提到戶外展區。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "banpo-fountain",
+   "place": {
+    "id": "ban",
+    "en": "Banpo Bridge, Seoul",
+    "ko": "반포대교(서울)",
+    "ja": "盤浦大橋(ソウル)",
+    "zh": "盘浦大桥(首尔)",
+    "tw": "盤浦大橋(首爾)"
+   },
+   "name": {
+    "en": "Rainbow Fountain show",
+    "ko": "달빛무지개분수",
+    "ja": "月光虹の噴水",
+    "zh": "月光彩虹喷泉",
+    "tw": "月光彩虹噴泉"
+   },
+   "type": "event",
+   "mapQuery": "Banpo Bridge Moonlight Rainbow Fountain",
+   "cases": [
+    "K019"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-09",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "O02",
+     "season": {
+      "from": "03-15",
+      "to": "10-31"
+     },
+     "sessions": [
+      "12:00",
+      "19:30",
+      "20:00",
+      "20:30",
+      "21:00"
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "O02",
+     "text": {
+      "en": "Stops for wind of 7 m/s or more, forecast rain or muddy river water.",
+      "ko": "풍속 7m/s 이상, 강수 예보, 강물 탁도 15NTU 이상이면 멈춥니다.",
+      "ja": "風速7m/s以上、雨の予報、川の水の濁りがあると中止します。",
+      "zh": "风速达7m/s以上、预报有雨或江水浑浊时停止。",
+      "tw": "風速達7m/s以上、預報有雨或江水混濁時停止。"
+     }
+    }
+   ],
+   "hints": [],
+   "alternatives": [
+    {
+     "kind": "change",
+     "when": [
+      "CLOSED"
+     ],
+     "source": "O02",
+     "text": {
+      "en": "Visit between 15 March and October. Check the timetable again before you go.",
+      "ko": "3월 15일~10월로 방문 시기를 바꿉니다. 가기 전에 시간표를 다시 확인하세요.",
+      "ja": "3月15日〜10月に時期を変えてください。行く前に時刻表をもう一度確認してください。",
+      "zh": "请改在3月15日至10月之间前往。出发前请再次查看时间表。",
+      "tw": "請改在3月15日至10月之間前往。出發前請再次查看時間表。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "manjanggul",
+   "place": {
+    "id": "man",
+    "en": "Manjanggul Cave, Jeju",
+    "ko": "만장굴(제주)",
+    "ja": "万丈窟(済州)",
+    "zh": "万丈窟(济州)",
+    "tw": "萬丈窟(濟州)"
+   },
+   "name": {
+    "en": "Lava tube",
+    "ko": "용암동굴",
+    "ja": "溶岩洞窟",
+    "zh": "熔岩洞窟",
+    "tw": "熔岩洞窟"
+   },
+   "type": "facility",
+   "mapQuery": "Manjanggul Lava Tube",
+   "cases": [
+    "K026",
+    "K079-A"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-09",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N06",
+     "also": [
+      "N07"
+     ],
+     "open": "09:00",
+     "close": "18:00",
+     "lastEntry": "17:00",
+     "monthlyClosed": {
+      "nth": 1,
+      "weekday": 3
+     }
+    }
+   ],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "O03",
+     "text": {
+      "en": "Visit Jeju lists the same hours and closing day.",
+      "ko": "비짓제주도 같은 시간과 휴무일을 안내합니다.",
+      "ja": "Visit Jejuも同じ時間と休業日を案内しています。",
+      "zh": "Visit Jeju公布的时间和闭馆日相同。",
+      "tw": "Visit Jeju公布的時間和閉館日相同。"
+     }
+    },
+    {
+     "source": "O04",
+     "text": {
+      "en": "The operator lists the cave as reopened from 30 May 2026.",
+      "ko": "운영기관은 2026-05-30 재개방을 안내합니다.",
+      "ja": "運営者は2026年5月30日からの再開を案内しています。",
+      "zh": "运营方公布自2026年5月30日起重新开放。",
+      "tw": "營運單位公告自2026年5月30日起重新開放。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "taejongdae-park",
+   "place": {
+    "id": "tae",
+    "en": "Taejongdae, Busan",
+    "ko": "태종대(부산)",
+    "ja": "太宗台(釜山)",
+    "zh": "太宗台(釜山)",
+    "tw": "太宗台(釜山)"
+   },
+   "name": {
+    "en": "Park grounds",
+    "ko": "공원",
+    "ja": "公園",
+    "zh": "公园",
+    "tw": "公園"
+   },
+   "type": "facility",
+   "mapQuery": "Taejongdae",
+   "cases": [
+    "K061"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N05",
+     "start": "2026-11-01",
+     "end": "2027-02-28",
+     "open": "05:00",
+     "close": "24:00"
+    }
+   ],
+   "exceptions": [
+    {
+     "id": "coast-night",
+     "effect": "partial",
+     "daily": true,
+     "start": null,
+     "end": null,
+     "timeFrom": "20:00",
+     "timeTo": "24:00",
+     "source": "N05",
+     "text": {
+      "en": "The shore, including the lighthouse pebble beach, closes from about 20:00. The loop road stays open until 24:00.",
+      "ko": "등대자갈마당 등 해안가는 20시쯤부터 출입을 막습니다. 순환도로는 24시까지 이용할 수 있습니다.",
+      "ja": "灯台下の砂利浜などの海岸は20時ごろから立ち入れません。循環道路は24時まで利用できます。",
+      "zh": "灯塔下的砾石滩等海岸约20:00起禁止进入。环路可通行至24:00。",
+      "tw": "燈塔下的礫石灘等海岸約20:00起禁止進入。環形道路可通行至24:00。"
+     }
+    }
+   ],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "V05",
+     "text": {
+      "en": "VisitKorea shows 04:00-24:00, which the operator lists for March to October.",
+      "ko": "비짓코리아의 04~24시는 운영기관이 3~10월 시간으로 안내하는 값입니다.",
+      "ja": "VisitKoreaの04〜24時は、運営者が3〜10月の時間として案内しているものです。",
+      "zh": "VisitKorea显示的04:00至24:00,是运营方公布的3月至10月时间。",
+      "tw": "VisitKorea顯示的04:00至24:00,是營運單位公布的3月至10月時間。"
+     }
+    }
+   ],
+   "alternatives": [
+    {
+     "kind": "change",
+     "when": [
+      "PARTIAL"
+     ],
+     "source": "N05",
+     "text": {
+      "en": "To see the shore, arrive well before 20:00.",
+      "ko": "해안가를 보려면 20시보다 충분히 일찍 도착하세요.",
+      "ja": "海岸を見るなら、20時より十分早く着いてください。",
+      "zh": "若想看海岸,请在20:00之前尽早到达。",
+      "tw": "若想看海岸,請在20:00之前盡早到達。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "danubi-train",
+   "place": {
+    "id": "tae",
+    "en": "Taejongdae, Busan",
+    "ko": "태종대(부산)",
+    "ja": "太宗台(釜山)",
+    "zh": "太宗台(釜山)",
+    "tw": "太宗台(釜山)"
+   },
+   "name": {
+    "en": "Danubi train",
+    "ko": "다누비열차",
+    "ja": "タヌビ列車",
+    "zh": "Danubi列车",
+    "tw": "Danubi列車"
+   },
+   "type": "transport",
+   "mapQuery": "Taejongdae Danubi Train",
+   "cases": [
+    "K061"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [
+    {
+     "id": "danubi",
+     "effect": "closed",
+     "start": "2026-07-03",
+     "end": null,
+     "source": "O05",
+     "text": {
+      "en": "Not running because of a safety inspection. No restart date is given.",
+      "ko": "안전점검으로 운행하지 않습니다. 재개일은 안내되지 않았습니다.",
+      "ja": "安全点検のため運休中です。再開日の案内はありません。",
+      "zh": "因安全检查停运,未公布恢复日期。",
+      "tw": "因安全檢查停駛,未公布恢復日期。"
+     }
+    }
+   ],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "P14",
+     "text": {
+      "en": "The first notice dates the suspension from 3 July 2026.",
+      "ko": "처음 공지는 2026년 7월 3일부터 중단한다고 안내했습니다.",
+      "ja": "最初のお知らせでは、2026年7月3日からの運休です。",
+      "zh": "最初的公告称自2026年7月3日起停运。",
+      "tw": "最初的公告稱自2026年7月3日起停駛。"
+     }
+    }
+   ],
+   "alternatives": [
+    {
+     "kind": "same",
+     "when": [
+      "CLOSED",
+      "STALE"
+     ],
+     "facility": "taejongdae-bus",
+     "source": "O05",
+     "text": {
+      "en": "Free shuttle bus around the park. Get a ticket at the ticket office first.",
+      "ko": "공원을 도는 무료 순환버스. 매표소에서 승차권을 먼저 받습니다.",
+      "ja": "公園を回る無料の循環バス。先に切符売り場で乗車券を受け取ってください。",
+      "zh": "环绕公园的免费循环巴士。请先在售票处领取乘车券。",
+      "tw": "環繞公園的免費循環巴士。請先在售票處領取乘車券。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "taejongdae-bus",
+   "place": {
+    "id": "tae",
+    "en": "Taejongdae, Busan",
+    "ko": "태종대(부산)",
+    "ja": "太宗台(釜山)",
+    "zh": "太宗台(釜山)",
+    "tw": "太宗台(釜山)"
+   },
+   "name": {
+    "en": "Free shuttle bus (replaces the train)",
+    "ko": "무료 순환버스(열차 대체)",
+    "ja": "無料の循環バス(列車の代わり)",
+    "zh": "免费循环巴士(代替列车)",
+    "tw": "免費循環巴士(代替列車)"
+   },
+   "type": "transport",
+   "mapQuery": "Taejongdae Danubi Train",
+   "cases": [
+    "K061"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "O06",
+     "open": "09:30",
+     "close": "17:30",
+     "closedWeekdays": [
+      1,
+      2
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "O05",
+     "text": {
+      "en": "Stops in rain or storms. Days off may change around public holidays. Tickets are first come, first served.",
+      "ko": "비나 태풍 때 멈춥니다. 연휴에는 쉬는 날이 바뀔 수 있습니다. 승차권은 선착순입니다.",
+      "ja": "雨や嵐のときは止まります。祝日の前後は休みの日が変わることがあります。乗車券は先着順です。",
+      "zh": "雨天或暴风时停运。节假日前后休息日可能变动。乘车券先到先得。",
+      "tw": "雨天或暴風時停駛。假日前後休息日可能變動。乘車券先到先得。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "P14",
+     "text": {
+      "en": "An older July notice said Tuesday to Sunday. The September notice says Wednesday to Sunday and is used here.",
+      "ko": "이전 7월 공지는 화~일 운행이었습니다. 여기서는 더 최근인 9월 공지의 수~일을 씁니다.",
+      "ja": "以前の7月のお知らせは火〜日の運行でした。ここでは、より新しい9月のお知らせの水〜日を使っています。",
+      "zh": "此前7月的公告为周二至周日运行。这里采用较新的9月公告:周三至周日。",
+      "tw": "此前7月的公告為週二至週日行駛。這裡採用較新的9月公告:週三至週日。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "gyeongbokgung",
+   "place": {
+    "id": "gbg",
+    "en": "Gyeongbokgung Palace, Seoul",
+    "ko": "경복궁(서울)",
+    "ja": "景福宮(ソウル)",
+    "zh": "景福宫(首尔)",
+    "tw": "景福宮(首爾)"
+   },
+   "name": {
+    "en": "Palace grounds",
+    "ko": "궁 관람",
+    "ja": "宮殿の観覧",
+    "zh": "宫殿参观",
+    "tw": "宮殿參觀"
+   },
+   "type": "facility",
+   "mapQuery": "Gyeongbokgung Palace",
+   "cases": [
+    "K070"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N01",
+     "also": [
+      "N02"
+     ],
+     "start": "2026-11-01",
+     "end": "2027-02-28",
+     "open": "09:00",
+     "close": "17:00",
+     "lastEntry": "16:00",
+     "closedWeekdays": [
+      2
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "N02",
+     "text": {
+      "en": "Hours may be shortened or changed, for example for events.",
+      "ko": "행사 등 기관 사정으로 시간이 줄거나 바뀔 수 있습니다.",
+      "ja": "行事などで時間が短くなったり変わったりすることがあります。",
+      "zh": "可能因活动等缩短或更改时间。",
+      "tw": "可能因活動等縮短或更改時間。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "G07",
+     "text": {
+      "en": "Google Maps shows 18:00 closing. The operator lists 17:00 for January, last entry 16:00.",
+      "ko": "구글 지도는 18시까지로 표시합니다. 운영자는 1월을 17시까지, 입장 마감 16시로 안내합니다.",
+      "ja": "Googleマップは18時閉館と表示しています。運営者の案内では1月は17時まで、入場は16時までです。",
+      "zh": "谷歌地图显示18:00关闭。运营方公布1月为17:00关闭,16:00停止入场。",
+      "tw": "Google地圖顯示18:00關閉。營運單位公布1月為17:00關閉,16:00停止入場。"
+     }
+    },
+    {
+     "source": "V07",
+     "text": {
+      "en": "VisitKorea shows 09:00-17:00 for January.",
+      "ko": "비짓코리아는 1월을 09~17시로 안내합니다.",
+      "ja": "VisitKoreaは1月を09〜17時と案内しています。",
+      "zh": "VisitKorea显示1月为09:00至17:00。",
+      "tw": "VisitKorea顯示1月為09:00至17:00。"
+     }
+    },
+    {
+     "source": "O08",
+     "text": {
+      "en": "No event restriction notice was found. That does not mean there is none.",
+      "ko": "행사 통제 공지를 찾지 못했습니다. 통제가 없다는 뜻은 아닙니다.",
+      "ja": "行事による規制のお知らせは見つかりませんでした。規制がないという意味ではありません。",
+      "zh": "未找到因活动限制参观的公告,但不代表没有限制。",
+      "tw": "未找到因活動限制參觀的公告,但不代表沒有限制。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "guard-ceremony",
+   "place": {
+    "id": "gbg",
+    "en": "Gyeongbokgung Palace, Seoul",
+    "ko": "경복궁(서울)",
+    "ja": "景福宮(ソウル)",
+    "zh": "景福宫(首尔)",
+    "tw": "景福宮(首爾)"
+   },
+   "name": {
+    "en": "Changing of the guard",
+    "ko": "수문장 교대의식",
+    "ja": "守門将交代儀式",
+    "zh": "守门将换岗仪式",
+    "tw": "守門將換崗儀式"
+   },
+   "type": "event",
+   "mapQuery": "Gwanghwamun Gate",
+   "cases": [
+    "K093"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N03",
+     "also": [
+      "N04"
+     ],
+     "sessions": [
+      "10:00",
+      "14:00"
+     ],
+     "closedWeekdays": [
+      2
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "O17",
+     "text": {
+      "en": "May be cancelled for rain, snow or extreme heat.",
+      "ko": "비·눈·폭염 등 날씨에 따라 취소될 수 있습니다.",
+      "ja": "雨、雪、猛暑などの天候で中止になることがあります。",
+      "zh": "可能因雨雪或酷暑等天气取消。",
+      "tw": "可能因雨雪或酷暑等天氣取消。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "O18",
+     "text": {
+      "en": "Visit Seoul lists the same times.",
+      "ko": "비짓서울도 같은 시각을 안내합니다.",
+      "ja": "Visit Seoulも同じ時刻を案内しています。",
+      "zh": "Visit Seoul公布的时间相同。",
+      "tw": "Visit Seoul公布的時間相同。"
+     }
+    },
+    {
+     "source": "N03",
+     "text": {
+      "en": "The event page says 1 January to 31 December but does not name the year.",
+      "ko": "행사 화면은 1월 1일~12월 31일로만 적고 연도를 밝히지 않습니다.",
+      "ja": "行事ページには1月1日〜12月31日とだけあり、年の記載はありません。",
+      "zh": "活动页面只写1月1日至12月31日,未注明年份。",
+      "tw": "活動頁面只寫1月1日至12月31日,未註明年份。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "mangwon-market",
+   "place": {
+    "id": "mwm",
+    "en": "Mangwon Market, Seoul",
+    "ko": "망원시장(서울)",
+    "ja": "望遠市場(ソウル)",
+    "zh": "望远市场(首尔)",
+    "tw": "望遠市場(首爾)"
+   },
+   "name": {
+    "en": "Market as a whole",
+    "ko": "시장 전체",
+    "ja": "市場全体",
+    "zh": "整个市场",
+    "tw": "整個市場"
+   },
+   "type": "facility",
+   "mapQuery": "Mangwon Market",
+   "cases": [
+    "K071"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "O09",
+     "text": {
+      "en": "The market website lists no opening hours.",
+      "ko": "시장 누리집에 운영시간이 없습니다.",
+      "ja": "市場のサイトに営業時間の記載はありません。",
+      "zh": "市场网站没有公布营业时间。",
+      "tw": "市場網站沒有公布營業時間。"
+     }
+    },
+    {
+     "source": "G08",
+     "text": {
+      "en": "Google Maps shows 09:00-21:00.",
+      "ko": "구글 지도는 09~21시로 표시합니다.",
+      "ja": "Googleマップは09〜21時と表示しています。",
+      "zh": "谷歌地图显示09:00至21:00。",
+      "tw": "Google地圖顯示09:00至21:00。"
+     }
+    },
+    {
+     "source": "V08",
+     "text": {
+      "en": "VisitKorea shows 10:00-22:00 and says shops differ.",
+      "ko": "비짓코리아는 10~22시이며 점포마다 다르다고 안내합니다.",
+      "ja": "VisitKoreaは10〜22時で、店ごとに違うと案内しています。",
+      "zh": "VisitKorea显示10:00至22:00,并说明各店不同。",
+      "tw": "VisitKorea顯示10:00至22:00,並說明各店不同。"
+     }
+    },
+    {
+     "source": "N11",
+     "text": {
+      "en": "A 2024 article shows 10:00-20:00 and says to ask each shop.",
+      "ko": "2024년 기사는 10~20시로 적고 점포별로 문의하라고 안내합니다.",
+      "ja": "2024年の記事には10〜20時とあり、店ごとに確認するよう案内しています。",
+      "zh": "2024年的报道写为10:00至20:00,并建议向各店确认。",
+      "tw": "2024年的報導寫為10:00至20:00,並建議向各店確認。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "hoonhoon",
+   "place": {
+    "id": "mwm",
+    "en": "Mangwon Market, Seoul",
+    "ko": "망원시장(서울)",
+    "ja": "望遠市場(ソウル)",
+    "zh": "望远市场(首尔)",
+    "tw": "望遠市場(首爾)"
+   },
+   "name": {
+    "en": "Hoonhoon Hotteok (one shop)",
+    "ko": "훈훈호떡(개별 점포)",
+    "ja": "フンフンホットク(1店舗)",
+    "zh": "薰薰糖饼(单个店铺)",
+    "tw": "薰薰糖餅(單個店家)"
+   },
+   "type": "shop",
+   "mapQuery": "훈훈호떡 망원시장",
+   "cases": [
+    "K071"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "G09",
+     "text": {
+      "en": "Google Maps shows opening at 11:00, closed Mondays.",
+      "ko": "구글 지도는 11시 개점, 월요일 휴무로 표시합니다.",
+      "ja": "Googleマップは11時開店、月曜休みと表示しています。",
+      "zh": "谷歌地图显示11:00开门,周一休息。",
+      "tw": "Google地圖顯示11:00開門,週一休息。"
+     }
+    },
+    {
+     "source": "M12",
+     "text": {
+      "en": "KakaoMap shows opening at 11:30, closed Mondays.",
+      "ko": "카카오맵은 11시 30분 개점, 월요일 휴무로 표시합니다.",
+      "ja": "カカオマップは11時30分開店、月曜休みと表示しています。",
+      "zh": "Kakao地图显示11:30开门,周一休息。",
+      "tw": "Kakao地圖顯示11:30開門,週一休息。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "starfield-library",
+   "place": {
+    "id": "sfl",
+    "en": "Starfield Library, Seoul",
+    "ko": "별마당도서관(서울)",
+    "ja": "ピョルマダン図書館(ソウル)",
+    "zh": "星空图书馆(首尔)",
+    "tw": "星空圖書館(首爾)"
+   },
+   "name": {
+    "en": "Library in COEX Mall",
+    "ko": "코엑스몰 도서관",
+    "ja": "COEXモール内の図書館",
+    "zh": "COEX购物中心内的图书馆",
+    "tw": "COEX購物中心內的圖書館"
+   },
+   "type": "facility",
+   "mapQuery": "Starfield Library COEX",
+   "cases": [
+    "K076"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "O10",
+     "open": "10:30",
+     "close": "22:00"
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "O11",
+     "text": {
+      "en": "Events may limit access. No notice for this period was found.",
+      "ko": "행사로 이용이 제한될 수 있습니다. 이 기간의 공지는 찾지 못했습니다.",
+      "ja": "行事で利用が制限されることがあります。この期間のお知らせは見つかりませんでした。",
+      "zh": "可能因活动限制使用。未找到这一期间的公告。",
+      "tw": "可能因活動限制使用。未找到這一期間的公告。"
+     }
+    }
+   ],
+   "hints": [],
+   "alternatives": []
+  },
+  {
+   "id": "yongmeori",
+   "place": {
+    "id": "yon",
+    "en": "Yongmeori Coast, Jeju",
+    "ko": "용머리해안(제주)",
+    "ja": "龍頭海岸(済州)",
+    "zh": "龙头海岸(济州)",
+    "tw": "龍頭海岸(濟州)"
+   },
+   "name": {
+    "en": "Coastal walk",
+    "ko": "해안 산책로",
+    "ja": "海岸の散策路",
+    "zh": "海岸步道",
+    "tw": "海岸步道"
+   },
+   "type": "facility",
+   "mapQuery": "Yongmeori Coast",
+   "cases": [
+    "K079-B"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N08",
+     "also": [
+      "V12"
+     ],
+     "open": "09:00",
+     "close": "17:00",
+     "lastEntry": "16:30"
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "O12",
+     "text": {
+      "en": "Closed at high tide, in strong waves or bad weather. Hours are posted on the day on Instagram @6sot_official.",
+      "ko": "만조·강한 파도·악천후 때 막습니다. 당일 시간은 인스타그램 @6sot_official에 올라옵니다.",
+      "ja": "満潮、高波、悪天候のときは閉鎖します。当日の時間はInstagramの@6sot_officialに掲載されます。",
+      "zh": "涨潮、大浪或恶劣天气时关闭。当天时间公布在Instagram的@6sot_official。",
+      "tw": "漲潮、大浪或惡劣天氣時關閉。當天時間公布在Instagram的@6sot_official。"
+     }
+    }
+   ],
+   "hints": [],
+   "alternatives": []
+  },
+  {
+   "id": "bosu-street",
+   "place": {
+    "id": "bos",
+    "en": "Bosu-dong Book Street, Busan",
+    "ko": "보수동 책방골목(부산)",
+    "ja": "宝水洞 本屋通り(釜山)",
+    "zh": "宝水洞书店街(釜山)",
+    "tw": "寶水洞書店街(釜山)"
+   },
+   "name": {
+    "en": "Bookshops along the street",
+    "ko": "골목과 점포",
+    "ja": "通りの本屋",
+    "zh": "街上的书店",
+    "tw": "街上的書店"
+   },
+   "type": "shop",
+   "mapQuery": "Bosu-dong Book Street",
+   "cases": [
+    "K079-C"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "O13",
+     "text": {
+      "en": "No current hours for the street were found on its website.",
+      "ko": "골목 누리집에서 현재 시간을 찾지 못했습니다.",
+      "ja": "公式サイトに現在の営業時間は見つかりませんでした。",
+      "zh": "在其网站上未找到目前的营业时间。",
+      "tw": "在其網站上未找到目前的營業時間。"
+     }
+    },
+    {
+     "source": "X03",
+     "text": {
+      "en": "A travel site says shops keep different hours.",
+      "ko": "관광 정보 사이트는 점포마다 다르다고 안내합니다.",
+      "ja": "観光情報サイトは、店ごとに時間が違うと案内しています。",
+      "zh": "旅游信息网站称各店时间不同。",
+      "tw": "旅遊資訊網站稱各店時間不同。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "bosu-hall",
+   "place": {
+    "id": "bos",
+    "en": "Bosu-dong Book Street, Busan",
+    "ko": "보수동 책방골목(부산)",
+    "ja": "宝水洞 本屋通り(釜山)",
+    "zh": "宝水洞书店街(釜山)",
+    "tw": "寶水洞書店街(釜山)"
+   },
+   "name": {
+    "en": "Book Street Culture Hall (museum and library)",
+    "ko": "책방골목문화관(책박물관·도서관)",
+    "ja": "本屋通り文化館(博物館・図書館)",
+    "zh": "书店街文化馆(博物馆和图书馆)",
+    "tw": "書店街文化館(博物館和圖書館)"
+   },
+   "type": "facility",
+   "mapQuery": "보수동책방골목문화관",
+   "cases": [],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N09",
+     "open": "10:00",
+     "close": "18:00",
+     "closedWeekdays": [
+      1
+     ],
+     "closedDates": [
+      "01-01"
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "N09",
+     "text": {
+      "en": "These hours are for the hall only. Each bookshop keeps its own hours.",
+      "ko": "문화관의 시간입니다. 책방마다 여는 시간은 따로 있습니다.",
+      "ja": "文化館だけの時間です。本屋の時間は店ごとに違います。",
+      "zh": "这只是文化馆的时间。各书店的时间不同。",
+      "tw": "這只是文化館的時間。各書店的時間不同。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "jungang-market",
+   "place": {
+    "id": "gyj",
+    "en": "Gyeongju Jungang Market",
+    "ko": "경주 중앙시장",
+    "ja": "慶州中央市場",
+    "zh": "庆州中央市场",
+    "tw": "慶州中央市場"
+   },
+   "name": {
+    "en": "Daytime market",
+    "ko": "상설시장",
+    "ja": "昼の市場",
+    "zh": "日间市场",
+    "tw": "日間市場"
+   },
+   "type": "facility",
+   "mapQuery": "Gyeongju Jungang Market",
+   "cases": [
+    "K084"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N16",
+     "closedMonthDays": [
+      1,
+      15
+     ]
+    },
+    {
+     "source": "N12",
+     "open": "08:00",
+     "close": "20:00",
+     "closedMonthDays": [
+      1,
+      15
+     ]
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "N12",
+     "text": {
+      "en": "Shops keep different hours.",
+      "ko": "상점마다 여는 시간이 다릅니다.",
+      "ja": "店ごとに営業時間が違います。",
+      "zh": "各店营业时间不同。",
+      "tw": "各店營業時間不同。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "N12",
+     "text": {
+      "en": "The same page also says \"open all year\" in another field. The merchants list the 1st and 15th as closing days, so those are used here.",
+      "ko": "같은 화면의 다른 칸에는 연중무휴라고 적혀 있습니다. 여기서는 상인회가 안내한 1·15일 휴무를 씁니다.",
+      "ja": "同じページの別の欄には「年中無休」ともあります。ここでは商人会が案内する1日と15日の休みを使っています。",
+      "zh": "同一页面的另一栏写着“全年无休”。这里采用商人会公布的1日和15日休息。",
+      "tw": "同一頁面的另一欄寫著「全年無休」。這裡採用商人會公布的1日和15日休息。"
+     }
+    },
+    {
+     "source": "V14",
+     "text": {
+      "en": "VisitKorea shows 05:00-22:30, varying by shop, closed on the 1st and 15th.",
+      "ko": "비짓코리아는 05:00~22:30, 1·15일 휴무로 안내합니다. 점포별로 다릅니다.",
+      "ja": "VisitKoreaは05:00〜22:30、店ごとに違い、1日と15日は休みと案内しています。",
+      "zh": "VisitKorea显示05:00至22:30,各店不同,1日和15日休息。",
+      "tw": "VisitKorea顯示05:00至22:30,各店不同,1日和15日休息。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "night-market",
+   "place": {
+    "id": "gyj",
+    "en": "Gyeongju Jungang Market",
+    "ko": "경주 중앙시장",
+    "ja": "慶州中央市場",
+    "zh": "庆州中央市场",
+    "tw": "慶州中央市場"
+   },
+   "name": {
+    "en": "Night market",
+    "ko": "야시장",
+    "ja": "夜市",
+    "zh": "夜市",
+    "tw": "夜市"
+   },
+   "type": "event",
+   "mapQuery": "Gyeongju Jungang Night Market",
+   "cases": [
+    "K084"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [
+    {
+     "id": "night-works",
+     "effect": "closed",
+     "start": "2026-11-23",
+     "end": null,
+     "source": "O14",
+     "text": {
+      "en": "Suspended during arcade construction. No restart date is given.",
+      "ko": "아케이드 공사로 중단했습니다. 재개일은 안내되지 않았습니다.",
+      "ja": "アーケード工事のため休止中です。再開日の案内はありません。",
+      "zh": "因拱廊施工暂停营业,未公布恢复日期。",
+      "tw": "因拱廊施工暫停營業,未公布恢復日期。"
+     }
+    }
+   ],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "O15",
+     "text": {
+      "en": "Before the works, the city listed Friday and Saturday in winter; the merchants listed Wednesday to Sunday. Check again after it restarts.",
+      "ko": "공사 전 안내는 경주시가 겨울 금·토, 상인회가 수~일로 서로 달랐습니다. 재개한 뒤 다시 확인해야 합니다.",
+      "ja": "工事前の案内は、慶州市が冬は金・土、商人会が水〜日と異なっていました。再開後にもう一度確認してください。",
+      "zh": "施工前,庆州市公布冬季为周五、周六,商人会公布为周三至周日。恢复后请再次确认。",
+      "tw": "施工前,慶州市公布冬季為週五、週六,商人會公布為週三至週日。恢復後請再次確認。"
+     }
+    }
+   ],
+   "alternatives": [
+    {
+     "kind": "unverified",
+     "when": [
+      "CLOSED",
+      "STALE"
+     ],
+     "facility": "jungang-market",
+     "text": {
+      "en": "Daytime market in the same place. It is not a night market, and shops may close before 20:00.",
+      "ko": "같은 곳의 상설시장. 야시장과 목적이 다르고 20시 전에 닫는 점포가 있을 수 있습니다.",
+      "ja": "同じ場所の昼の市場。夜市ではなく、20時前に閉まる店もあります。",
+      "zh": "同一地点的日间市场。它不是夜市,有些店铺可能在20:00前关门。",
+      "tw": "同一地點的日間市場。它不是夜市,有些店家可能在20:00前關門。"
+     }
+    }
+   ]
+  },
+  {
+   "id": "yonggungsa",
+   "place": {
+    "id": "ygs",
+    "en": "Haedong Yonggungsa, Busan",
+    "ko": "해동용궁사(부산)",
+    "ja": "海東龍宮寺(釜山)",
+    "zh": "海东龙宫寺(釜山)",
+    "tw": "海東龍宮寺(釜山)"
+   },
+   "name": {
+    "en": "Temple grounds",
+    "ko": "사찰 경내",
+    "ja": "寺の境内",
+    "zh": "寺院内",
+    "tw": "寺院內"
+   },
+   "type": "facility",
+   "mapQuery": "Haedong Yonggungsa",
+   "cases": [
+    "K086"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [
+    {
+     "source": "N14",
+     "also": [
+      "N15"
+     ],
+     "open": "04:30",
+     "close": "20:30"
+    },
+    {
+     "source": "N10",
+     "open": "04:30",
+     "close": "19:20",
+     "lastEntry": "18:50"
+    }
+   ],
+   "exceptions": [],
+   "conditions": [
+    {
+     "source": "X01",
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "text": {
+      "en": "On 1 January 2026 the coastal road nearby was closed 05:00-09:00. No plan for 2027 was found. Check with the district office before you go.",
+      "ko": "2026년 1월 1일에는 근처 해안로를 05~09시에 통제했습니다. 2027년 계획은 찾지 못했습니다. 가기 전에 기장군 공지를 확인하세요.",
+      "ja": "2026年1月1日は、近くの海岸道路が05〜09時に通行止めでした。2027年の予定は見つかりませんでした。行く前に機張郡のお知らせを確認してください。",
+      "zh": "2026年1月1日05:00至09:00,附近的海岸道路封闭。未找到2027年的计划。出发前请查看机张郡公告。",
+      "tw": "2026年1月1日05:00至09:00,附近的海岸道路封閉。未找到2027年的計劃。出發前請查看機張郡公告。"
+     }
+    }
+   ],
+   "hints": [
+    {
+     "source": "N10",
+     "text": {
+      "en": "The temple says it closes at 20:30. Visit Busan says 19:20, last entry 18:50. Arrive before 18:50 to be safe.",
+      "ko": "사찰은 20시 30분에 닫는다고 하고 비짓부산은 19시 20분(입장 18시 50분까지)이라고 합니다. 18시 50분 전에 도착하는 편이 안전합니다.",
+      "ja": "寺は20時30分に閉まると案内し、Visit Busanは19時20分(入場は18時50分まで)と案内しています。18時50分より前に着くと安心です。",
+      "zh": "寺院称20:30关门,Visit Busan称19:20关门、18:50停止入场。建议18:50之前到达。",
+      "tw": "寺院稱20:30關門,Visit Busan稱19:20關門、18:50停止入場。建議18:50之前到達。"
+     }
+    },
+    {
+     "source": "G16",
+     "text": {
+      "en": "Google Maps shows 04:30-19:20.",
+      "ko": "구글 지도는 04:30~19:20으로 표시합니다.",
+      "ja": "Googleマップは04:30〜19:20と表示しています。",
+      "zh": "谷歌地图显示04:30至19:20。",
+      "tw": "Google地圖顯示04:30至19:20。"
+     }
+    }
+   ],
+   "alternatives": []
+  },
+  {
+   "id": "yonggungsa-coast",
+   "place": {
+    "id": "ygs",
+    "en": "Haedong Yonggungsa, Busan",
+    "ko": "해동용궁사(부산)",
+    "ja": "海東龍宮寺(釜山)",
+    "zh": "海东龙宫寺(釜山)",
+    "tw": "海東龍宮寺(釜山)"
+   },
+   "name": {
+    "en": "Coastal road and sunrise viewpoint",
+    "ko": "해안로·일출 전망 구역",
+    "ja": "海岸道路と日の出の展望区域",
+    "zh": "海岸道路与日出观景区",
+    "tw": "海岸道路與日出觀景區"
+   },
+   "type": "facility",
+   "mapQuery": "Haedong Yonggungsa",
+   "cases": [
+    "K086"
+   ],
+   "confirmedThrough": "2027-01-25",
+   "recheckBy": "2027-01-02",
+   "dataKind": "current",
+   "schedules": [],
+   "exceptions": [],
+   "conditions": [],
+   "hints": [
+    {
+     "source": "X01",
+     "text": {
+      "en": "On 1 Jan 2026 a 600 m stretch was closed 05:00-09:00. No plan for 2027 was found.",
+      "ko": "2026년 1월 1일 05~09시에 약 600m를 통제했습니다. 2027년 계획은 찾지 못했습니다.",
+      "ja": "2026年1月1日05〜09時に約600mが通行止めでした。2027年の予定は見つかりませんでした。",
+      "zh": "2026年1月1日05:00至09:00约600米路段封闭。未找到2027年的计划。",
+      "tw": "2026年1月1日05:00至09:00約600米路段封閉。未找到2027年的計劃。"
+     }
+    },
+    {
+     "source": "P35",
+     "text": {
+      "en": "A personal guide says the viewpoint was closed for works from 27 Feb to 26 Jun 2026. Past information only.",
+      "ko": "개인 글은 2026-02-27~06-26에 공사로 전망 구역을 닫았다고 설명합니다. 과거 참고 정보입니다.",
+      "ja": "個人のガイドは、2026年2月27日〜6月26日に工事で展望区域が閉鎖されたと説明しています。過去の参考情報です。",
+      "zh": "个人指南称观景区于2026年2月27日至6月26日因施工关闭。仅为过去的参考信息。",
+      "tw": "個人指南稱觀景區於2026年2月27日至6月26日因施工關閉。僅為過去的參考資訊。"
+     }
+    }
+   ],
+   "alternatives": []
+  }
+ ]
+}

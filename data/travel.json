@@ -1,0 +1,3899 @@
+{
+ "checkedAt": "2026-12-27",
+ "groups": [
+  {
+   "id": "arrive",
+   "name": {
+    "en": "Arrive",
+    "ko": "도착",
+    "ja": "到着",
+    "zh": "抵达",
+    "tw": "抵達"
+   },
+   "sub": {
+    "en": "Entry, money, internet, into the city",
+    "ko": "입국, 돈, 인터넷, 시내로",
+    "ja": "入国・お金・ネット・市内へ",
+    "zh": "入境、钱、上网、进城",
+    "tw": "入境、錢、上網、進城"
+   },
+   "tasks": [
+    {
+     "id": "keta",
+     "t": {
+      "en": "Before you fly: visa or K-ETA?",
+      "ko": "타기 전에: 비자나 K-ETA가 필요한가요?",
+      "ja": "出発前に: ビザやK-ETAは必要?",
+      "zh": "出发前:需要签证或K-ETA吗?",
+      "tw": "出發前:需要簽證或K-ETA嗎?"
+     },
+     "s": [
+      {
+       "en": "Does your country need a visa for Korea? Get it before you fly. Check the Korea Visa Portal or the Korean embassy.",
+       "ko": "비자가 필요한 나라라면 비행기를 타기 전에 받아야 합니다. 대한민국 비자포털이나 한국 대사관에서 확인하세요.",
+       "ja": "ビザが必要な国の方は、出発前に取ってください。韓国ビザポータルか韓国大使館で確認できます。",
+       "zh": "如果您的国家需要韩国签证,请在出发前办好。可在韩国签证门户或韩国大使馆查询。",
+       "tw": "如果您的國家需要韓國簽證,請在出發前辦好。可在韓國簽證門戶或韓國大使館查詢。"
+      },
+      {
+       "en": "If you enter without a visa, you may need a K-ETA before you board. Some countries are exempt until 31 December 2027.",
+       "ko": "비자 없이 들어온다면 비행기를 타기 전에 K-ETA가 필요할 수 있습니다. 일부 나라는 2027년 12월 31일까지 면제입니다.",
+       "ja": "ビザなしで入国する場合、搭乗前にK-ETAが必要なことがあります。一部の国は2027年12月31日まで免除です。",
+       "zh": "免签入境者登机前可能需要K-ETA。部分国家免除至2027年12月31日。",
+       "tw": "免簽入境者登機前可能需要K-ETA。部分國家免除至2027年12月31日。"
+      },
+      {
+       "en": "Check your country on the official site. The fee is ₩10,000 and is not refunded.",
+       "ko": "공식 사이트에서 자기 나라를 확인하세요. 수수료는 10,000원이고 돌려받지 못합니다.",
+       "ja": "公式サイトで自分の国を確認してください。手数料は10,000ウォンで、返金されません。",
+       "zh": "请在官方网站查询您的国家。费用为10,000韩元,不予退还。",
+       "tw": "請在官方網站查詢您的國家。費用為10,000韓元,不予退還。"
+      },
+      {
+       "en": "It usually takes up to 72 hours, sometimes longer. Sites that charge much more are not official.",
+       "ko": "보통 72시간 안에 나오지만 더 걸릴 수도 있습니다. 훨씬 비싼 돈을 받는 곳은 공식 사이트가 아닙니다.",
+       "ja": "通常72時間以内ですが、さらにかかることもあります。高額な料金を取るサイトは公式ではありません。",
+       "zh": "通常72小时内完成,有时更久。收费高很多的网站不是官方网站。",
+       "tw": "通常72小時內完成,有時更久。收費高很多的網站不是官方網站。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.k-eta.go.kr/portal/apply/index.do?locale=EN",
+       "t": {
+        "en": "Official K-ETA site",
+        "ko": "공식 K-ETA 사이트",
+        "ja": "K-ETA公式サイト",
+        "zh": "K-ETA官方网站",
+        "tw": "K-ETA官方網站"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://www.visa.go.kr/openPage.do?MENU_ID=10101",
+       "t": {
+        "en": "Korea Visa Portal",
+        "ko": "대한민국 비자포털",
+        "ja": "韓国ビザポータル",
+        "zh": "韩国签证门户",
+        "tw": "韓國簽證門戶"
+       }
+      }
+     ],
+     "src": [
+      "keta",
+      "visa"
+     ]
+    },
+    {
+     "id": "card",
+     "t": {
+      "en": "Fill in the arrival card",
+      "ko": "입국신고서 쓰기",
+      "ja": "入国申告書を書く",
+      "zh": "填写入境卡",
+      "tw": "填寫入境卡"
+     },
+     "s": [
+      {
+       "en": "Do you have a valid K-ETA? Then you do not need this card. Skip it.",
+       "ko": "유효한 K-ETA가 있으면 이 신고서는 쓰지 않아도 됩니다. 넘어가세요.",
+       "ja": "有効なK-ETAがあれば、この申告書は不要です。",
+       "zh": "持有有效K-ETA者无需填写,可以跳过。",
+       "tw": "持有有效K-ETA者無需填寫,可以跳過。"
+      },
+      {
+       "en": "Fill in the paper card on the plane or at the airport. The online site is closed until 6 January 2027, and this date may change.",
+       "ko": "비행기나 공항에서 종이 신고서를 쓰세요. 온라인 사이트는 2027년 1월 6일까지 멈춰 있고, 날짜는 바뀔 수 있습니다.",
+       "ja": "機内か空港で紙の申告書を書いてください。オンラインは2027年1月6日まで停止中で、日程は変わることがあります。",
+       "zh": "请在飞机上或机场填写纸质入境卡。网站停用至2027年1月6日,日期可能变动。",
+       "tw": "請在飛機上或機場填寫紙本入境卡。網站停用至2027年1月6日,日期可能變動。",
+       "until": "2027-01-06"
+      },
+      {
+       "en": "Open the official site from 3 days before you land. If it opens, send the card online. If it does not, use the paper card on the plane or at the airport.",
+       "ko": "도착 3일 전부터 공식 사이트를 여세요. 열리면 온라인으로 내고, 열리지 않으면 비행기나 공항에서 종이 신고서를 쓰세요.",
+       "ja": "到着3日前から公式サイトを開いてください。開けばオンラインで提出し、開かなければ機内か空港で紙に書いてください。",
+       "zh": "抵达前3天起打开官方网站。能打开就在线提交;打不开则在飞机上或机场填写纸质卡。",
+       "tw": "抵達前3天起開啟官方網站。能開啟就線上提交;無法開啟則在飛機上或機場填寫紙本卡。",
+       "from": "2027-01-07"
+      },
+      {
+       "en": "It is free. A site that asks for money is not the official one.",
+       "ko": "무료입니다. 돈을 달라고 하는 곳은 공식 사이트가 아닙니다.",
+       "ja": "無料です。お金を請求するサイトは公式ではありません。",
+       "zh": "免费。要求付费的网站不是官方网站。",
+       "tw": "免費。要求付費的網站不是官方網站。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.e-arrivalcard.go.kr/",
+       "t": {
+        "en": "Official arrival card site",
+        "ko": "공식 입국신고 사이트",
+        "ja": "公式の入国申告サイト",
+        "zh": "官方入境卡网站",
+        "tw": "官方入境卡網站"
+       }
+      }
+     ],
+     "src": [
+      "earr"
+     ]
+    },
+    {
+     "id": "city",
+     "t": {
+      "en": "Go from Incheon Airport to Seoul",
+      "ko": "인천공항에서 서울 가기",
+      "ja": "仁川空港からソウルへ",
+      "zh": "从仁川机场到首尔",
+      "tw": "從仁川機場到首爾"
+     },
+     "s": [
+      {
+       "en": "To Seoul Station: Express train, ₩13,000. About 43 min from Terminal 1, 51 min from Terminal 2.",
+       "ko": "서울역으로 간다면 직통열차 13,000원. 1터미널에서 약 43분, 2터미널에서 약 51분입니다.",
+       "ja": "ソウル駅へ:直通列車13,000ウォン。第1ターミナルから約43分、第2から約51分。",
+       "zh": "到首尔站:直达列车13,000韩元。1号航站楼约43分钟,2号约51分钟。",
+       "tw": "到首爾站:直達列車13,000韓元。第1航廈約43分鐘,第2航廈約51分鐘。"
+      },
+      {
+       "en": "To Hongdae (Hongik Univ. Station) or Gimpo Airport Station: All-stop train. It runs more often. To Seoul Station it takes about 59 min and costs ₩4,750 from Terminal 1.",
+       "ko": "홍대(홍대입구역)나 김포공항역으로 간다면 일반열차. 더 자주 옵니다. 서울역까지는 1터미널에서 약 59분, 4,750원입니다.",
+       "ja": "弘大(弘大入口駅)・金浦空港駅へ:一般列車。本数も多いです。ソウル駅までは第1ターミナルから約59分、4,750ウォン。",
+       "zh": "到弘大(弘大入口站)或金浦机场站:普通列车,班次更多。从1号航站楼到首尔站约59分钟,4,750韩元。",
+       "tw": "到弘大(弘大入口站)或金浦機場站:普通列車,班次更多。從第1航廈到首爾站約59分鐘,4,750韓元。"
+      },
+      {
+       "en": "The last Express leaves about 22:40 (Terminal 2) and 22:48 (Terminal 1). Check the timetable for your day.",
+       "ko": "직통 막차는 2터미널 22:40, 1터미널 22:48쯤입니다. 타는 날 시간표를 확인하세요.",
+       "ja": "直通の最終は第2ターミナル22:40、第1ターミナル22:48頃。当日の時刻表を確認してください。",
+       "zh": "直达末班车约为2号航站楼22:40、1号航站楼22:48。请查看当天时刻表。",
+       "tw": "直達末班車約為2號航站樓22:40、1號航站樓22:48。請檢視當天時刻表。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.airportrailroad.com/",
+       "t": {
+        "en": "Airport train timetable",
+        "ko": "공항철도 시간표",
+        "ja": "空港鉄道の時刻表",
+        "zh": "机场铁路时刻表",
+        "tw": "機場鐵路時刻表"
+       }
+      },
+      {
+       "type": "stay"
+      }
+     ],
+     "src": [
+      "arex"
+     ]
+    },
+    {
+     "id": "other",
+     "t": {
+      "en": "Arriving in Busan or Jeju",
+      "ko": "부산이나 제주로 도착해요",
+      "ja": "釜山・済州に到着する",
+      "zh": "抵达釜山或济州",
+      "tw": "抵達釜山或濟州"
+     },
+     "s": [
+      {
+       "en": "Busan: airport buses leave from platform 3 on the 1st floor. Seomyeon ₩6,000, Haeundae ₩9,500. Pay by card.",
+       "ko": "부산: 공항버스는 1층 3번 승강장에서 탑니다. 서면 6,000원, 해운대 9,500원. 카드로 냅니다.",
+       "ja": "釜山:空港バスは1階3番乗り場。西面6,000ウォン、海雲台9,500ウォン。カード払いです。",
+       "zh": "釜山:机场巴士在1楼3号站台乘坐。西面6,000韩元,海云台9,500韩元。刷卡支付。",
+       "tw": "釜山:機場巴士在1樓3號月台搭乘。西面6,000韓元,海雲台9,500韓元。刷卡支付。"
+      },
+      {
+       "en": "Last bus from the airport: Haeundae 21:40, Seomyeon 21:30. The Seomyeon bus runs about every 70 minutes. Later than that, take a taxi.",
+       "ko": "공항에서 떠나는 막차는 해운대 21:40, 서면 21:30입니다. 서면 버스는 약 70분마다 있습니다. 그 뒤에는 택시를 타세요.",
+       "ja": "空港発の最終バスは海雲台行き21:40、西面行き21:30です。西面行きは約70分ごと。その後はタクシーを使ってください。",
+       "zh": "机场末班车:海云台21:40,西面21:30。西面巴士约70分钟一班。之后请乘出租车。",
+       "tw": "機場末班車:海雲台21:40,西面21:30。西面巴士約70分鐘一班。之後請搭計程車。"
+      },
+      {
+       "en": "Jeju: write your hotel in this guide, then open the route in Naver Map.",
+       "ko": "제주: 이 안내에 숙소를 적고 네이버 지도에서 길을 찾으세요.",
+       "ja": "済州:このガイドに宿を登録し、NAVERマップで経路を開いてください。",
+       "zh": "济州:在本指南中填写住宿,然后在NAVER地图中查看路线。",
+       "tw": "濟州:在本指南中填寫住宿,然後在NAVER地圖中查看路線。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110",
+       "t": {
+        "en": "Busan airport buses",
+        "ko": "부산 공항버스 시간",
+        "ja": "釜山の空港バス",
+        "zh": "釜山机场巴士",
+        "tw": "釜山機場巴士"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://www.airport.co.kr/jejueng/index.do",
+       "t": {
+        "en": "Jeju Airport",
+        "ko": "제주공항",
+        "ja": "済州空港",
+        "zh": "济州机场",
+        "tw": "濟州機場"
+       }
+      },
+      {
+       "type": "stay"
+      },
+      {
+       "type": "go",
+       "to": "move/taxi",
+       "t": {
+        "en": "How to take a taxi",
+        "ko": "택시 타는 법",
+        "ja": "タクシーの乗り方",
+        "zh": "如何乘出租车",
+        "tw": "如何搭計程車"
+       }
+      }
+     ],
+     "un": {
+      "en": "We could not check Jeju bus times, or whether foreign cards work on the Busan buses.",
+      "ko": "제주 버스 시간과 부산 공항버스에서 해외 카드가 되는지는 확인하지 못했습니다.",
+      "ja": "済州のバス時刻と、釜山の空港バスで海外カードが使えるかは確認できていません。",
+      "zh": "济州巴士时间以及釜山机场巴士能否使用境外卡尚未确认。",
+      "tw": "濟州巴士時間以及釜山機場巴士能否使用境外卡尚未確認。"
+     },
+     "src": [
+      "gimhae",
+      "jejuair"
+     ]
+    },
+    {
+     "id": "late",
+     "t": {
+      "en": "My flight lands late at night",
+      "ko": "밤늦게 도착해요",
+      "ja": "深夜に到着します",
+      "zh": "深夜抵达",
+      "tw": "深夜抵達"
+     },
+     "s": [
+      {
+       "en": "Tell your hotel first that you will be late.",
+       "ko": "먼저 숙소에 늦는다고 알리세요.",
+       "ja": "まず宿に遅れると伝えてください。",
+       "zh": "请先告诉住宿处您会晚到。",
+       "tw": "請先告訴住宿處您會晚到。"
+      },
+      {
+       "en": "After the last train, take a night bus from Incheon Airport. ₩17,000 to ₩18,000.",
+       "ko": "기차가 끊겼으면 인천공항에서 심야버스를 타세요. 17,000~18,000원입니다.",
+       "ja": "終電後は仁川空港から深夜バスへ。17,000〜18,000ウォンです。",
+       "zh": "末班车后,可从仁川机场乘坐深夜巴士。17,000至18,000韩元。",
+       "tw": "末班車後,可從仁川機場搭乘深夜巴士。17,000至18,000韓元。"
+      },
+      {
+       "en": "N6701 Seoul Station and Dongdaemun, N6002 Hongdae, N6000 Gangnam Express Bus Terminal, N6703 Jamsil.",
+       "ko": "N6701 서울역·동대문, N6002 홍대, N6000 강남고속버스터미널, N6703 잠실.",
+       "ja": "N6701 ソウル駅・東大門、N6002 弘大、N6000 江南高速バスターミナル、N6703 蚕室。",
+       "zh": "N6701 首尔站、东大门;N6002 弘大;N6000 江南高速巴士客运站;N6703 蚕室。",
+       "tw": "N6701 首爾站、東大門;N6002 弘大;N6000 江南高速巴士客運站;N6703 蠶室。"
+      },
+      {
+       "en": "They leave Terminal 2 between about 23:20 and 04:30, and Terminal 1 about 20 minutes later. One route can have a gap of 2 hours 20 minutes. Check your route.",
+       "ko": "2터미널에서 약 23:20~04:30에 떠나고, 1터미널은 약 20분 뒤입니다. 노선에 따라 2시간 20분까지 비기도 합니다. 시간표에서 내 노선을 보세요.",
+       "ja": "第2ターミナル発は23:20〜04:30ごろ、第1ターミナルは約20分後です。路線によっては2時間20分空くこともあります。自分の路線を時刻表で確認してください。",
+       "zh": "2号航站楼约23:20至04:30发车,1号航站楼约晚20分钟。有的路线间隔可达2小时20分钟。请查看您的路线。",
+       "tw": "2號航廈約23:20至04:30發車,1號航廈約晚20分鐘。有的路線間隔可達2小時20分鐘。請查看您的路線。"
+      },
+      {
+       "en": "Where to board: Terminal 2, bus terminal on B1 of the Transportation Center. Terminal 1, outside on the 1st floor. Buy a ticket at the booth or machine first.",
+       "ko": "타는 곳: 2터미널은 교통센터 지하 1층 버스터미널, 1터미널은 1층 바깥입니다. 매표소나 기계에서 표를 먼저 사세요.",
+       "ja": "乗り場: 第2ターミナルは交通センター地下1階のバスターミナル、第1ターミナルは1階の外です。先に窓口か券売機で切符を買ってください。",
+       "zh": "乘车处:2号航站楼在交通中心地下1层巴士站,1号航站楼在1楼室外。请先在售票处或售票机买票。",
+       "tw": "乘車處:2號航廈在交通中心地下1樓巴士站,1號航廈在1樓室外。請先在售票處或售票機買票。"
+      },
+      {
+       "en": "For a taxi, use only the official taxi stands. Do not follow someone who offers you a ride.",
+       "ko": "택시는 공식 승강장에서만 타세요. 먼저 다가와 태워 주겠다는 사람을 따라가지 마세요.",
+       "ja": "タクシーは公式乗り場だけで。声をかけてくる人にはついて行かないでください。",
+       "zh": "请只在官方出租车站乘车。不要跟随主动拉客的人。",
+       "tw": "請只在官方計程車站搭車。不要跟隨主動拉客的人。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.airport.kr/ap_en/1510/subview.do",
+       "t": {
+        "en": "Night bus times",
+        "ko": "심야버스 시간표",
+        "ja": "深夜バスの時刻",
+        "zh": "深夜巴士时间",
+        "tw": "深夜巴士時間"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "비행기가 늦어서 밤늦게 도착합니다. 체크인할 수 있나요?",
+       "t": {
+        "en": "My flight is late and I will arrive at night. Can I still check in?",
+        "ko": "",
+        "ja": "飛行機が遅れて夜遅く着きます。チェックインできますか?",
+        "zh": "航班延误,我会深夜到达。还能办理入住吗?",
+        "tw": "航班延誤,我會深夜到達。還能辦理入住嗎?"
+       }
+      },
+      {
+       "type": "go",
+       "to": "move/taxi",
+       "t": {
+        "en": "How to take a taxi",
+        "ko": "택시 타는 방법",
+        "ja": "タクシーの乗り方",
+        "zh": "如何乘坐出租车",
+        "tw": "如何乘坐計程車"
+       }
+      }
+     ],
+     "src": [
+      "icnbus",
+      "icntaxi"
+     ],
+     "un": {
+      "en": "Stop numbers. The airport’s map and text differ, and the page no longer shows a map for Terminal 1. Check the sign or ask when you buy the ticket.",
+      "ko": "정류장 번호입니다. 공항의 그림과 글이 서로 다르고, 1터미널 그림은 지금 화면에 없습니다. 표지판을 보거나 표를 살 때 물어보세요.",
+      "ja": "乗り場の番号。空港の図と説明文が違い、第1ターミナルの図は今のページにありません。案内板を見るか、切符を買うときに聞いてください。",
+      "zh": "站台号码。机场的图与文字不一致,目前页面上也没有1号航站楼的图。请看指示牌,或买票时询问。",
+      "tw": "乘車月台號碼。機場的圖與文字不一致,目前頁面上也沒有1號航廈的圖。請看指示牌,或買票時詢問。"
+     }
+    },
+    {
+     "id": "net",
+     "t": {
+      "en": "Get internet and a phone",
+      "ko": "인터넷과 전화 쓰기",
+      "ja": "ネットと電話を使う",
+      "zh": "上网和打电话",
+      "tw": "上網和打電話"
+     },
+     "s": [
+      {
+       "en": "Pick up a SIM or eSIM at the airport or before you fly.",
+       "ko": "공항이나 출발 전에 유심 또는 이심을 준비하세요.",
+       "ja": "空港または出発前にSIMかeSIMを用意してください。",
+       "zh": "在机场或出发前准备SIM卡或eSIM。",
+       "tw": "在機場或出發前準備SIM卡或eSIM。"
+      },
+      {
+       "en": "Some are data only and cannot make calls. If you want to phone hotels or shops, choose one with calls.",
+       "ko": "데이터만 되고 전화가 안 되는 것이 있습니다. 숙소나 가게에 전화하려면 통화가 되는 것을 고르세요.",
+       "ja": "データ専用で通話できないものがあります。宿や店に電話するなら通話付きを選んでください。",
+       "zh": "有些只有流量,不能打电话。若要致电酒店或商店,请选择含通话的套餐。",
+       "tw": "有些只能上網,不能打電話。若要致電酒店或商店,請選擇含通話的套餐。"
+      },
+      {
+       "en": "Data only? You can still get help by chat with 1330.",
+       "ko": "데이터만 되어도 1330 채팅으로 도움을 받을 수 있습니다.",
+       "ja": "データ専用でも、1330のチャットで助けてもらえます。",
+       "zh": "只有流量也可以通过1330聊天获得帮助。",
+       "tw": "只有網路流量也可以透過1330聊天獲得協助。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140632",
+       "t": {
+        "en": "Chat with 1330 (no call needed)",
+        "ko": "1330과 채팅하기 (전화 없이)",
+        "ja": "1330とチャット(電話不要)",
+        "zh": "与1330在线聊天(无需通话)",
+        "tw": "與1330線上聊天(無需通話)"
+       }
+      }
+     ],
+     "un": {
+      "en": "We do not compare prices.",
+      "ko": "요금은 비교하지 않았습니다.",
+      "ja": "料金は比較していません。",
+      "zh": "我们没有比较价格。",
+      "tw": "我們沒有比較價格。"
+     },
+     "src": []
+    },
+    {
+     "id": "pay",
+     "t": {
+      "en": "Pay for things, subway and bus",
+      "ko": "물건값과 교통비 내기",
+      "ja": "買い物と交通費の支払い",
+      "zh": "购物和交通付款",
+      "tw": "購物和交通付款"
+     },
+     "s": [
+      {
+       "en": "Most shops take foreign cards. Keep some cash too.",
+       "ko": "대부분의 가게에서 해외 카드를 받습니다. 현금도 조금 준비하세요.",
+       "ja": "多くの店で海外カードが使えます。現金も少し用意してください。",
+       "zh": "多数商店接受境外银行卡,也请准备一些现金。",
+       "tw": "多數商店接受海外信用卡,也請準備一些現金。"
+      },
+      {
+       "en": "Cash: change money at a bank or an authorised exchange office, with your passport. Or use an ATM with a “Global” sign or your card’s logo.",
+       "ko": "현금: 은행이나 공인 환전소에서 여권을 보여 주고 바꾸세요. 또는 “Global” 표시나 내 카드 로고가 있는 현금인출기를 쓰세요.",
+       "ja": "現金: 銀行か公認両替所で、パスポートを見せて両替します。または「Global」の表示かカードのロゴがあるATMを使ってください。",
+       "zh": "现金:持护照在银行或正规兑换处换钱,或使用有“Global”标志或您的卡标志的ATM。",
+       "tw": "現金:持護照在銀行或正規兌換處換錢,或使用有「Global」標誌或您的卡標誌的ATM。"
+      },
+      {
+       "en": "You cannot tap a foreign bank card at the subway gate or on a bus. Buy a T-money card at a convenience store.",
+       "ko": "해외 카드를 지하철 개찰구나 버스에 바로 댈 수는 없습니다. 편의점에서 티머니 카드를 사세요.",
+       "ja": "海外カードは改札やバスでそのまま使えません。コンビニでT-moneyカードを買ってください。",
+       "zh": "境外银行卡不能直接刷地铁闸机或公交。请在便利店购买T-money卡。",
+       "tw": "海外信用卡不能直接刷地鐵閘門或公車。請在便利商店購買T-money卡。"
+      },
+      {
+       "en": "Use cash to add money to T-money.",
+       "ko": "티머니 충전은 현금으로 하세요.",
+       "ja": "T-moneyのチャージは現金で。",
+       "zh": "请用现金为T-money充值。",
+       "tw": "請用現金為T-money充值。"
+      },
+      {
+       "en": "In Seoul, new machines on Lines 1–8 take foreign cards for single tickets and the Climate Card pass.",
+       "ko": "서울 1~8호선의 새 기계에서는 해외 카드로 1회권과 기후동행카드를 살 수 있습니다.",
+       "ja": "ソウル1〜8号線の新しい券売機では、海外カードで1回券と気候同行カードを買えます。",
+       "zh": "首尔1至8号线的新售票机可用境外卡购买单程票和气候同行卡。",
+       "tw": "首爾1至8號線的新售票機可用境外卡購買單程票和氣候同行卡。"
+      },
+      {
+       "en": "Those machines add a fee of about 3.7% for foreign cards. The Climate Card cannot be used to board at Incheon Airport.",
+       "ko": "이 기계는 해외 카드에 약 3.7% 수수료를 붙입니다. 기후동행카드로는 인천공항에서 탈 수 없습니다.",
+       "ja": "この機械は海外カードに約3.7%の手数料がかかります。気候同行カードは仁川空港からの乗車には使えません。",
+       "zh": "这些机器对境外卡加收约3.7%手续费。气候同行卡不能在仁川机场进站乘车。",
+       "tw": "這些機器對境外卡加收約3.7%手續費。氣候同行卡不能在仁川機場進站搭車。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "티머니 카드 한 장 주세요. 현금으로 충전도 해 주세요.",
+       "t": {
+        "en": "One T-money card, please. Please also add money with cash.",
+        "ko": "",
+        "ja": "T-moneyカードを1枚ください。現金でチャージもお願いします。",
+        "zh": "请给我一张T-money卡,并用现金充值。",
+        "tw": "請給我一張T-money卡,並用現金充值。"
+       }
+      }
+     ],
+     "src": [
+      "kiosk",
+      "tmoneyop",
+      "tmoney",
+      "climate",
+      "money",
+      "danurim"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "move",
+   "name": {
+    "en": "Get around",
+    "ko": "이동",
+    "ja": "移動",
+    "zh": "出行",
+    "tw": "出行"
+   },
+   "sub": {
+    "en": "Maps, taxi, train, bus",
+    "ko": "지도, 택시, 기차, 버스",
+    "ja": "地図・タクシー・電車・バス",
+    "zh": "地图、出租车、火车、巴士",
+    "tw": "地圖、計程車、火車、巴士"
+   },
+   "tasks": [
+    {
+     "id": "map",
+     "t": {
+      "en": "Find the way to a place",
+      "ko": "가고 싶은 곳 찾아가기",
+      "ja": "行きたい場所への行き方",
+      "zh": "查找前往目的地的路线",
+      "tw": "查詢前往目的地的路線"
+     },
+     "s": [
+      {
+       "en": "In Korea, use Naver Map. Google Maps cannot yet give full walking and driving directions here.",
+       "ko": "한국에서는 네이버 지도를 쓰세요. 구글 지도는 아직 도보와 자동차 길 안내가 온전하지 않습니다.",
+       "ja": "韓国ではNAVERマップを使ってください。Googleマップは徒歩と車の案内がまだ十分ではありません。",
+       "zh": "在韩国请使用NAVER地图。谷歌地图的步行和驾车导航尚不完善。",
+       "tw": "在韓國請使用NAVER地圖。Google地圖的步行和駕車導航尚不完善。"
+      },
+      {
+       "en": "Type a place below. Naver Map opens with it. Then tap Directions.",
+       "ko": "아래에 가고 싶은 곳을 적으면 네이버 지도가 열립니다. 거기서 길찾기를 누르세요.",
+       "ja": "下に場所を入力するとNAVERマップが開きます。そこで経路を押してください。",
+       "zh": "在下方输入地点,NAVER地图会打开,然后点击路线。",
+       "tw": "在下方輸入地點,NAVER地圖會開啟,然後點選路線。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "place"
+      },
+      {
+       "type": "go",
+       "to": "move/last",
+       "t": {
+        "en": "Last subway, or I missed it",
+        "ko": "지하철 막차, 놓쳤을 때",
+        "ja": "地下鉄の終電、逃したとき",
+        "zh": "地铁末班车,或错过了",
+        "tw": "地鐵末班車,或錯過了"
+       }
+      }
+     ],
+     "src": [
+      "naver",
+      "gmap"
+     ]
+    },
+    {
+     "id": "taxi",
+     "t": {
+      "en": "Take a taxi",
+      "ko": "택시 타기",
+      "ja": "タクシーに乗る",
+      "zh": "乘坐出租车",
+      "tw": "乘坐計程車"
+     },
+     "s": [
+      {
+       "en": "Call one with the k.ride app. It takes foreign cards and works in English, Japanese and Chinese.",
+       "ko": "k.ride 앱으로 부르세요. 해외 카드가 되고 영어, 일본어, 중국어로 쓸 수 있습니다.",
+       "ja": "k.rideアプリで呼べます。海外カード対応で、英語・日本語・中国語で使えます。",
+       "zh": "可用k.ride应用叫车,支持境外卡以及英语、日语、中文。",
+       "tw": "可用k.ride App叫車,支援境外卡以及英語、日語、中文。"
+      },
+      {
+       "en": "Or stop one on the street and show the driver your address.",
+       "ko": "길에서 잡았다면 기사님께 주소를 보여 주세요.",
+       "ja": "路上でタクシーを拾った場合は、運転手に住所を見せてください。",
+       "zh": "也可在路边拦车,向司机出示地址。",
+       "tw": "也可在路邊攔車,向司機出示地址。"
+      },
+      {
+       "en": "At the airport, use only the official taxi stands.",
+       "ko": "공항에서는 공식 택시 승강장만 이용하세요.",
+       "ja": "空港では公式タクシー乗り場だけを利用してください。",
+       "zh": "在机场请只使用官方出租车站。",
+       "tw": "在機場請只使用官方計程車站。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://kride.kakaomobility.com/",
+       "t": {
+        "en": "Get the k.ride app",
+        "ko": "k.ride 앱 받기",
+        "ja": "k.rideアプリを入手",
+        "zh": "下载k.ride应用",
+        "tw": "下載k.ride App"
+       }
+      },
+      {
+       "type": "staysay"
+      },
+      {
+       "type": "tool",
+       "n": "dest"
+      },
+      {
+       "type": "say",
+       "ko": "카드로 계산할게요. 영수증 주세요.",
+       "t": {
+        "en": "I will pay by card. A receipt, please.",
+        "ko": "",
+        "ja": "カードで払います。領収書をください。",
+        "zh": "我用银行卡付款,请给我收据。",
+        "tw": "我用信用卡付款,請給我收據。"
+       }
+      }
+     ],
+     "src": [
+      "kride",
+      "icntaxi"
+     ]
+    },
+    {
+     "id": "last",
+     "t": {
+      "en": "Last subway, or I missed it",
+      "ko": "지하철 막차, 놓쳤을 때",
+      "ja": "地下鉄の終電、逃したとき",
+      "zh": "地铁末班车,或错过了",
+      "tw": "地鐵末班車,或錯過了"
+     },
+     "s": [
+      {
+       "en": "The last train differs by station, direction and day. Some stop before the end of the line, so check the destination on the train.",
+       "ko": "막차 시각은 역, 방향, 요일마다 다릅니다. 종점까지 가지 않는 열차도 있으니 행선지를 확인하세요.",
+       "ja": "終電は駅、方向、曜日で違います。終点まで行かない電車もあるので、行き先を確認してください。",
+       "zh": "末班车因车站、方向和日期而不同。有的列车不到终点,请确认列车的目的地。",
+       "tw": "末班車因車站、方向和日期而不同。有的列車不到終點,請確認列車的目的地。"
+      },
+      {
+       "en": "Check it in Seoul: open the Seoul Metro site and search your station, or ask the station staff with the card.",
+       "ko": "서울에서 확인하기: 서울교통공사 누리집에서 역을 찾거나, 카드로 역 직원에게 물어보세요.",
+       "ja": "ソウルでの確認: ソウル交通公社のサイトで駅を探すか、カードで駅員に聞いてください。",
+       "zh": "在首尔查询:打开首尔交通公社网站搜索车站,或用卡片询问车站工作人员。",
+       "tw": "在首爾查詢:開啟首爾交通公社網站搜尋車站,或用卡片詢問車站工作人員。"
+      },
+      {
+       "en": "Missed it? Take a taxi and show your hotel. In Seoul, night buses that start with N also run from about midnight to 05:00.",
+       "ko": "놓쳤다면 택시를 타고 숙소를 보여 주세요. 서울에는 자정부터 05시 무렵까지 다니는 N번 심야버스도 있습니다.",
+       "ja": "逃したらタクシーに乗り、ホテルを見せてください。ソウルには0時ごろから5時ごろまで走る、Nで始まる深夜バスもあります。",
+       "zh": "错过了就乘出租车并出示酒店地址。在首尔,N开头的夜间巴士约从午夜开到05:00。",
+       "tw": "錯過了就搭計程車並出示飯店地址。在首爾,N開頭的夜間巴士約從午夜開到05:00。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.seoulmetro.co.kr/en/cyberStation.do",
+       "t": {
+        "en": "Seoul Metro: search a station (English)",
+        "ko": "서울교통공사 역 찾기(영어)",
+        "ja": "ソウル交通公社: 駅を探す(英語)",
+        "zh": "首尔交通公社:搜索车站(英语)",
+        "tw": "首爾交通公社:搜尋車站(英語)"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "막차가 몇 시인가요? 제가 가는 역까지 가나요?",
+       "t": {
+        "en": "What time is the last train? Does it go to my station?",
+        "ko": "막차가 몇 시인가요? 제가 가는 역까지 가나요?",
+        "ja": "終電は何時ですか? 私の行く駅まで行きますか?",
+        "zh": "末班车是几点?能到我要去的车站吗?",
+        "tw": "末班車是幾點?能到我要去的車站嗎?"
+       }
+      },
+      {
+       "type": "staysay"
+      },
+      {
+       "type": "go",
+       "to": "move/taxi",
+       "t": {
+        "en": "How to take a taxi",
+        "ko": "택시 타는 법",
+        "ja": "タクシーの乗り方",
+        "zh": "如何乘出租车",
+        "tw": "如何搭計程車"
+       }
+      }
+     ],
+     "un": {
+      "en": "Exact last train times. They change, so we do not list them here.",
+      "ko": "정확한 막차 시각입니다. 바뀌는 정보라 여기에 적지 않습니다.",
+      "ja": "正確な終電の時刻。変わるため、ここには載せていません。",
+      "zh": "准确的末班车时间。时间会变动,所以这里不列出。",
+      "tw": "準確的末班車時間。時間會變動,所以這裡不列出。"
+     },
+     "src": [
+      "metro",
+      "owl"
+     ]
+    },
+    {
+     "id": "train",
+     "t": {
+      "en": "Go to another city by train",
+      "ko": "기차로 다른 도시 가기",
+      "ja": "電車で他の都市へ",
+      "zh": "乘火车去其他城市",
+      "tw": "乘火車去其他城市"
+     },
+     "s": [
+      {
+       "en": "Book on the Korail website. Foreign cards work there.",
+       "ko": "코레일 사이트에서 예약하세요. 해외 카드가 됩니다.",
+       "ja": "コレールのサイトで予約できます。海外カードが使えます。",
+       "zh": "请在韩国铁道公社网站预订,可用境外卡。",
+       "tw": "請在韓國鐵道公社網站預訂,可用境外卡。"
+      },
+      {
+       "en": "When paying, choose the card “issued overseas”.",
+       "ko": "계산할 때 \"해외에서 발급한 카드\"를 고르세요.",
+       "ja": "支払いでは「海外発行」のカードを選んでください。",
+       "zh": "付款时请选择“境外发行”的银行卡。",
+       "tw": "付款時請選擇「境外發行」的信用卡。"
+      },
+      {
+       "en": "Check your station. Fast trains leave from Seoul, Yongsan and Suseo. Since September 2026, Suseo trains (formerly SRT) are sold there too.",
+       "ko": "타는 역을 꼭 확인하세요. 고속열차는 서울역, 용산역, 수서역에서 떠납니다. 2026년 9월부터 수서 열차(옛 SRT)도 여기서 함께 팝니다.",
+       "ja": "乗る駅を確認してください。高速列車はソウル駅・龍山駅・水西駅発です。2026年9月から水西発(旧SRT)も同じサイトで買えます。",
+       "zh": "请确认乘车站。高速列车从首尔站、龙山站和水西站出发。2026年9月起,水西列车(原SRT)也在此售票。",
+       "tw": "請確認乘車站。高速列車從首爾站、龍山站和水西站出發。2026年9月起,水西列車(原SRT)也在此售票。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.korail.com/global/eng/main",
+       "t": {
+        "en": "Korail booking",
+        "ko": "코레일 예약",
+        "ja": "コレール予約",
+        "zh": "韩国铁路订票",
+        "tw": "韓國鐵路訂票"
+       }
+      }
+     ],
+     "src": [
+      "korail"
+     ]
+    },
+    {
+     "id": "bus",
+     "t": {
+      "en": "Go to another city by bus",
+      "ko": "버스로 다른 도시 가기",
+      "ja": "バスで他の都市へ",
+      "zh": "乘巴士去其他城市",
+      "tw": "乘巴士去其他城市"
+     },
+     "s": [
+      {
+       "en": "See times and seats on Kobus. It has English, Japanese and Chinese.",
+       "ko": "코버스에서 시간과 자리를 보세요. 영어, 일본어, 중국어가 있습니다.",
+       "ja": "KOBUSで時間と座席を確認できます。英語・日本語・中国語があります。",
+       "zh": "在KOBUS查看班次和座位,有英语、日语、中文。",
+       "tw": "在KOBUS檢視班次和座位,有英語、日語、中文。"
+      },
+      {
+       "en": "If your card fails online, buy the ticket at the terminal.",
+       "ko": "인터넷에서 카드가 안 되면 터미널에서 표를 사세요.",
+       "ja": "オンラインでカードが使えなければ、ターミナルで買ってください。",
+       "zh": "若网上无法刷卡,请到车站购票。",
+       "tw": "若網上無法刷卡,請到車站購票。"
+      },
+      {
+       "en": "Before you go, check the last bus back.",
+       "ko": "가기 전에 돌아오는 막차를 확인하세요.",
+       "ja": "行く前に帰りの最終バスを確認してください。",
+       "zh": "出发前请确认返程末班车。",
+       "tw": "出發前請確認返程末班車。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.kobus.co.kr/",
+       "t": {
+        "en": "Express bus times",
+        "ko": "고속버스 시간 보기",
+        "ja": "高速バスの時間",
+        "zh": "高速巴士时刻",
+        "tw": "高速巴士時刻"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "이 표를 사고 싶어요. 돌아오는 마지막 버스는 몇 시인가요?",
+       "t": {
+        "en": "I want to buy this ticket. What time is the last bus back?",
+        "ko": "",
+        "ja": "この切符を買いたいです。帰りの最終バスは何時ですか?",
+        "zh": "我想买这张票。返程末班车是几点?",
+        "tw": "我想買這張票。返程末班車是幾點?"
+       }
+      }
+     ],
+     "un": {
+      "en": "We could not confirm that foreign cards work on the Kobus site.",
+      "ko": "코버스 사이트에서 해외 카드가 되는지는 확인하지 못했습니다.",
+      "ja": "KOBUSサイトで海外カードが使えるかは確認できていません。",
+      "zh": "KOBUS网站是否支持境外卡尚未确认。",
+      "tw": "KOBUS網站是否支援境外卡尚未確認。"
+     },
+     "src": [
+      "kobus"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stay",
+   "name": {
+    "en": "Stay",
+    "ko": "숙소",
+    "ja": "宿泊",
+    "zh": "住宿",
+    "tw": "住宿"
+   },
+   "sub": {
+    "en": "Find it, reach it, ask for help",
+    "ko": "찾기, 찾아가기, 부탁하기",
+    "ja": "探す・行く・頼む",
+    "zh": "寻找、前往、求助",
+    "tw": "尋找、前往、求助"
+   },
+   "tasks": [
+    {
+     "id": "mine",
+     "t": {
+      "en": "Save my hotel here",
+      "ko": "내 숙소 적어 두기",
+      "ja": "宿を登録する",
+      "zh": "保存我的住宿",
+      "tw": "儲存我的住宿"
+     },
+     "s": [
+      {
+       "en": "Write it once. We use it for the map, the taxi card and food nearby.",
+       "ko": "한 번만 적으면 지도, 택시, 근처 식당에 이어서 씁니다.",
+       "ja": "一度書けば、地図・タクシー・近くの食事に使えます。",
+       "zh": "只需填写一次,可用于地图、出租车和附近美食。",
+       "tw": "只需填寫一次,可用於地圖、計程車和附近美食。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "stay"
+      }
+     ],
+     "src": []
+    },
+    {
+     "id": "list",
+     "t": {
+      "en": "Find my hotel’s Korean address",
+      "ko": "내 숙소의 한국어 주소 찾기",
+      "ja": "宿の韓国語住所を探す",
+      "zh": "查找酒店的韩语地址",
+      "tw": "查找飯店的韓語地址"
+     },
+     "s": [
+      {
+       "en": "Choose the area. If your hotel is on the list, use it as your hotel.",
+       "ko": "지역을 고르세요. 목록에 있으면 내 숙소로 저장하세요.",
+       "ja": "地域を選んでください。宿が一覧にあれば、そのまま登録できます。",
+       "zh": "请选择地区。如果您的酒店在列表中,可直接设为我的住宿。",
+       "tw": "請選擇地區。如果您的飯店在清單中,可直接設為我的住宿。"
+      },
+      {
+       "en": "Search with the Korean name or the phone number. Well-known English names such as Lotte or Shilla also work. Match the phone number with your booking.",
+       "ko": "한국어 이름이나 전화번호로 찾으세요. Lotte, Shilla처럼 널리 알려진 영어 이름도 됩니다. 예약 확인서의 전화번호와 맞춰 보세요.",
+       "ja": "韓国語名か電話番号で探してください。Lotte、Shillaなど有名な英語名も使えます。予約の電話番号と照らし合わせてください。",
+       "zh": "请用韩语名称或电话号码查找。Lotte、Shilla等知名英文名也可以。请与预订单上的电话核对。",
+       "tw": "請用韓語名稱或電話號碼查詢。Lotte、Shilla等知名英文名也可以。請與訂單上的電話核對。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "hotels"
+      },
+      {
+       "type": "go",
+       "to": "stay/mine",
+       "t": {
+        "en": "Not on the list? Write it myself",
+        "ko": "목록에 없으면 직접 적기",
+        "ja": "リストにない? 自分で書く",
+        "zh": "不在列表中?自己填写",
+        "tw": "不在列表中?自己填寫"
+       }
+      }
+     ],
+     "un": {
+      "en": "This is a government list. It does not show open rooms or prices, and many small places are missing.",
+      "ko": "정부의 등록 목록입니다. 빈방과 가격은 알 수 없고 작은 숙소는 많이 빠져 있습니다.",
+      "ja": "政府の登録一覧です。空室や料金は分からず、小さな宿は多く含まれていません。",
+      "zh": "这是政府登记名单,不显示空房和价格,许多小型住宿未收录。",
+      "tw": "這是政府登記名單,不顯示空房和價格,許多小型住宿未收錄。"
+     },
+     "src": [
+      "hotels",
+      "jejustay"
+     ]
+    },
+    {
+     "id": "find",
+     "t": {
+      "en": "I have nowhere to sleep yet",
+      "ko": "아직 숙소가 없어요",
+      "ja": "まだ宿がありません",
+      "zh": "还没有住处",
+      "tw": "還沒有住處"
+     },
+     "s": [
+      {
+       "en": "Look near a subway station you will use often.",
+       "ko": "자주 쓸 지하철역 근처에서 찾으세요.",
+       "ja": "よく使う地下鉄駅の近くで探してください。",
+       "zh": "请在常用地铁站附近寻找。",
+       "tw": "請在常用地鐵站附近尋找。"
+      },
+      {
+       "en": "Before you pay, check the total price, late check-in and the cancel rule.",
+       "ko": "돈을 내기 전에 전체 금액, 늦은 체크인, 취소 조건을 보세요.",
+       "ja": "支払う前に、総額・遅いチェックイン・キャンセル条件を確認してください。",
+       "zh": "付款前请确认总价、深夜入住和取消规定。",
+       "tw": "付款前請確認總價、深夜入住和取消規定。"
+      },
+      {
+       "en": "Need a room tonight? Ask 1330.",
+       "ko": "오늘 밤 방이 급하면 1330에 물어보세요.",
+       "ja": "今夜の部屋が必要なら1330へ。",
+       "zh": "今晚急需房间,请咨询1330。",
+       "tw": "今晚急需房間,請諮詢1330。"
+      }
+     ],
+     "a": [
+      {
+       "type": "naver",
+       "q": "호텔",
+       "t": {
+        "en": "Hotels near me",
+        "ko": "내 근처 호텔",
+        "ja": "近くのホテル",
+        "zh": "附近酒店",
+        "tw": "附近酒店"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "오늘 밤 묵을 방이 있나요? 모두 얼마인가요?",
+       "t": {
+        "en": "Do you have a room for tonight? How much is it in total?",
+        "ko": "오늘 밤 묵을 방이 있나요? 모두 얼마인가요?",
+        "ja": "今夜泊まれる部屋はありますか?全部でいくらですか?",
+        "zh": "今晚有房间吗?一共多少钱?",
+        "tw": "今晚有房間嗎?一共多少錢?"
+       }
+      },
+      {
+       "type": "tel",
+       "n": "1330",
+       "t": {
+        "en": "Call 1330",
+        "ko": "1330 전화",
+        "ja": "1330に電話",
+        "zh": "拨打1330",
+        "tw": "撥打1330"
+       }
+      }
+     ],
+     "src": [
+      "t1330"
+     ]
+    },
+    {
+     "id": "ask",
+     "t": {
+      "en": "Ask the front desk",
+      "ko": "숙소에 부탁하기",
+      "ja": "フロントに頼む",
+      "zh": "向前台求助",
+      "tw": "向櫃檯求助"
+     },
+     "s": [
+      {
+       "en": "Show one of these cards.",
+       "ko": "아래 문장을 보여 주세요.",
+       "ja": "下の文を見せてください。",
+       "zh": "请出示下面的句子。",
+       "tw": "請出示下面的句子。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "체크인 전인데 짐을 맡길 수 있나요?",
+       "t": {
+        "en": "Can I leave my bags before check-in?",
+        "ko": "",
+        "ja": "チェックイン前に荷物を預けられますか?",
+        "zh": "入住前可以寄存行李吗?",
+        "tw": "入住前可以寄存行李嗎?"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "체크아웃한 뒤에 짐을 맡길 수 있나요?",
+       "t": {
+        "en": "Can I leave my bags after check-out?",
+        "ko": "",
+        "ja": "チェックアウト後に荷物を預けられますか?",
+        "zh": "退房后可以寄存行李吗?",
+        "tw": "退房後可以寄存行李嗎?"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "방에 문제가 있어요. 와서 봐 주시겠어요?",
+       "t": {
+        "en": "There is a problem in my room. Could you come and look?",
+        "ko": "",
+        "ja": "部屋に問題があります。見に来ていただけますか?",
+        "zh": "房间有问题,可以来看一下吗?",
+        "tw": "房間有問題,可以來看一下嗎?"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "택시를 불러 주시겠어요?",
+       "t": {
+        "en": "Could you call a taxi for me?",
+        "ko": "",
+        "ja": "タクシーを呼んでいただけますか?",
+        "zh": "可以帮我叫出租车吗?",
+        "tw": "可以幫我叫計程車嗎?"
+       }
+      },
+      {
+       "type": "go",
+       "to": "see/links",
+       "t": {
+        "en": "Lockers in subway stations",
+        "ko": "지하철역 짐 보관함",
+        "ja": "地下鉄駅のロッカー",
+        "zh": "地铁站寄存柜",
+        "tw": "地鐵站置物櫃"
+       }
+      }
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "name": {
+    "en": "Eat",
+    "ko": "식사",
+    "ja": "食事",
+    "zh": "用餐",
+    "tw": "用餐"
+   },
+   "sub": {
+    "en": "Find food, order, foods to avoid",
+    "ko": "찾기, 주문, 못 먹는 음식",
+    "ja": "探す・注文・食べられない物",
+    "zh": "找餐厅、点餐、忌口",
+    "tw": "找餐廳、點餐、忌口"
+   },
+   "tasks": [
+    {
+     "id": "near",
+     "t": {
+      "en": "Find something to eat now",
+      "ko": "지금 먹을 곳 찾기",
+      "ja": "今食べられる店を探す",
+      "zh": "现在找吃的",
+      "tw": "現在找吃的"
+     },
+     "s": [
+      {
+       "en": "Choose a dish. Naver Map shows places that serve it.",
+       "ko": "음식을 고르면 네이버 지도에서 파는 곳을 보여 줍니다.",
+       "ja": "料理を選ぶとNAVERマップに店が出ます。",
+       "zh": "选择菜品,NAVER地图会显示餐厅。",
+       "tw": "選擇菜品,NAVER地圖會顯示餐廳。"
+      },
+      {
+       "en": "Check “open now” and the last order time before you walk there.",
+       "ko": "걸어가기 전에 영업 중인지, 마지막 주문이 몇 시인지 보세요.",
+       "ja": "行く前に営業中か、ラストオーダーは何時か確認してください。",
+       "zh": "出发前请确认是否营业及最后点餐时间。",
+       "tw": "出發前請確認是否營業及最後點餐時間。"
+      },
+      {
+       "en": "Halal: a place in the list may not be certified. Ask the shop with the card.",
+       "ko": "할랄: 지도에 나와도 인증을 받지 않은 곳일 수 있습니다. 카드로 가게에 확인하세요.",
+       "ja": "ハラール: 地図に出ても認証を受けていない店があります。カードで店に確認してください。",
+       "zh": "清真:地图上列出的店未必有认证。请用卡片向店家确认。",
+       "tw": "清真:地圖上列出的店未必有認證。請用卡片向店家確認。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "food"
+      },
+      {
+       "type": "say",
+       "ko": "할랄 인증을 받은 식당인가요?\n돼지고기나 술을 쓰나요?",
+       "t": {
+        "en": "Are you halal certified? Do you use pork or alcohol?",
+        "ko": "할랄 인증을 받은 식당인가요?\n돼지고기나 술을 쓰나요?",
+        "ja": "ハラール認証を受けた店ですか? 豚肉やお酒を使いますか?",
+        "zh": "你们有清真认证吗?使用猪肉或酒吗?",
+        "tw": "你們有清真認證嗎?使用豬肉或酒嗎?"
+       }
+      }
+     ],
+     "src": [
+      "naver"
+     ]
+    },
+    {
+     "id": "price",
+     "t": {
+      "en": "Find low-price meals",
+      "ko": "싼 식당 찾기",
+      "ja": "安い食堂を探す",
+      "zh": "查找平价餐馆",
+      "tw": "查找平價餐館"
+     },
+     "s": [
+      {
+       "en": "Choose an area and a dish to see shops and prices.",
+       "ko": "지역과 음식을 고르면 식당과 가격이 나옵니다.",
+       "ja": "地域と料理を選ぶと、店と値段が出ます。",
+       "zh": "选择地区和菜品,即可查看餐馆和价格。",
+       "tw": "選擇地區和菜品,即可查看餐館和價格。"
+      },
+      {
+       "en": "Prices were listed on 30 September 2026. Check that it is open, and ask the total before you order.",
+       "ko": "2026년 9월 30일 기준 가격입니다. 영업 중인지 보고, 주문하기 전에 총액을 물어보세요.",
+       "ja": "2026年9月30日時点の値段です。営業中か確認し、注文前に総額を聞いてください。",
+       "zh": "价格以2026年9月30日为准。请确认是否营业,点餐前询问总价。",
+       "tw": "價格以2026年9月30日為準。請確認是否營業,點餐前詢問總價。"
+      },
+      {
+       "en": "A price may be for 100 g or for one portion, not a whole meal. Look at the amount next to the name.",
+       "ko": "값이 한 끼가 아니라 100g이나 1인분 가격일 수 있습니다. 이름 옆의 양을 보세요.",
+       "ja": "価格は1食分ではなく100gや1人前の場合があります。名前の横の量を見てください。",
+       "zh": "价格可能是100克或一人份,不一定是一餐。请看名称旁的分量。",
+       "tw": "價格可能是100克或一人份,不一定是一餐。請看名稱旁的份量。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "prices"
+      },
+      {
+       "type": "go",
+       "to": "eat/order",
+       "t": {
+        "en": "Ask before you order",
+        "ko": "주문하기 전에 묻기",
+        "ja": "注文前に聞く",
+        "zh": "点餐前询问",
+        "tw": "點餐前詢問"
+       }
+      }
+     ],
+     "un": {
+      "en": "Opening hours, last order and meals for one person are not in this list.",
+      "ko": "영업시간, 마지막 주문, 1인 주문 여부는 이 목록에 없습니다.",
+      "ja": "営業時間、ラストオーダー、一人注文の可否はこの一覧にありません。",
+      "zh": "此列表不含营业时间、最后点餐时间及是否接受单人用餐。",
+      "tw": "此清單不含營業時間、最後點餐時間及是否接受單人用餐。"
+     },
+     "src": [
+      "prices"
+     ]
+    },
+    {
+     "id": "order",
+     "t": {
+      "en": "Order, even if I am alone",
+      "ko": "혼자서도 주문하기",
+      "ja": "一人でも注文する",
+      "zh": "一个人也能点餐",
+      "tw": "一個人也能點餐"
+     },
+     "s": [
+      {
+       "en": "Cannot read the menu? Take a photo in a translation app such as Papago.",
+       "ko": "메뉴판을 읽기 어려우면 파파고 같은 번역 앱으로 사진을 찍으세요.",
+       "ja": "メニューが読めないときは、Papagoなどの翻訳アプリで写真を撮ってください。",
+       "zh": "看不懂菜单?用Papago等翻译应用拍照。",
+       "tw": "看不懂菜單?用Papago等翻譯應用程式拍照。"
+      },
+      {
+       "en": "Some dishes, such as grilled meat, are often sold only for two or more.",
+       "ko": "고기구이 같은 음식은 2인분부터 파는 곳이 많습니다.",
+       "ja": "焼肉などは2人前からの店が多いです。",
+       "zh": "烤肉等菜品通常需要至少点两人份。",
+       "tw": "烤肉等餐點通常至少要點兩人份。"
+      },
+      {
+       "en": "First ask about the smallest order and the total price. Order only when you agree.",
+       "ko": "먼저 가장 적은 주문량과 총액을 묻고, 괜찮을 때만 주문하세요.",
+       "ja": "まず最低注文数と合計金額を聞き、納得してから注文してください。",
+       "zh": "请先询问最低点餐量和总价,同意后再点餐。",
+       "tw": "請先詢問最低點餐量和總價,同意後再點餐。"
+      },
+      {
+       "en": "You do not need to tip. Some large hotels and upscale restaurants add a 10% service charge to the bill.",
+       "ko": "팁은 주지 않아도 됩니다. 큰 호텔과 고급 식당은 계산서에 봉사료 10%를 더하기도 합니다.",
+       "ja": "チップは要りません。大きなホテルや高級店では、会計に10%のサービス料が付くことがあります。",
+       "zh": "不需要给小费。部分大型酒店和高档餐厅会在账单中加收10%服务费。",
+       "tw": "不需要給小費。部分大型飯店和高檔餐廳會在帳單中加收10%服務費。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "order"
+      },
+      {
+       "type": "web",
+       "url": "https://papago.naver.com/",
+       "t": {
+        "en": "Papago translator",
+        "ko": "파파고 번역",
+        "ja": "Papago翻訳",
+        "zh": "Papago翻译",
+        "tw": "Papago翻譯"
+       }
+      }
+     ],
+     "src": [
+      "papago",
+      "danurim"
+     ]
+    },
+    {
+     "id": "avoid",
+     "t": {
+      "en": "Tell them what I cannot eat",
+      "ko": "못 먹는 음식 알리기",
+      "ja": "食べられない物を伝える",
+      "zh": "说明忌口",
+      "tw": "說明忌口"
+     },
+     "s": [
+      {
+       "en": "Choose the foods and show the card before you order.",
+       "ko": "음식을 고르고 주문하기 전에 화면을 보여 주세요.",
+       "ja": "食べ物を選び、注文前に見せてください。",
+       "zh": "选择食物,点餐前出示卡片。",
+       "tw": "選擇食物,點餐前出示卡片。"
+      },
+      {
+       "en": "Soy sauce, broth and batter often contain wheat, fish or meat. The card asks about them too.",
+       "ko": "간장, 국물, 튀김옷에는 밀, 생선, 고기가 들어 있는 일이 많습니다. 카드가 함께 물어봅니다.",
+       "ja": "しょうゆ、だし、揚げ衣には小麦、魚、肉が入っていることが多いです。カードで一緒に聞きます。",
+       "zh": "酱油、汤底和炸衣常含小麦、鱼或肉。卡片会一并询问。",
+       "tw": "醬油、湯底和炸衣常含小麥、魚或肉。卡片會一並詢問。"
+      },
+      {
+       "en": "If you have a serious allergy, carry your medicine. Staff may not know every ingredient. If the answer is unclear, do not eat it.",
+       "ko": "심한 알레르기가 있으면 약을 가지고 다니세요. 직원이 모든 재료를 알지는 못합니다. 답이 확실하지 않으면 먹지 마세요.",
+       "ja": "重いアレルギーがある方は薬を携帯してください。店員が全材料を知っているとは限りません。答えが曖昧なら食べないでください。",
+       "zh": "严重过敏者请随身携带药物。店员未必了解所有配料。若回答不明确,请不要食用。",
+       "tw": "嚴重過敏者請隨身攜帶藥物。店員未必瞭解所有配料。若回答不明確,請不要食用。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "avoid"
+      }
+     ],
+     "src": []
+    }
+   ]
+  },
+  {
+   "id": "see",
+   "name": {
+    "en": "See and shop",
+    "ko": "구경과 쇼핑",
+    "ja": "観光と買い物",
+    "zh": "观光购物",
+    "tw": "觀光購物"
+   },
+   "sub": {
+    "en": "Is it open? What is on? Tax refund",
+    "ko": "문 여나요? 볼거리, 세금 환급",
+    "ja": "営業中? 見どころ・免税",
+    "zh": "是否开放、看点、退税",
+    "tw": "是否開放、看點、退稅"
+   },
+   "tasks": [
+    {
+     "id": "open",
+     "t": {
+      "en": "Is it open when I get there?",
+      "ko": "도착할 때 열려 있을까요?",
+      "ja": "着いた時に開いている?",
+      "zh": "到达时开放吗?",
+      "tw": "到達時開放嗎?"
+     },
+     "s": [
+      {
+       "en": "Choose a place, date and time. We tell you if it is open, and what to do if not.",
+       "ko": "장소와 날짜, 시각을 고르면 여는지, 닫았다면 어떻게 할지 알려 줍니다.",
+       "ja": "場所・日付・時刻を選ぶと、開いているか、閉まっていればどうするかを案内します。",
+       "zh": "选择地点、日期和时间,查看是否开放及替代方案。",
+       "tw": "選擇地點、日期和時間,檢視是否開放及替代方案。"
+      },
+      {
+       "en": "It covers 11 destinations for now, including Gyeongbokgung, Manjanggul Cave and Haedong Yonggungsa.",
+       "ko": "지금은 경복궁, 만장굴, 해동용궁사 등 여행지 11곳입니다.",
+       "ja": "今は景福宮、万丈窟、海東龍宮寺など11か所です。",
+       "zh": "目前包括景福宫、万丈窟、海东龙宫寺等11处。",
+       "tw": "目前包括景福宮、萬丈窟、海東龍宮寺等11處。"
+      }
+     ],
+     "a": [
+      {
+       "type": "check"
+      }
+     ],
+     "un": {
+      "en": "For other places, open Naver Map and check the notice.",
+      "ko": "다른 곳은 네이버 지도에서 공지를 확인하세요.",
+      "ja": "その他の場所はNAVERマップでお知らせを確認してください。",
+      "zh": "其他地点请在NAVER地图查看公告。",
+      "tw": "其他地點請在NAVER地圖檢視公告。"
+     },
+     "src": [
+      "proto"
+     ]
+    },
+    {
+     "id": "ideas",
+     "t": {
+      "en": "What is there to see?",
+      "ko": "무엇을 볼까요?",
+      "ja": "何を見ようか",
+      "zh": "有什么可看的?",
+      "tw": "有什麼可看的?"
+     },
+     "s": [
+      {
+       "en": "The official tourism site has places, festivals and courses.",
+       "ko": "공식 관광 사이트에 장소, 축제, 코스가 있습니다.",
+       "ja": "公式観光サイトに名所・祭り・コースがあります。",
+       "zh": "官方旅游网站有景点、庆典和路线。",
+       "tw": "官方旅遊網站有景點、慶典和路線。"
+      },
+      {
+       "en": "Before going to a festival outside Seoul, check how you will get back.",
+       "ko": "서울 밖 축제에 가기 전에 돌아올 방법을 먼저 확인하세요.",
+       "ja": "ソウル以外の祭りに行く前に、帰りの手段を確認してください。",
+       "zh": "去首尔以外的庆典前,请先确认返程方式。",
+       "tw": "去首爾以外的慶典前,請先確認返程方式。"
+      }
+     ],
+     "a": [
+      {
+       "type": "visit"
+      },
+      {
+       "type": "go",
+       "to": "move/train",
+       "t": {
+        "en": "Go to another city by train",
+        "ko": "기차로 다른 도시 가기",
+        "ja": "電車で他の都市へ",
+        "zh": "乘火车去其他城市",
+        "tw": "乘火車去其他城市"
+       }
+      },
+      {
+       "type": "go",
+       "to": "move/bus",
+       "t": {
+        "en": "Go to another city by bus",
+        "ko": "버스로 다른 도시 가기",
+        "ja": "バスで他の都市へ",
+        "zh": "乘巴士去其他城市",
+        "tw": "乘巴士去其他城市"
+       }
+      }
+     ],
+     "src": [
+      "visit"
+     ]
+    },
+    {
+     "id": "tax",
+     "t": {
+      "en": "Get tax back when I shop",
+      "ko": "쇼핑하고 세금 돌려받기",
+      "ja": "買い物で免税を受ける",
+      "zh": "购物退税",
+      "tw": "購物退稅"
+     },
+     "s": [
+      {
+       "en": "Spend ₩15,000 or more on one receipt at a “Tax Free” shop. Bring your passport.",
+       "ko": "\"Tax Free\" 표시가 있는 가게에서 영수증 한 장에 15,000원 이상 사세요. 여권이 필요합니다.",
+       "ja": "「Tax Free」の店でレシート1枚15,000ウォン以上。パスポートが必要です。",
+       "zh": "在“Tax Free”商店单张收据满15,000韩元,需出示护照。",
+       "tw": "在「Tax Free」商店單張收據滿15,000韓元,需出示護照。"
+      },
+      {
+       "en": "Many shops take the tax off at once: under ₩1,000,000 each time, up to ₩5,000,000 for the trip. Then you do not claim it again at the airport.",
+       "ko": "바로 빼 주는 가게도 많습니다. 한 번에 100만 원 미만, 여행 전체 500만 원까지입니다. 이때는 공항에서 다시 신청하지 않습니다.",
+       "ja": "その場で税金の還付を受けられる店も多いです。1回100万ウォン未満、旅行全体で500万ウォンまで。その分は空港での手続きは不要です。",
+       "zh": "许多商店可当场退税:每次低于100万韩元,全程累计不超过500万韩元。已当场退税的无需在机场再办理。",
+       "tw": "許多商店可當場退稅:每次低於100萬韓元,全程累計不超過500萬韓元。已當場退稅的無需在機場再辦理。"
+      },
+      {
+       "en": "Otherwise, keep the refund slip. Do not open or use the goods. Leave Korea within 3 months.",
+       "ko": "아니면 환급 전표를 받아 두세요. 물건은 뜯거나 쓰지 말고, 3개월 안에 출국해야 합니다.",
+       "ja": "それ以外は還付伝票を保管。商品は開封・使用せず、3か月以内に出国してください。",
+       "zh": "否则请保留退税单。商品不要拆封或使用,并在3个月内离境。",
+       "tw": "否則請保留退稅單。商品不要拆封或使用,並在3個月內離境。"
+      },
+      {
+       "en": "It is for visitors staying less than 6 months.",
+       "ko": "한국에 6개월 미만 머무는 외국인이 받을 수 있습니다.",
+       "ja": "滞在6か月未満の外国人が対象です。",
+       "zh": "适用于停留不满6个月的外国人。",
+       "tw": "適用於停留不滿6個月的外國人。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "세금 환급 되나요? 여권 여기 있어요.",
+       "t": {
+        "en": "Can I get a tax refund? Here is my passport.",
+        "ko": "",
+        "ja": "免税できますか? パスポートはこちらです。",
+        "zh": "可以退税吗?这是我的护照。",
+        "tw": "可以退稅嗎?這是我的護照。"
+       }
+      }
+     ],
+     "src": [
+      "tax"
+     ]
+    },
+    {
+     "id": "links",
+     "t": {
+      "en": "Weather, lockers, prayer room, wheelchair, car",
+      "ko": "날씨, 짐 보관, 기도실, 휠체어, 렌터카",
+      "ja": "天気・ロッカー・祈祷室・車いす・レンタカー",
+      "zh": "天气、寄存、祈祷室、轮椅、租车",
+      "tw": "天氣、寄物、祈禱室、輪椅、租車"
+     },
+     "s": [
+      {
+       "en": "Open the official page you need. Most are in English.",
+       "ko": "필요한 공식 화면을 여세요. 대부분 영어입니다.",
+       "ja": "必要な公式ページを開いてください。多くは英語です。",
+       "zh": "打开您需要的官方页面。多为英语。",
+       "tw": "開啟您需要的官方頁面。多為英語。"
+      },
+      {
+       "en": "To drive you need a valid International Driving Permit or a licence Korea recognises. Rental companies may ask for more, such as age 21 or over. Check before you book.",
+       "ko": "운전하려면 유효한 국제운전면허증이나 한국이 인정하는 면허가 필요합니다. 렌터카 회사는 만 21세 이상 같은 조건을 더 두기도 합니다. 예약 전에 확인하세요.",
+       "ja": "運転には、有効な国際運転免許証か韓国が認める免許が必要です。レンタカー会社によっては21歳以上などの条件もあります。予約前に確認してください。",
+       "zh": "开车需要有效的国际驾照或韩国认可的驾照。租车公司可能另有要求,如年满21岁。预订前请确认。",
+       "tw": "開車需要有效的國際駕照或韓國認可的駕照。租車公司可能另有要求,如年滿21歲。預訂前請確認。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.weather.go.kr/neng/index.do",
+       "t": {
+        "en": "Weather forecast",
+        "ko": "날씨 예보",
+        "ja": "天気予報",
+        "zh": "天气预报",
+        "tw": "天氣預報"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://english.seoul.go.kr/service/movement/public-transportation/subway-storage-facilities/",
+       "t": {
+        "en": "Lockers in Seoul subway stations",
+        "ko": "서울 지하철역 짐 보관함",
+        "ja": "ソウルの地下鉄駅のロッカー",
+        "zh": "首尔地铁站寄存柜",
+        "tw": "首爾地鐵站置物櫃"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://www.airport.kr/ap_en/1536/subview.do",
+       "t": {
+        "en": "Prayer rooms at Incheon Airport",
+        "ko": "인천공항 기도실",
+        "ja": "仁川空港の祈祷室",
+        "zh": "仁川机场祈祷室",
+        "tw": "仁川機場祈禱室"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://english.visitseoul.net/accessible-seoul",
+       "t": {
+        "en": "Seoul with a wheelchair",
+        "ko": "휠체어로 다니는 서울",
+        "ja": "車いすで回るソウル",
+        "zh": "轮椅游首尔",
+        "tw": "輪椅遊首爾"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140664",
+       "t": {
+        "en": "Driving and rental cars",
+        "ko": "운전과 렌터카",
+        "ja": "運転とレンタカー",
+        "zh": "驾车与租车",
+        "tw": "駕車與租車"
+       }
+      }
+     ],
+     "un": {
+      "en": "Prayer rooms outside Incheon Airport, and lockers outside the Seoul subway.",
+      "ko": "인천공항 밖의 기도실과 서울 지하철 밖의 짐 보관함.",
+      "ja": "仁川空港以外の祈祷室と、ソウルの地下鉄以外のロッカー。",
+      "zh": "仁川机场以外的祈祷室,以及首尔地铁以外的寄存柜。",
+      "tw": "仁川機場以外的祈禱室,以及首爾地鐵以外的置物櫃。"
+     },
+     "src": [
+      "kma",
+      "locker",
+      "icnfac",
+      "access",
+      "drive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "name": {
+    "en": "I need help",
+    "ko": "도움이 필요할 때",
+    "ja": "困ったとき",
+    "zh": "需要帮助",
+    "tw": "需要幫助"
+   },
+   "sub": {
+    "en": "Ambulance, police, lost things, language",
+    "ko": "구급차, 경찰, 분실, 통역",
+    "ja": "救急車・警察・紛失・通訳",
+    "zh": "救护车、警察、失物、翻译",
+    "tw": "救護車、警察、失物、翻譯"
+   },
+   "tasks": [
+    {
+     "id": "sick",
+     "t": {
+      "en": "Someone is badly hurt or very ill",
+      "ko": "크게 다치거나 많이 아파요",
+      "ja": "大けが・重い病気",
+      "zh": "重伤或急病",
+      "tw": "重傷或急病"
+     },
+     "s": [
+      {
+       "en": "Call 119 now for an ambulance or the fire department.",
+       "ko": "지금 119에 전화하세요. 구급차와 소방차가 옵니다.",
+       "ja": "すぐ119へ。救急車と消防です。",
+       "zh": "请立即拨打119(救护车和消防)。",
+       "tw": "請立即撥打119(救護車和消防)。"
+      },
+      {
+       "en": "Say your language, for example “English”. An interpreter can join.",
+       "ko": "\"English\"처럼 쓰는 언어를 말하세요. 통역을 연결해 줍니다.",
+       "ja": "「Japanese」のように言語を伝えてください。通訳につながります。",
+       "zh": "请说出您的语言,如“Chinese”,可接通翻译。",
+       "tw": "請說出您的語言,如「Chinese」,可接通翻譯。"
+      },
+      {
+       "en": "If you cannot explain where you are, show this card to someone near you.",
+       "ko": "위치를 말하기 어려우면 가까운 사람에게 이 화면을 보여 주세요.",
+       "ja": "場所を説明できなければ、近くの人にこの画面を見せてください。",
+       "zh": "若说不清位置,请向身边的人出示此卡。",
+       "tw": "若說不清位置,請向身邊的人出示此卡。"
+      },
+      {
+       "en": "Read out or show the building name on a sign near you. If you are at your hotel, show its address.",
+       "ko": "가까운 간판의 건물 이름을 말하거나 보여 주세요. 숙소라면 숙소 주소를 보여 주세요.",
+       "ja": "近くの看板にある建物名を伝えるか見せてください。宿なら宿の住所を見せてください。",
+       "zh": "请说出或出示附近招牌上的建筑名称。如在住宿处,请出示其地址。",
+       "tw": "請說出或出示附近招牌上的建築名稱。如在住宿處,請出示其地址。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tel",
+       "n": "119",
+       "t": {
+        "en": "Call 119",
+        "ko": "119 전화",
+        "ja": "119に電話",
+        "zh": "拨打119",
+        "tw": "撥打119"
+       }
+      },
+      {
+       "type": "here",
+       "n": "119"
+      },
+      {
+       "type": "say",
+       "ko": "도와주세요. 119에 전화해서 이곳 위치를 알려 주세요.",
+       "t": {
+        "en": "Please help. Call 119 and tell them where we are.",
+        "ko": "",
+        "ja": "助けてください。119に電話して、この場所を伝えてください。",
+        "zh": "请帮帮我。请拨打119并告知这里的位置。",
+        "tw": "請幫幫我。請撥打119並告知這裡的位置。"
+       }
+      },
+      {
+       "type": "go",
+       "to": "help/silent",
+       "t": {
+        "en": "I cannot call or speak",
+        "ko": "전화하거나 말할 수 없어요",
+        "ja": "電話できない、話せない",
+        "zh": "我不能打电话或说话",
+        "tw": "我不能打電話或說話"
+       }
+      }
+     ],
+     "src": [
+      "emer"
+     ]
+    },
+    {
+     "id": "silent",
+     "t": {
+      "en": "I cannot call or speak",
+      "ko": "전화하거나 말할 수 없어요",
+      "ja": "電話できない、話せない",
+      "zh": "我不能打电话或说话",
+      "tw": "我不能打電話或說話"
+     },
+     "s": [
+      {
+       "en": "Show a card below to anyone near you. Try this first.",
+       "ko": "아래 카드를 가까운 사람에게 보여 주세요. 이 방법을 먼저 쓰세요.",
+       "ja": "下のカードを近くの人に見せてください。まずこの方法を試してください。",
+       "zh": "把下面的卡片给身边的人看。请先试这个方法。",
+       "tw": "把下面的卡片給身邊的人看。請先試這個方法。"
+      },
+      {
+       "en": "Ambulance or fire without a call: open the 119 website. Press “Language” and choose English, Japanese or Chinese. It is translated into Korean for 119.",
+       "ko": "전화 없이 119: 119안전신고센터를 여세요. “Language”에서 영어, 일본어, 중국어를 고를 수 있습니다. 쓴 글은 한국어로 번역되어 119에 전해집니다.",
+       "ja": "電話なしで救急・消防を呼ぶ: 119のサイトを開き、「Language」で英語・日本語・中国語を選びます。書いた内容は韓国語に訳されて119に届きます。",
+       "zh": "不打电话叫救护车或消防:打开119网站,按“Language”选择英语、日语或中文。内容会翻译成韩语传给119。",
+       "tw": "不打電話叫救護車或消防:開啟119網站,按「Language」選擇英語、日語或中文。內容會翻譯成韓語傳給119。"
+      },
+      {
+       "en": "Police without speaking: send a text to 112. Or call 112 and, when the officer asks, tap a number key twice.",
+       "ko": "말없이 경찰 부르기: 112로 문자를 보내세요. 또는 112에 전화한 뒤 경찰관의 안내에 따라 숫자 단추를 두 번 누르세요.",
+       "ja": "話さずに警察を呼ぶ: 112にショートメッセージを送ります。または112に電話し、警察官の案内に従って数字キーを2回押します。",
+       "zh": "不说话报警:给112发短信。或拨打112,按警察的提示按两下数字键。",
+       "tw": "不說話報警:給112傳簡訊。或撥打112,按警察的提示按兩下數字鍵。"
+      },
+      {
+       "en": "Write where you are first: a building name, a sign, or your hotel.",
+       "ko": "있는 곳부터 쓰세요. 건물 이름, 간판, 숙소 이름이면 됩니다.",
+       "ja": "まず今いる場所を書いてください。建物の名前、看板、ホテル名で大丈夫です。",
+       "zh": "先写您在哪里:建筑名、招牌或酒店名都可以。",
+       "tw": "先寫您在哪裡:建築名、招牌或飯店名都可以。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "말을 할 수 없어요. 119에 신고해 주세요.\n구급차나 소방차가 필요해요.",
+       "t": {
+        "en": "I cannot speak. Please call 119. I need an ambulance or the fire department.",
+        "ko": "말을 할 수 없어요. 119에 신고해 주세요.\n구급차나 소방차가 필요해요.",
+        "ja": "話せません。119に通報してください。救急車か消防車が必要です。",
+        "zh": "我不能说话。请帮我拨打119。我需要救护车或消防车。",
+        "tw": "我不能說話。請幫我撥打119。我需要救護車或消防車。"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "말을 할 수 없어요. 112에 신고해 주세요.\n경찰이 필요해요.",
+       "t": {
+        "en": "I cannot speak. Please call 112. I need the police.",
+        "ko": "말을 할 수 없어요. 112에 신고해 주세요.\n경찰이 필요해요.",
+        "ja": "話せません。112に通報してください。警察が必要です。",
+        "zh": "我不能说话。请帮我拨打112。我需要警察。",
+        "tw": "我不能說話。請幫我撥打112。我需要警察。"
+       }
+      },
+      {
+       "type": "here",
+       "n": "119"
+      },
+      {
+       "type": "web",
+       "url": "https://www.119.go.kr/Center119/",
+       "t": {
+        "en": "Report to 119 on the web",
+        "ko": "119 인터넷 신고",
+        "ja": "119にネットで通報する",
+        "zh": "网上向119求助",
+        "tw": "用網路向119報案"
+       }
+      },
+      {
+       "type": "sms",
+       "n": "112",
+       "t": {
+        "en": "Text 112 (police)",
+        "ko": "112에 문자 보내기(경찰)",
+        "ja": "112にメッセージを送る(警察)",
+        "zh": "给112发短信(警察)",
+        "tw": "給112傳簡訊(警察)"
+       }
+      }
+     ],
+     "un": {
+      "en": "We could not confirm that texts to 112 or 119 work with a foreign or data-only SIM, or that the 119 website works without a Korean phone number. If there is no quick answer, show a card.",
+      "ko": "외국 유심이나 데이터 전용 유심에서 112·119 문자가 되는지, 한국 전화번호 없이 119 인터넷 신고가 되는지는 확인하지 못했습니다. 바로 답이 없으면 카드를 보여 주세요.",
+      "ja": "海外SIMやデータ専用SIMから112・119にメッセージを送れるか、韓国の電話番号なしで119のサイトを使えるかは確認できていません。すぐ返事がなければカードを見せてください。",
+      "zh": "未能确认外国SIM卡或仅流量SIM卡能否给112、119发短信,也未能确认没有韩国电话号码能否使用119网站。若没有很快得到回复,请出示卡片。",
+      "tw": "未能確認外國SIM卡或僅數據SIM卡能否給112、119傳簡訊,也未能確認沒有韓國電話號碼能否使用119網站。若沒有很快得到回覆,請出示卡片。"
+     },
+     "src": [
+      "emer",
+      "fire",
+      "fireweb"
+     ]
+    },
+    {
+     "id": "police",
+     "t": {
+      "en": "Theft, threat or crime",
+      "ko": "도난, 위협, 범죄",
+      "ja": "盗難・脅迫・犯罪",
+      "zh": "盗窃、威胁或犯罪",
+      "tw": "盜竊、威脅或犯罪"
+     },
+     "s": [
+      {
+       "en": "Call 112. English and Chinese interpreters are available.",
+       "ko": "112에 전화하세요. 영어와 중국어 통역이 됩니다.",
+       "ja": "112へ。英語と中国語の通訳があります。",
+       "zh": "请拨打112,有英语和中文翻译。",
+       "tw": "請撥打112,有英語和中文翻譯。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tel",
+       "n": "112",
+       "t": {
+        "en": "Call 112",
+        "ko": "112 전화",
+        "ja": "112に電話",
+        "zh": "拨打112",
+        "tw": "撥打112"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "도와주세요. 112에 전화해 주세요.",
+       "t": {
+        "en": "Please help. Call 112 for me.",
+        "ko": "",
+        "ja": "助けてください。112に電話してください。",
+        "zh": "请帮帮我,请拨打112。",
+        "tw": "請幫幫我,請撥打112。"
+       }
+      },
+      {
+       "type": "go",
+       "to": "help/silent",
+       "t": {
+        "en": "I cannot call or speak",
+        "ko": "전화하거나 말할 수 없어요",
+        "ja": "電話できない、話せない",
+        "zh": "我不能打电话或说话",
+        "tw": "我不能打電話或說話"
+       }
+      }
+     ],
+     "src": [
+      "emer"
+     ]
+    },
+    {
+     "id": "alert",
+     "t": {
+      "en": "A loud alert came to my phone",
+      "ko": "휴대전화에 큰 경보가 울렸어요",
+      "ja": "スマホに大きな警報が届いた",
+      "zh": "手机收到很响的警报",
+      "tw": "手機收到很響的警報"
+     },
+     "s": [
+      {
+       "en": "It is a public safety message, for example about an earthquake, storm or fire. It is often in Korean.",
+       "ko": "지진, 태풍, 화재 등을 알리는 재난 문자입니다. 한국어로 오는 일이 많습니다.",
+       "ja": "地震、台風、火災などを知らせる防災メッセージです。韓国語で届くことが多いです。",
+       "zh": "这是关于地震、台风、火灾等的安全警报,多为韩语。",
+       "tw": "這是關於地震、颱風、火災等的安全警報,多為韓語。"
+      },
+      {
+       "en": "Show it to someone near you with the card below, or paste it into a translation app.",
+       "ko": "아래 카드와 함께 가까운 사람에게 보여 주거나 번역 앱에 붙여 넣으세요.",
+       "ja": "下のカードと一緒に近くの人に見せるか、翻訳アプリに貼り付けてください。",
+       "zh": "连同下面的卡片给身边的人看,或粘贴到翻译应用中。",
+       "tw": "連同下面的卡片給身邊的人看,或貼上到翻譯應用程式中。"
+      },
+      {
+       "en": "To read alerts in your language, get the government’s free “Emergency Ready App”. It has 22 languages.",
+       "ko": "내 말로 보려면 정부의 무료 앱 “Emergency Ready App”을 받으세요. 22개 언어로 나옵니다.",
+       "ja": "自分の言葉で読むには、政府の無料アプリ「Emergency Ready App」を入れてください。22言語に対応しています。",
+       "zh": "想用自己的语言看警报,请安装政府的免费应用“Emergency Ready App”,支持22种语言。",
+       "tw": "想用自己的語言看警報,請安裝政府的免費應用程式「Emergency Ready App」,支援22種語言。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "이 문자가 무슨 뜻인가요? 지금 대피해야 하나요?",
+       "t": {
+        "en": "What does this message say? Do I need to leave now?",
+        "ko": "이 문자가 무슨 뜻인가요? 지금 대피해야 하나요?",
+        "ja": "このメッセージはどういう意味ですか? 今すぐ避難が必要ですか?",
+        "zh": "这条信息是什么意思?我现在需要撤离吗?",
+        "tw": "這條訊息是什麼意思?我現在需要撤離嗎?"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://www.busan.go.kr/eng/bsnews01/1749801",
+       "t": {
+        "en": "About the Emergency Ready App (English)",
+        "ko": "Emergency Ready App 안내(영어)",
+        "ja": "Emergency Ready Appの案内(英語)",
+        "zh": "Emergency Ready App介绍(英语)",
+        "tw": "Emergency Ready App介紹(英語)"
+       }
+      },
+      {
+       "type": "tel",
+       "n": "1330",
+       "t": {
+        "en": "Call 1330",
+        "ko": "1330 전화",
+        "ja": "1330に電話",
+        "zh": "拨打1330",
+        "tw": "撥打1330"
+       }
+      }
+     ],
+     "src": [
+      "era"
+     ]
+    },
+    {
+     "id": "talk",
+     "t": {
+      "en": "I do not understand, or I am lost",
+      "ko": "말이 안 통하거나 길을 잃었어요",
+      "ja": "言葉が通じない・道に迷った",
+      "zh": "语言不通或迷路",
+      "tw": "語言不通或迷路"
+     },
+     "s": [
+      {
+       "en": "Call 1330, the Korea travel line. It helps in English, Japanese, Chinese and more, and can interpret.",
+       "ko": "관광안내 1330에 전화하세요. 영어, 일본어, 중국어 등으로 돕고 통역도 해 줍니다.",
+       "ja": "韓国観光案内1330へ。日本語・英語・中国語などで案内し、通訳もします。",
+       "zh": "拨打韩国旅游热线1330,提供中文、英语、日语等服务,也可协助翻译。",
+       "tw": "撥打韓國旅遊熱線1330,提供中文、英語、日語等服務,也可協助翻譯。"
+      },
+      {
+       "en": "Russian, Vietnamese, Thai and Malay/Indonesian are available from 08:00 to 19:00.",
+       "ko": "러시아어, 베트남어, 태국어, 말레이·인도네시아어는 08:00~19:00에 됩니다.",
+       "ja": "ロシア語・ベトナム語・タイ語・マレー/インドネシア語は8:00〜19:00です。",
+       "zh": "俄语、越南语、泰语、马来/印尼语服务时间为8:00至19:00。",
+       "tw": "俄語、越南語、泰語、馬來/印尼語服務時間為8:00至19:00。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tel",
+       "n": "1330",
+       "t": {
+        "en": "Call 1330",
+        "ko": "1330 전화",
+        "ja": "1330に電話",
+        "zh": "拨打1330",
+        "tw": "撥打1330"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140632",
+       "t": {
+        "en": "Chat with 1330 (no call needed)",
+        "ko": "1330과 채팅하기 (전화 없이)",
+        "ja": "1330とチャット(電話不要)",
+        "zh": "与1330在线聊天(无需通话)",
+        "tw": "與1330線上聊天(無需通話)"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "1330에 전화해서 통역을 부탁하고 싶어요.",
+       "t": {
+        "en": "I want to call 1330 for an interpreter.",
+        "ko": "",
+        "ja": "1330に電話して通訳をお願いしたいです。",
+        "zh": "我想拨打1330请求翻译。",
+        "tw": "我想撥打1330請求翻譯。"
+       }
+      }
+     ],
+     "un": {
+      "en": "Notices differ on night hours. Some say 24 hours, others until midnight.",
+      "ko": "밤 시간은 안내마다 다릅니다. 24시간이라는 곳도, 자정까지라는 곳도 있습니다.",
+      "ja": "夜間の時間は案内により異なります(24時間、または深夜0時まで)。",
+      "zh": "夜间服务时间说法不一,有的称24小时,有的称至午夜。",
+      "tw": "夜間服務時間說法不一,有的稱24小時,有的稱至午夜。"
+     },
+     "src": [
+      "t1330"
+     ]
+    },
+    {
+     "id": "doctor",
+     "t": {
+      "en": "I need a pharmacy or doctor",
+      "ko": "약국이나 병원이 필요해요",
+      "ja": "薬局や病院に行きたい",
+      "zh": "需要药店或医生",
+      "tw": "需要藥店或醫生"
+     },
+     "s": [
+      {
+       "en": "Search on the map. At night or on holidays, call before you go.",
+       "ko": "지도에서 찾으세요. 밤이나 휴일에는 가기 전에 전화하세요.",
+       "ja": "地図で探してください。夜や休日は行く前に電話を。",
+       "zh": "请在地图上查找。夜间或节假日请先致电。",
+       "tw": "請在地圖上查詢。夜間或節假日請先致電。"
+      },
+      {
+       "en": "119 can also tell you which hospitals and pharmacies are open.",
+       "ko": "문 연 병원과 약국은 119에서도 알려 줍니다.",
+       "ja": "開いている病院や薬局は119でも教えてくれます。",
+       "zh": "119也可告知正在营业的医院和药店。",
+       "tw": "119也可告知正在營業的醫院和藥店。"
+      }
+     ],
+     "a": [
+      {
+       "type": "naver",
+       "q": "약국",
+       "t": {
+        "en": "Pharmacies",
+        "ko": "약국 찾기",
+        "ja": "薬局",
+        "zh": "药店",
+        "tw": "藥店"
+       }
+      },
+      {
+       "type": "naver",
+       "q": "병원",
+       "t": {
+        "en": "Hospitals",
+        "ko": "병원 찾기",
+        "ja": "病院",
+        "zh": "医院",
+        "tw": "醫院"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://www.e-gen.or.kr/",
+       "t": {
+        "en": "Open hospitals and pharmacies (Korean site)",
+        "ko": "문 연 병원과 약국 (응급의료포털)",
+        "ja": "営業中の病院・薬局(韓国語サイト)",
+        "zh": "营业中的医院和药店(韩语网站)",
+        "tw": "營業中的醫院和藥局(韓語網站)"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "몸이 아파요. 가까운 병원이 어디인가요?",
+       "t": {
+        "en": "I feel sick. Where is the nearest hospital?",
+        "ko": "",
+        "ja": "具合が悪いです。近くの病院はどこですか?",
+        "zh": "我不舒服,最近的医院在哪里?",
+        "tw": "我不舒服,最近的醫院在哪裡?"
+       }
+      }
+     ],
+     "src": [
+      "egen"
+     ]
+    },
+    {
+     "id": "lost",
+     "t": {
+      "en": "I lost something",
+      "ko": "물건을 잃어버렸어요",
+      "ja": "物をなくした",
+      "zh": "丢了东西",
+      "tw": "丟了東西"
+     },
+     "s": [
+      {
+       "en": "On a subway or bus: tell the station staff or the bus company first, as soon as you can.",
+       "ko": "지하철이나 버스라면 역 직원이나 버스 회사에 되도록 빨리 먼저 알리세요.",
+       "ja": "地下鉄・バスなら、まず駅員やバス会社にできるだけ早く。",
+       "zh": "若在地铁或巴士上,请尽快先告知车站工作人员或巴士公司。",
+       "tw": "若在地鐵或巴士上,請儘快先告知車站工作人員或巴士公司。"
+      },
+      {
+       "en": "Then ask at the nearest police station. Police also list found items online.",
+       "ko": "그다음 가까운 경찰서에 물어보세요. 경찰은 주운 물건을 인터넷에도 올립니다.",
+       "ja": "次に最寄りの警察署へ。警察は拾得物をネットにも掲載しています。",
+       "zh": "然后到最近的警察局询问,警方也会在网上公布拾获物品。",
+       "tw": "然後到最近的警察局詢問,警方也會在網上公佈拾獲物品。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "물건을 잃어버렸어요. 어디에 신고하면 되나요?",
+       "t": {
+        "en": "I lost something. Where can I report it?",
+        "ko": "",
+        "ja": "物をなくしました。どこに届ければいいですか?",
+        "zh": "我丢了东西,应该去哪里报失?",
+        "tw": "我丟了東西,應該去哪裡報失?"
+       }
+      },
+      {
+       "type": "web",
+       "url": "https://minwon24.police.go.kr/",
+       "t": {
+        "en": "Police online service (many languages)",
+        "ko": "경찰민원24 (여러 언어)",
+        "ja": "警察のオンライン窓口(多言語)",
+        "zh": "警方网上服务(多语言)",
+        "tw": "警方線上服務(多語言)"
+       }
+      },
+      {
+       "type": "tel",
+       "n": "1330",
+       "t": {
+        "en": "Call 1330",
+        "ko": "1330 전화",
+        "ja": "1330に電話",
+        "zh": "拨打1330",
+        "tw": "撥打1330"
+       }
+      }
+     ],
+     "src": [
+      "lost"
+     ]
+    },
+    {
+     "id": "passport",
+     "t": {
+      "en": "I lost my passport",
+      "ko": "여권을 잃어버렸어요",
+      "ja": "パスポートをなくした",
+      "zh": "护照丢了",
+      "tw": "護照丟了"
+     },
+     "s": [
+      {
+       "en": "Report it at the nearest police station and ask for a written record.",
+       "ko": "가까운 경찰서에 신고하고 확인서를 받으세요.",
+       "ja": "最寄りの警察署に届け、証明書をもらってください。",
+       "zh": "到最近的警察局报失并索取书面证明。",
+       "tw": "到最近的警察局報失並索取書面證明。"
+      },
+      {
+       "en": "Then contact your embassy or consulate for a new travel document. Ask them if you need the police record.",
+       "ko": "그다음 자기 나라 대사관이나 영사관에 연락해 새 여행 서류를 받으세요. 경찰 확인서가 필요한지도 물어보세요.",
+       "ja": "次に自国の大使館か領事館に連絡し、新しい渡航書類を受けてください。警察の証明書が必要かも聞いてください。",
+       "zh": "然后联系本国大使馆或领事馆补办旅行证件,并询问是否需要警方证明。",
+       "tw": "然後聯絡本國大使館或領事館補辦旅行證件,並詢問是否需要警方證明。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "여권을 잃어버렸어요. 분실 신고를 하고 확인서를 받고 싶어요.",
+       "t": {
+        "en": "I lost my passport. I want to report it and get a written record.",
+        "ko": "",
+        "ja": "パスポートをなくしました。届け出て証明書をもらいたいです。",
+        "zh": "我的护照丢了,我想报失并领取证明。",
+        "tw": "我的護照丟了,我想報失並領取證明。"
+       }
+      },
+      {
+       "type": "naver",
+       "q": "대사관",
+       "t": {
+        "en": "Embassies on the map",
+        "ko": "지도에서 대사관 찾기",
+        "ja": "地図で大使館を探す",
+        "zh": "在地图上查找使馆",
+        "tw": "在地圖上查詢使館"
+       }
+      }
+     ],
+     "src": [
+      "lost"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leave",
+   "name": {
+    "en": "Go home",
+    "ko": "귀국",
+    "ja": "帰国",
+    "zh": "回国",
+    "tw": "回國"
+   },
+   "sub": {
+    "en": "To the airport, refund, leftover card",
+    "ko": "공항으로, 환급, 남은 교통카드",
+    "ja": "空港へ・還付・残ったカード",
+    "zh": "去机场、退税、剩余交通卡",
+    "tw": "去機場、退稅、剩餘交通卡"
+   },
+   "tasks": [
+    {
+     "id": "when",
+     "t": {
+      "en": "When should I leave for the airport?",
+      "ko": "언제 출발하면 될까요?",
+      "ja": "いつ出発すればいい?",
+      "zh": "什么时候出发去机场?",
+      "tw": "什麼時候出發去機場?"
+     },
+     "s": [
+      {
+       "en": "Enter your flight time and travel time. We count back for you.",
+       "ko": "비행기 시각과 이동 시간을 넣으면 거꾸로 계산해 드립니다.",
+       "ja": "出発時刻と移動時間を入れると逆算します。",
+       "zh": "输入起飞时间和路程时间,我们为您倒推。",
+       "tw": "輸入起飛時間和路程時間,我們為您倒推。"
+      }
+     ],
+     "a": [
+      {
+       "type": "tool",
+       "n": "leave"
+      }
+     ],
+     "src": []
+    },
+    {
+     "id": "term",
+     "t": {
+      "en": "Terminal 1 or 2 at Incheon Airport?",
+      "ko": "인천공항 1터미널? 2터미널?",
+      "ja": "仁川空港は第1? 第2ターミナル?",
+      "zh": "仁川机场1号还是2号航站楼?",
+      "tw": "仁川機場1號還是2號航廈?"
+     },
+     "s": [
+      {
+       "en": "Look for T1 or T2 on your ticket. Or search your flight number on the airport site. Do not guess from the airline name.",
+       "ko": "항공권에서 T1, T2를 찾으세요. 또는 공항 누리집에서 편명을 찾으세요. 항공사 이름으로 짐작하지 마세요.",
+       "ja": "航空券のT1・T2を見てください。または空港サイトで便名を探してください。航空会社の名前で決めつけないでください。",
+       "zh": "查看机票上的T1或T2,或在机场网站搜索航班号。不要凭航空公司名称猜测。",
+       "tw": "查看機票上的T1或T2,或在機場網站搜尋航班編號。不要憑航空公司名稱猜測。"
+      },
+      {
+       "en": "Wrong terminal? Free bus from the 3rd floor: Terminal 1 Gate 8, Terminal 2 Gate 7. About every 7 to 20 minutes, from 04:30 to 23:20.",
+       "ko": "잘못 갔다면 3층에서 무료 버스를 타세요. 1터미널은 8번 문, 2터미널은 7번 문 앞입니다. 04:30~23:20에 약 7~20분마다 있습니다.",
+       "ja": "間違えたら3階から無料バスに乗れます。第1は8番出口、第2は7番出口の前。04:30〜23:20に約7〜20分ごとです。",
+       "zh": "走错了?在3楼乘免费巴士:1号航站楼8号门、2号航站楼7号门。04:30至23:20,约每7至20分钟一班。",
+       "tw": "走錯了?在3樓乘免費巴士:1號航廈8號門、2號航廈7號門。04:30至23:20,約每7至20分鐘一班。"
+      },
+      {
+       "en": "Or take the airport train: about 6 minutes, ₩1,050. Wait times are extra.",
+       "ko": "또는 공항철도를 타세요. 약 6분, 1,050원이며 기다리는 시간은 따로입니다.",
+       "ja": "または空港鉄道で約6分、₩1,050。待ち時間は別です。",
+       "zh": "或乘机场铁路:约6分钟,₩1,050,候车时间另计。",
+       "tw": "或乘機場鐵路:約6分鐘,₩1,050,候車時間另計。"
+      }
+     ],
+     "a": [
+      {
+       "type": "web",
+       "url": "https://www.airport.kr/ap_en/1396/subview.do",
+       "t": {
+        "en": "Find my flight (English)",
+        "ko": "내 항공편 찾기(영어)",
+        "ja": "便を探す(英語)",
+        "zh": "查找航班(英语)",
+        "tw": "查詢航班(英語)"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "제 비행기는 1터미널인가요, 2터미널인가요?\n다른 터미널로 가는 무료 버스는 어디에서 타나요?",
+       "t": {
+        "en": "Is my flight at Terminal 1 or 2? Where is the free bus to the other terminal?",
+        "ko": "제 비행기는 1터미널인가요, 2터미널인가요?\n다른 터미널로 가는 무료 버스는 어디에서 타나요?",
+        "ja": "私の便は第1ですか、第2ですか? もう一方のターミナルへの無料バスはどこですか?",
+        "zh": "我的航班在1号还是2号航站楼?去另一航站楼的免费巴士在哪里坐?",
+        "tw": "我的航班在1號還是2號航廈?去另一航廈的免費巴士在哪裡坐?"
+       }
+      }
+     ],
+     "src": [
+      "icnflt",
+      "icnbus4",
+      "icnterm"
+     ]
+    },
+    {
+     "id": "refund",
+     "t": {
+      "en": "Get my tax refund at the airport",
+      "ko": "공항에서 세금 환급받기",
+      "ja": "空港で税金の還付",
+      "zh": "在机场退税",
+      "tw": "在機場退稅"
+     },
+     "s": [
+      {
+       "en": "Did the shop already take the tax off? Then there is nothing to do for that purchase.",
+       "ko": "가게에서 이미 세금을 빼 주었다면 그 물건은 할 일이 없습니다.",
+       "ja": "店ですでに税金分が引かれていれば、その商品の手続きは不要です。",
+       "zh": "如果商店已当场退税,该商品无需再办理。",
+       "tw": "如果商店已當場退稅,該商品無需再辦理。"
+      },
+      {
+       "en": "Goods in your carry-on: check in, then take your passport, slips and goods to the refund machine in the departure hall.",
+       "ko": "물건을 들고 탈 때: 체크인한 뒤 여권, 전표, 물건을 가지고 출국장 환급 기계로 가세요.",
+       "ja": "機内に持ち込む場合:チェックイン後、パスポート・伝票・商品を持って出発ロビーの還付機へ。",
+       "zh": "随身携带商品:办理登机后,带着护照、退税单和商品到出发大厅的退税机。",
+       "tw": "隨身攜帶商品:辦理登機後,帶著護照、退稅單和商品到出境大廳的退稅機。"
+      },
+      {
+       "en": "Goods in a checked bag: tell the airline staff first. Get the bag tag, take the bag back, and go to the machine with it.",
+       "ko": "물건을 부칠 때: 항공사 직원에게 먼저 말하세요. 가방에 꼬리표를 붙이고 가방을 돌려받아 함께 기계로 가세요.",
+       "ja": "預ける場合:まず航空会社に伝えてください。荷物タグを付けて荷物を返してもらい、一緒に還付機へ。",
+       "zh": "托运商品:请先告诉航空公司。贴好行李牌后取回行李,带着它到退税机。",
+       "tw": "託運商品:請先告訴航空公司。貼好行李牌後取回行李,帶著它到退稅機。"
+      },
+      {
+       "en": "If the machine sends you to customs, show the goods there, unopened. Then put the checked bag on the large belt next to customs, not back in the airline line.",
+       "ko": "기계가 세관으로 가라고 하면 뜯지 않은 물건을 보여 주세요. 그다음 부칠 가방은 항공사 줄이 아니라 세관 옆 큰 벨트에 올리세요.",
+       "ja": "税関に行くよう出たら、未開封の商品を見せてください。その後、預ける荷物は航空会社の列ではなく税関横の大型ベルトへ。",
+       "zh": "如提示前往海关,请出示未拆封的商品。之后把托运行李放到海关旁的大型传送带,不要回航空公司柜台排队。",
+       "tw": "如提示前往海關,請出示未拆封的商品。之後把託運行李放到海關旁的大型輸送帶,不要回航空公司櫃檯排隊。"
+      },
+      {
+       "en": "Collect the money after security. Incheon Terminal 1: near Gate 28, desk until 22:00. Terminal 2: near Gate 253, desk until 21:30. The machines run 24 hours.",
+       "ko": "돈은 보안검색 뒤에 받습니다. 인천 1터미널은 28번 탑승구 근처, 창구는 22:00까지. 2터미널은 253번 근처, 창구는 21:30까지. 기계는 24시간입니다.",
+       "ja": "お金は保安検査の後に受け取ります。仁川第1は28番ゲート付近(窓口22:00まで)、第2は253番付近(窓口21:30まで)。機械は24時間。",
+       "zh": "安检后领取退税。仁川1号航站楼:28号登机口附近,柜台至22:00。2号:253号附近,柜台至21:30。机器24小时。",
+       "tw": "安檢後領取退稅。仁川第1航廈:28號登機門附近,櫃檯至22:00。第2航廈:253號附近,櫃檯至21:30。機器24小時。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "부치는 가방 안에 세금 환급 물건이 있어요. 꼬리표를 붙이고 가방을 돌려주세요.",
+       "t": {
+        "en": "There are tax refund goods in my checked bag. Please tag it and give it back to me.",
+        "ko": "부치는 가방 안에 세금 환급 물건이 있어요. 꼬리표를 붙이고 가방을 돌려주세요.",
+        "ja": "預ける荷物に還付対象の商品があります。タグを付けて荷物を返してください。",
+        "zh": "托运行李里有退税商品,请贴上行李牌后把行李还给我。",
+        "tw": "託運行李裡有退稅商品,請貼上行李牌後把行李還給我。"
+       }
+      },
+      {
+       "type": "say",
+       "ko": "세금 환급은 어디에서 받나요?",
+       "t": {
+        "en": "Where do I get the tax refund?",
+        "ko": "",
+        "ja": "税金の還付はどこですか?",
+        "zh": "在哪里办理退税?",
+        "tw": "在哪裡辦理退稅?"
+       }
+      }
+     ],
+     "src": [
+      "tax",
+      "icntax"
+     ]
+    },
+    {
+     "id": "left",
+     "t": {
+      "en": "Money left on my transit card",
+      "ko": "교통카드에 남은 돈",
+      "ja": "交通カードの残額",
+      "zh": "交通卡余额",
+      "tw": "交通卡餘額"
+     },
+     "s": [
+      {
+       "en": "Ask at a convenience store for a refund. A small fee is taken.",
+       "ko": "편의점에서 환불해 달라고 하세요. 수수료가 조금 있습니다.",
+       "ja": "コンビニで払い戻しを頼めます。少額の手数料がかかります。",
+       "zh": "可在便利店申请退款,会收取少量手续费。",
+       "tw": "可在便利商店申請退款,會收取少量手續費。"
+      },
+      {
+       "en": "T-money: shops refund only up to ₩20,000–30,000, depending on the store. If you have more, go to a subway station customer center or Tmoney Town near Seoul Station Exit 10. EZL card: shops refund only less than ₩20,000.",
+       "ko": "티머니는 편의점에 따라 2만~3만 원까지만 돌려줍니다. 더 많이 남았으면 지하철역 고객센터나 서울역 10번 출구 근처 티머니타운으로 가세요. 이즐 카드는 편의점에서 2만 원 미만만 돌려줍니다.",
+       "ja": "T-moneyのコンビニ返金は店により₩20,000~30,000まで。それより多いときは、地下鉄駅のお客様センターか、ソウル駅10番出口近くのTmoney Townへ。EZLカードはコンビニで₩20,000未満だけ返金できます。",
+       "zh": "T-money在便利店最多只能退₩20,000~30,000,因店而异。余额更多时,请到地铁站客服中心或首尔站10号出口附近的Tmoney Town。EZL卡在便利店只能退不足₩20,000的余额。",
+       "tw": "T-money在便利商店最多只能退₩20,000~30,000,依店家而異。餘額更多時,請到地鐵站客服中心或首爾站10號出口附近的Tmoney Town。EZL卡在便利商店只能退不足₩20,000的餘額。"
+      },
+      {
+       "en": "Or keep the card for your next visit.",
+       "ko": "다음 여행 때 쓰도록 간직해도 됩니다.",
+       "ja": "次の旅行のために取っておくこともできます。",
+       "zh": "也可留到下次旅行使用。",
+       "tw": "也可留到下次旅行使用。"
+      }
+     ],
+     "a": [
+      {
+       "type": "say",
+       "ko": "티머니 잔액을 환불해 주세요.",
+       "t": {
+        "en": "Please refund the money left on this T-money card.",
+        "ko": "",
+        "ja": "T-moneyの残額を払い戻してください。",
+        "zh": "请退还T-money卡的余额。",
+        "tw": "請退還T-money卡的餘額。"
+       }
+      }
+     ],
+     "un": {
+      "en": "Not every shop may do this.",
+      "ko": "모든 편의점에서 되는지는 확인하지 못했습니다.",
+      "ja": "すべての店で可能かは確認できていません。",
+      "zh": "尚未确认是否所有店铺都可办理。",
+      "tw": "尚未確認是否所有店鋪都可辦理。"
+     },
+     "src": [
+      "tmoneyop",
+      "vkcard"
+     ]
+    }
+   ]
+  }
+ ],
+ "src": {
+  "earr": [
+   "e-Arrival Card",
+   "https://www.e-arrivalcard.go.kr/"
+  ],
+  "arex": [
+   "Airport Railroad (AREX)",
+   "https://www.airportrailroad.com/"
+  ],
+  "kiosk": [
+   "Seoul City, 2026-03-16",
+   "https://www.seoul.go.kr/news/news_report.do?nttNo=454185&srchCtgry=467"
+  ],
+  "tmoney": [
+   "Easy Korea Trip, 2026-11",
+   "https://easykoreatrip.com/transport/t-money-card-korea/"
+  ],
+  "naver": [
+   "NAVER Map URL guide",
+   "https://guide.ncloud-docs.com/docs/application-maps-url-scheme-vpc"
+  ],
+  "gmap": [
+   "Newsdaily, 2026-12-24",
+   null
+  ],
+  "kride": [
+   "k.ride",
+   "https://kride.kakaomobility.com/"
+  ],
+  "korail": [
+   "Korail",
+   "https://www.korail.com/global/eng/main"
+  ],
+  "kobus": [
+   "Kobus",
+   "https://www.kobus.co.kr/"
+  ],
+  "t1330": [
+   "VISITKOREA",
+   "https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=140632"
+  ],
+  "proto": [
+   "Korea Universe, 11 destinations",
+   null
+  ],
+  "visit": [
+   "VISITKOREA",
+   "https://english.visitkorea.or.kr/"
+  ],
+  "tax": [
+   "VISITKOREA, 2026-10-19",
+   "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140736"
+  ],
+  "emer": [
+   "Jung-gu Office, Seoul",
+   "https://www.junggu.seoul.kr/html/crime-prevention/index.html"
+  ],
+  "egen": [
+   "Korea.net, 2025-01",
+   "https://www.korean-culture.org/koreanet/view.do?seq=1050565"
+  ],
+  "lost": [
+   "Police Service 24",
+   "https://minwon24.police.go.kr/"
+  ],
+  "keta": [
+   "K-ETA, 2026-11-23",
+   "https://www.k-eta.go.kr/portal/apply/index.do?locale=EN"
+  ],
+  "icnbus": [
+   "Incheon Airport, night buses",
+   "https://www.airport.kr/ap_en/1510/subview.do"
+  ],
+  "icntaxi": [
+   "Incheon Airport, taxis",
+   "https://www.airport.kr/ap_en/1514/subview.do"
+  ],
+  "gimhae": [
+   "Gimhae Airport",
+   "https://www.airport.co.kr/gimhaeeng/cms/frCon/index.do?MENU_ID=110"
+  ],
+  "jejuair": [
+   "Jeju Airport",
+   "https://www.airport.co.kr/jejueng/index.do"
+  ],
+  "climate": [
+   "Seoul City, Climate Card",
+   "https://english.seoul.go.kr/policy/transportation/climate-card/"
+  ],
+  "icntax": [
+   "Incheon Airport, tax refund",
+   "https://airport.kr/ap_en/1425/subview.do"
+  ],
+  "hotels": [
+   "Ministry of Culture hotel list, 2026-06-01",
+   "https://www.data.go.kr/data/15118900/fileData.do"
+  ],
+  "jejustay": [
+   "Jeju lodging list, 2024-12-31",
+   "https://www.data.go.kr/data/15056279/fileData.do"
+  ],
+  "prices": [
+   "Ministry of Interior good-price shops, 2026-09-30",
+   "https://www.data.go.kr/data/15172358/fileData.do"
+  ],
+  "visa": [
+   "Korea Visa Portal",
+   "https://www.visa.go.kr/openPage.do?MENU_ID=10101"
+  ],
+  "fire": [
+   "National Fire Agency notice, 2026-12-11 (news)",
+   "https://www.newsdaily.kr/news/articleView.html?idxno=263813"
+  ],
+  "fireweb": [
+   "119 Safety Report Center",
+   "https://www.119.go.kr/Center119/"
+  ],
+  "era": [
+   "Busan City, 2026-08-18",
+   "https://www.busan.go.kr/eng/bsnews01/1749801"
+  ],
+  "metro": [
+   "Seoul Metro",
+   "https://www.seoulmetro.co.kr/en/cyberStation.do"
+  ],
+  "owl": [
+   "Seoul City, buses",
+   "https://english.seoul.go.kr/travel-safely-around-city-even-night-seouls-owl-bus/"
+  ],
+  "icnterm": [
+   "Incheon Airport, between terminals",
+   "https://www.airport.kr/ap_en/1525/subview.do"
+  ],
+  "icnbus4": [
+   "Incheon Airport, shuttle bus",
+   "https://airport.kr/ap_en/6605/subview.do"
+  ],
+  "icnflt": [
+   "Incheon Airport, flights",
+   "https://www.airport.kr/ap_en/1396/subview.do"
+  ],
+  "money": [
+   "Visit Seoul, money",
+   "https://english.visitseoul.net/Money"
+  ],
+  "danurim": [
+   "Seoul Danurim, money and tips",
+   "https://www.seouldanurim.net/en/money"
+  ],
+  "vkcard": [
+   "VISITKOREA, transit cards, 2026-08",
+   "https://english.visitkorea.or.kr/svc/contents/infoBscView.do?menuSn=479&vcontsId=140663"
+  ],
+  "papago": [
+   "Papago",
+   "https://papago.naver.com/"
+  ],
+  "kma": [
+   "Korea Meteorological Administration",
+   "https://www.weather.go.kr/neng/index.do"
+  ],
+  "access": [
+   "Visit Seoul, Accessible Seoul",
+   "https://english.visitseoul.net/accessible-seoul"
+  ],
+  "locker": [
+   "Seoul City, subway lockers",
+   "https://english.seoul.go.kr/service/movement/public-transportation/subway-storage-facilities/"
+  ],
+  "drive": [
+   "VISITKOREA, driving",
+   "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140664"
+  ],
+  "icnfac": [
+   "Incheon Airport, facilities",
+   "https://www.airport.kr/ap_en/1536/subview.do"
+  ],
+  "tmoneyop": [
+   "Tmoney",
+   "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+  ]
+ },
+ "foods": [
+  {
+   "ko": "김치찌개",
+   "t": {
+    "en": "Kimchi stew",
+    "ko": "김치찌개",
+    "ja": "キムチチゲ",
+    "zh": "泡菜汤",
+    "tw": "泡菜湯"
+   }
+  },
+  {
+   "ko": "삼겹살",
+   "t": {
+    "en": "Grilled pork belly",
+    "ko": "삼겹살",
+    "ja": "サムギョプサル",
+    "zh": "烤五花肉",
+    "tw": "烤五花肉"
+   }
+  },
+  {
+   "ko": "치킨",
+   "t": {
+    "en": "Fried chicken",
+    "ko": "치킨",
+    "ja": "チキン",
+    "zh": "炸鸡",
+    "tw": "炸雞"
+   }
+  },
+  {
+   "ko": "비빔밥",
+   "t": {
+    "en": "Bibimbap",
+    "ko": "비빔밥",
+    "ja": "ビビンバ",
+    "zh": "拌饭",
+    "tw": "拌飯"
+   }
+  },
+  {
+   "ko": "간장게장",
+   "t": {
+    "en": "Soy-marinated crab",
+    "ko": "간장게장",
+    "ja": "カンジャンケジャン",
+    "zh": "酱油蟹",
+    "tw": "醬油蟹"
+   }
+  },
+  {
+   "ko": "닭한마리",
+   "t": {
+    "en": "Whole chicken soup",
+    "ko": "닭한마리",
+    "ja": "タッカンマリ",
+    "zh": "一只鸡",
+    "tw": "一隻雞"
+   }
+  },
+  {
+   "ko": "국밥",
+   "t": {
+    "en": "Rice in soup",
+    "ko": "국밥",
+    "ja": "クッパ",
+    "zh": "汤饭",
+    "tw": "湯飯"
+   }
+  },
+  {
+   "ko": "칼국수",
+   "t": {
+    "en": "Knife-cut noodles",
+    "ko": "칼국수",
+    "ja": "カルグクス",
+    "zh": "刀切面",
+    "tw": "刀切面"
+   }
+  },
+  {
+   "ko": "분식",
+   "t": {
+    "en": "Snacks, tteokbokki",
+    "ko": "분식",
+    "ja": "トッポッキ・軽食",
+    "zh": "炒年糕、小吃",
+    "tw": "炒年糕、小吃"
+   }
+  },
+  {
+   "ko": "채식 식당",
+   "t": {
+    "en": "Vegetarian",
+    "ko": "채식 식당",
+    "ja": "ベジタリアン",
+    "zh": "素食",
+    "tw": "素食"
+   }
+  },
+  {
+   "ko": "할랄 식당",
+   "t": {
+    "en": "Halal",
+    "ko": "할랄 식당",
+    "ja": "ハラール",
+    "zh": "清真",
+    "tw": "清真"
+   }
+  },
+  {
+   "ko": "24시간 식당",
+   "t": {
+    "en": "Open 24 hours",
+    "ko": "24시간 식당",
+    "ja": "24時間営業",
+    "zh": "24小时营业",
+    "tw": "24小時營業"
+   }
+  }
+ ],
+ "places": [
+  {
+   "ko": "경복궁",
+   "t": {
+    "en": "Gyeongbokgung",
+    "ko": "경복궁",
+    "ja": "景福宮",
+    "zh": "景福宫",
+    "tw": "景福宮"
+   }
+  },
+  {
+   "ko": "명동",
+   "t": {
+    "en": "Myeong-dong",
+    "ko": "명동",
+    "ja": "明洞",
+    "zh": "明洞",
+    "tw": "明洞"
+   }
+  },
+  {
+   "ko": "홍대입구역",
+   "t": {
+    "en": "Hongdae",
+    "ko": "홍대입구역",
+    "ja": "弘大",
+    "zh": "弘大",
+    "tw": "弘大"
+   }
+  },
+  {
+   "ko": "동대문",
+   "t": {
+    "en": "Dongdaemun",
+    "ko": "동대문",
+    "ja": "東大門",
+    "zh": "东大门",
+    "tw": "東大門"
+   }
+  },
+  {
+   "ko": "성수동",
+   "t": {
+    "en": "Seongsu-dong",
+    "ko": "성수동",
+    "ja": "聖水洞",
+    "zh": "圣水洞",
+    "tw": "聖水洞"
+   }
+  },
+  {
+   "ko": "북촌한옥마을",
+   "t": {
+    "en": "Bukchon Hanok Village",
+    "ko": "북촌한옥마을",
+    "ja": "北村韓屋村",
+    "zh": "北村韩屋村",
+    "tw": "北村韓屋村"
+   }
+  },
+  {
+   "ko": "N서울타워",
+   "t": {
+    "en": "N Seoul Tower",
+    "ko": "N서울타워",
+    "ja": "Nソウルタワー",
+    "zh": "N首尔塔",
+    "tw": "N首爾塔"
+   }
+  },
+  {
+   "ko": "해운대해수욕장",
+   "t": {
+    "en": "Haeundae Beach, Busan",
+    "ko": "해운대해수욕장",
+    "ja": "海雲台(釜山)",
+    "zh": "海云台(釜山)",
+    "tw": "海雲台(釜山)"
+   }
+  },
+  {
+   "ko": "인천국제공항",
+   "t": {
+    "en": "Incheon Airport",
+    "ko": "인천국제공항",
+    "ja": "仁川空港",
+    "zh": "仁川机场",
+    "tw": "仁川機場"
+   }
+  }
+ ],
+ "avoid": [
+  {
+   "ko": "돼지고기",
+   "t": {
+    "en": "Pork",
+    "ko": "돼지고기",
+    "ja": "豚肉",
+    "zh": "猪肉",
+    "tw": "豬肉"
+   }
+  },
+  {
+   "ko": "소고기",
+   "t": {
+    "en": "Beef",
+    "ko": "소고기",
+    "ja": "牛肉",
+    "zh": "牛肉",
+    "tw": "牛肉"
+   }
+  },
+  {
+   "ko": "닭고기",
+   "t": {
+    "en": "Chicken",
+    "ko": "닭고기",
+    "ja": "鶏肉",
+    "zh": "鸡肉",
+    "tw": "雞肉"
+   }
+  },
+  {
+   "ko": "생선",
+   "t": {
+    "en": "Fish",
+    "ko": "생선",
+    "ja": "魚",
+    "zh": "鱼",
+    "tw": "魚"
+   }
+  },
+  {
+   "ko": "새우와 게",
+   "t": {
+    "en": "Shrimp, crab",
+    "ko": "새우와 게",
+    "ja": "エビ・カニ",
+    "zh": "虾、蟹",
+    "tw": "蝦、蟹"
+   }
+  },
+  {
+   "ko": "조개류",
+   "t": {
+    "en": "Clams, oysters, mussels",
+    "ko": "조개류",
+    "ja": "貝類(アサリ・カキなど)",
+    "zh": "贝类(蛤蜊、牡蛎等)",
+    "tw": "貝類(蛤蜊、牡蠣等)"
+   }
+  },
+  {
+   "ko": "달걀",
+   "t": {
+    "en": "Egg",
+    "ko": "달걀",
+    "ja": "卵",
+    "zh": "鸡蛋",
+    "tw": "雞蛋"
+   }
+  },
+  {
+   "ko": "우유",
+   "t": {
+    "en": "Milk",
+    "ko": "우유",
+    "ja": "牛乳",
+    "zh": "牛奶",
+    "tw": "牛奶"
+   }
+  },
+  {
+   "ko": "땅콩",
+   "t": {
+    "en": "Peanut",
+    "ko": "땅콩",
+    "ja": "ピーナッツ",
+    "zh": "花生",
+    "tw": "花生"
+   }
+  },
+  {
+   "ko": "견과류",
+   "t": {
+    "en": "Nuts",
+    "ko": "견과류",
+    "ja": "ナッツ",
+    "zh": "坚果",
+    "tw": "堅果"
+   }
+  },
+  {
+   "ko": "밀",
+   "t": {
+    "en": "Wheat",
+    "ko": "밀",
+    "ja": "小麦",
+    "zh": "小麦",
+    "tw": "小麥"
+   }
+  },
+  {
+   "ko": "콩",
+   "t": {
+    "en": "Soy",
+    "ko": "콩",
+    "ja": "大豆",
+    "zh": "大豆",
+    "tw": "大豆"
+   }
+  },
+  {
+   "ko": "참깨",
+   "t": {
+    "en": "Sesame",
+    "ko": "참깨",
+    "ja": "ごま",
+    "zh": "芝麻",
+    "tw": "芝麻"
+   }
+  },
+  {
+   "ko": "술",
+   "t": {
+    "en": "Alcohol",
+    "ko": "술",
+    "ja": "アルコール",
+    "zh": "酒精",
+    "tw": "酒精"
+   }
+  },
+  {
+   "ko": "메밀",
+   "t": {
+    "en": "Buckwheat",
+    "ko": "메밀",
+    "ja": "そば(そば粉)",
+    "zh": "荞麦",
+    "tw": "蕎麥"
+   }
+  },
+  {
+   "ko": "오징어",
+   "t": {
+    "en": "Squid",
+    "ko": "오징어",
+    "ja": "イカ",
+    "zh": "鱿鱼",
+    "tw": "魷魚"
+   }
+  },
+  {
+   "ko": "파, 마늘, 양파, 부추",
+   "t": {
+    "en": "Onion, garlic, leek",
+    "ko": "파, 마늘, 양파, 부추",
+    "ja": "ねぎ・にんにく・玉ねぎ・にら",
+    "zh": "葱、蒜、洋葱、韭菜",
+    "tw": "蔥、蒜、洋蔥、韭菜"
+   }
+  }
+ ],
+ "ui": {
+  "offline": {"en": "No internet. This is the copy saved on your phone. Maps and links will not open.", "ko": "인터넷이 없습니다. 이 기기에 저장해 둔 내용입니다. 지도와 바깥 링크는 열리지 않습니다.", "ja": "インターネットに接続していません。端末に保存した内容です。地図と外部リンクは開きません。", "zh": "没有网络。这是保存在您手机上的内容。地图和外部链接无法打开。", "tw": "沒有網路。這是儲存在您手機上的內容。地圖和外部連結無法開啟。"},
+  "kept": {"en": "Saved on this phone. It opens without internet.", "ko": "이 기기에 저장했습니다. 인터넷이 없어도 열립니다.", "ja": "この端末に保存しました。インターネットがなくても開きます。", "zh": "已保存在此手机上,没有网络也能打开。", "tw": "已儲存在此手機上,沒有網路也能開啟。"},
+  "passt": {"en": "No Korean phone or card?", "ko": "한국 전화번호나 카드가 없나요?", "ja": "韓国の電話番号やカードがない?", "zh": "没有韩国手机号或银行卡?", "tw": "沒有韓國手機號碼或信用卡?"},
+  "passs": {"en": "See what works, and what to do if it does not", "ko": "되는 것과, 안 될 때 할 일을 봅니다", "ja": "使えるものと、使えないときの方法", "zh": "看看哪些能用,不能用时怎么办", "tw": "看看哪些能用,不能用時怎麼辦"},
+  "title": {
+   "en": "What do you want to do now?",
+   "ko": "지금 무엇을 하고 싶으세요?",
+   "ja": "今、何をしたいですか?",
+   "zh": "您现在想做什么?",
+   "tw": "您現在想做什麼?"
+  },
+  "where": {
+   "en": "Where do you want to go?",
+   "ko": "어디로 가고 싶으세요?",
+   "ja": "どこへ行きたいですか?",
+   "zh": "您想去哪里?",
+   "tw": "您想去哪裡?"
+  },
+  "ph": {
+   "en": "Place, station or address",
+   "ko": "장소, 역 또는 주소",
+   "ja": "場所・駅・住所",
+   "zh": "地点、车站或地址",
+   "tw": "地點、車站或地址"
+  },
+  "openmap": {
+   "en": "Open in Naver Map",
+   "ko": "네이버 지도에서 열기",
+   "ja": "NAVERマップで開く",
+   "zh": "在NAVER地图打开",
+   "tw": "在NAVER地圖開啟"
+  },
+  "getapp": {
+   "en": "No Naver Map? Get it first",
+   "ko": "네이버 지도가 없으면 먼저 받기",
+   "ja": "NAVERマップがない方はこちら",
+   "zh": "没有NAVER地图?请先下载",
+   "tw": "沒有NAVER地圖?請先下載"
+  },
+  "popular": {
+   "en": "Popular places",
+   "ko": "많이 찾는 곳",
+   "ja": "人気の場所",
+   "zh": "热门地点",
+   "tw": "熱門地點"
+  },
+  "mystay": {
+   "en": "My hotel",
+   "ko": "내 숙소",
+   "ja": "私の宿",
+   "zh": "我的住宿",
+   "tw": "我的住宿"
+  },
+  "stayname": {
+   "en": "Name",
+   "ko": "이름",
+   "ja": "名前",
+   "zh": "名称",
+   "tw": "名稱"
+  },
+  "stayaddr": {
+   "en": "Address in Korean",
+   "ko": "한국어 주소",
+   "ja": "韓国語の住所",
+   "zh": "韩语地址",
+   "tw": "韓語地址"
+  },
+  "stayhint": {
+   "en": "Copy it from your booking.",
+   "ko": "예약 확인서에서 복사하세요.",
+   "ja": "予約確認書からコピーしてください。",
+   "zh": "请从预订单复制。",
+   "tw": "請從預訂單複製。"
+  },
+  "save": {
+   "en": "Save on this phone",
+   "ko": "이 기기에 저장",
+   "ja": "この端末に保存",
+   "zh": "保存在本机",
+   "tw": "儲存在本機"
+  },
+  "saved": {
+   "en": "Saved. It stays only on this phone.",
+   "ko": "저장했습니다. 이 기기에만 남습니다.",
+   "ja": "保存しました。この端末だけに残ります。",
+   "zh": "已保存,仅保留在本机。",
+   "tw": "已儲存,僅保留在本機。"
+  },
+  "nosave": {
+   "en": "Kept until you close this page.",
+   "ko": "이 화면을 닫을 때까지만 남습니다.",
+   "ja": "このページを閉じるまで保持します。",
+   "zh": "仅在关闭本页前保留。",
+   "tw": "僅在關閉本頁前保留。"
+  },
+  "clear": {
+   "en": "Delete",
+   "ko": "지우기",
+   "ja": "削除",
+   "zh": "删除",
+   "tw": "刪除"
+  },
+  "addstay": {
+   "en": "Add my hotel",
+   "ko": "내 숙소 적기",
+   "ja": "宿を登録",
+   "zh": "添加我的住宿",
+   "tw": "新增我的住宿"
+  },
+  "gostay": {
+   "en": "Way to my hotel",
+   "ko": "내 숙소로 가기",
+   "ja": "宿への行き方",
+   "zh": "前往我的住宿",
+   "tw": "前往我的住宿"
+  },
+  "taxistay": {
+   "en": "Show my hotel to the driver",
+   "ko": "기사님께 내 숙소 보여주기",
+   "ja": "運転手に宿を見せる",
+   "zh": "向司机出示我的住宿",
+   "tw": "向司機出示我的住宿"
+  },
+  "near": {
+   "en": "Near my hotel",
+   "ko": "내 숙소 근처에서",
+   "ja": "宿の近くで",
+   "zh": "在我的住宿附近",
+   "tw": "在我的住宿附近"
+  },
+  "show": {
+   "en": "Show in Korean",
+   "ko": "한국어로 보여주기",
+   "ja": "韓国語で見せる",
+   "zh": "用韩语出示",
+   "tw": "用韓語出示"
+  },
+  "close": {
+   "en": "Close",
+   "ko": "닫기",
+   "ja": "閉じる",
+   "zh": "关闭",
+   "tw": "關閉"
+  },
+  "back": {
+   "en": "All",
+   "ko": "처음으로",
+   "ja": "最初へ",
+   "zh": "返回",
+   "tw": "返回"
+  },
+  "unk": {
+   "en": "Not confirmed",
+   "ko": "확인하지 못한 것",
+   "ja": "未確認",
+   "zh": "尚未确认",
+   "tw": "尚未確認"
+  },
+  "checked": {
+   "en": "Checked 26–27 Dec 2026",
+   "ko": "2026년 12월 26~27일 확인",
+   "ja": "2026年12月26〜27日に確認",
+   "zh": "2026年12月26至27日确认",
+   "tw": "2026年12月26至27日確認"
+  },
+  "sources": {
+   "en": "Source",
+   "ko": "출처",
+   "ja": "出典",
+   "zh": "来源",
+   "tw": "來源"
+  },
+  "emer": {
+   "en": "Emergency",
+   "ko": "긴급",
+   "ja": "緊急",
+   "zh": "紧急",
+   "tw": "緊急"
+  },
+  "n119": {
+   "en": "Ambulance, fire",
+   "ko": "구급차, 소방",
+   "ja": "救急・消防",
+   "zh": "急救、消防",
+   "tw": "急救、消防"
+  },
+  "n112": {
+   "en": "Police",
+   "ko": "경찰",
+   "ja": "警察",
+   "zh": "警察",
+   "tw": "警察"
+  },
+  "n1330": {
+   "en": "Travel help",
+   "ko": "관광 안내",
+   "ja": "観光案内",
+   "zh": "旅游咨询",
+   "tw": "旅遊諮詢"
+  },
+  "check": {
+   "en": "Check opening",
+   "ko": "여는지 확인하기",
+   "ja": "営業を確認",
+   "zh": "查询是否开放",
+   "tw": "查詢是否開放"
+  },
+  "visit": {
+   "en": "Official tourism site",
+   "ko": "공식 관광 사이트",
+   "ja": "公式観光サイト",
+   "zh": "官方旅游网站",
+   "tw": "官方旅遊網站"
+  },
+  "dish": {
+   "en": "Dish",
+   "ko": "음식 이름",
+   "ja": "料理名",
+   "zh": "菜名",
+   "tw": "菜名"
+  },
+  "qty": {
+   "en": "Portions",
+   "ko": "몇 인분",
+   "ja": "何人前",
+   "zh": "几人份",
+   "tw": "幾人份"
+  },
+  "total": {
+   "en": "Total you were told (₩)",
+   "ko": "안내받은 총액(원)",
+   "ja": "言われた総額(ウォン)",
+   "zh": "店员告知的总价(韩元)",
+   "tw": "店員告知的總價(韓元)"
+  },
+  "step1": {
+   "en": "1. Ask first",
+   "ko": "1. 먼저 묻기",
+   "ja": "1. まず聞く",
+   "zh": "1. 先询问",
+   "tw": "1. 先詢問"
+  },
+  "step2": {
+   "en": "2. Check the total",
+   "ko": "2. 총액 확인하기",
+   "ja": "2. 総額を確認",
+   "zh": "2. 确认总价",
+   "tw": "2. 確認總價"
+  },
+  "step3": {
+   "en": "3. Order",
+   "ko": "3. 주문하기",
+   "ja": "3. 注文する",
+   "zh": "3. 点餐",
+   "tw": "3. 點餐"
+  },
+  "askmin": {
+   "en": "I am alone. What is the smallest order, and how much is it in total?",
+   "ko": "혼자 왔습니다. 가장 적게 주문하면 무엇이고, 모두 얼마인가요?",
+   "ja": "一人ですが、最低注文数と合計金額を教えてください。",
+   "zh": "我一个人。最少要点多少,一共多少钱?",
+   "tw": "我一個人。最少要點多少,一共多少錢?"
+  },
+  "fill": {
+   "en": "Fill in the dish and total first.",
+   "ko": "음식 이름과 총액을 먼저 적으세요.",
+   "ja": "料理名と総額を先に入力してください。",
+   "zh": "请先填写菜名和总价。",
+   "tw": "請先填寫菜名和總價。"
+  },
+  "agree": {
+   "en": "I understand I will pay this total",
+   "ko": "이 금액을 모두 내는 것을 알고 있습니다",
+   "ja": "この総額を払うことを理解しました",
+   "zh": "我明白需要支付此总价",
+   "tw": "我明白需要支付此總價"
+  },
+  "confirm": {
+   "en": "Ask if this is right",
+   "ko": "맞는지 묻기",
+   "ja": "合っているか聞く",
+   "zh": "询问是否正确",
+   "tw": "詢問是否正確"
+  },
+  "ordernow": {
+   "en": "Order this",
+   "ko": "이대로 주문하기",
+   "ja": "これを注文",
+   "zh": "就点这个",
+   "tw": "就點這個"
+  },
+  "allergy": {
+   "en": "It is an allergy",
+   "ko": "알레르기입니다",
+   "ja": "アレルギーです",
+   "zh": "我对此过敏",
+   "tw": "我對此過敏"
+  },
+  "pick": {
+   "en": "Choose at least one.",
+   "ko": "하나 이상 고르세요.",
+   "ja": "一つ以上選んでください。",
+   "zh": "请至少选择一项。",
+   "tw": "請至少選擇一項。"
+  },
+  "flight": {
+   "en": "Flight departure time",
+   "ko": "비행기 출발 시각",
+   "ja": "飛行機の出発時刻",
+   "zh": "航班起飞时间",
+   "tw": "航班起飛時間"
+  },
+  "travel": {
+   "en": "Minutes to the airport (see Naver Map)",
+   "ko": "공항까지 걸리는 시간, 분 (네이버 지도에서 확인)",
+   "ja": "空港までの分数(NAVERマップで確認)",
+   "zh": "到机场的分钟数(请查NAVER地图)",
+   "tw": "到機場的分鐘數(請查NAVER地圖)"
+  },
+  "refundq": {
+   "en": "I also need a tax refund",
+   "ko": "세금 환급도 받아야 해요",
+   "ja": "税金の還付も受けます",
+   "zh": "还需要退税",
+   "tw": "還需要退稅"
+  },
+  "leaveby": {
+   "en": "Leave by",
+   "ko": "이 시각까지 출발하세요",
+   "ja": "この時刻までに出発",
+   "zh": "请在此时间前出发",
+   "tw": "請在此時間前出發"
+  },
+  "prev": {
+   "en": "the day before",
+   "ko": "전날",
+   "ja": "前日",
+   "zh": "前一天",
+   "tw": "前一天"
+  },
+  "leavenote": {
+   "en": "Counts 3 hours at the airport, plus 1 hour for a refund. Your airline’s advice comes first.",
+   "ko": "공항에서 3시간, 환급이 있으면 1시간을 더 잡았습니다. 항공사 안내가 우선입니다.",
+   "ja": "空港で3時間、還付があれば1時間を加えています。航空会社の案内を優先してください。",
+   "zh": "按机场3小时计算,退税另加1小时。请以航空公司通知为准。",
+   "tw": "按機場3小時計算,退稅另加1小時。請以航空公司通知為準。"
+  },
+  "foot": {
+   "en": "Free to use. We do not book, take payment or track you.",
+   "ko": "무료입니다. 예약이나 결제를 대신하지 않고 위치를 추적하지 않습니다.",
+   "ja": "無料です。予約・決済の代行や位置追跡はしません。",
+   "zh": "免费使用。我们不代订、不收款、不追踪位置。",
+   "tw": "免費使用。我們不代訂、不收款、不追蹤位置。"
+  },
+  "fail": {
+   "en": "Could not load. For help call 1330, in an emergency 119.",
+   "ko": "불러오지 못했습니다. 도움은 1330, 긴급은 119입니다.",
+   "ja": "読み込めません。案内は1330、緊急は119へ。",
+   "zh": "无法加载。求助请拨1330,紧急请拨119。",
+   "tw": "無法載入。求助請撥1330,緊急請撥119。"
+  },
+  "area": {
+   "en": "Area",
+   "ko": "지역",
+   "ja": "地域",
+   "zh": "地区",
+   "tw": "地區"
+  },
+  "district": {
+   "en": "District",
+   "ko": "시·군·구",
+   "ja": "市・郡・区",
+   "zh": "市、郡、区",
+   "tw": "市、郡、區"
+  },
+  "all": {
+   "en": "All",
+   "ko": "전체",
+   "ja": "すべて",
+   "zh": "全部",
+   "tw": "全部"
+  },
+  "hname": {
+   "en": "Part of the name, or phone number",
+   "ko": "이름 일부나 전화번호",
+   "ja": "名前の一部か電話番号",
+   "zh": "名称的一部分或电话号码",
+   "tw": "名稱的一部分或電話號碼"
+  },
+  "found": {
+   "en": "Found",
+   "ko": "찾은 곳",
+   "ja": "件数",
+   "zh": "找到",
+   "tw": "找到"
+  },
+  "more": {
+   "en": "Show more",
+   "ko": "더 보기",
+   "ja": "もっと見る",
+   "zh": "显示更多",
+   "tw": "顯示更多"
+  },
+  "none": {
+   "en": "Nothing found. Try the Korean name, the phone number, or another area.",
+   "ko": "찾지 못했습니다. 한국어 이름이나 전화번호, 다른 지역으로 찾아보세요.",
+   "ja": "見つかりません。韓国語名、電話番号、別の地域で試してください。",
+   "zh": "未找到。请尝试韩语名称、电话号码或其他地区。",
+   "tw": "找不到。請嘗試韓語名稱、電話號碼或其他地區。"
+  },
+  "usehotel": {
+   "en": "Use as my hotel",
+   "ko": "내 숙소로 저장",
+   "ja": "この宿を登録",
+   "zh": "设为我的住宿",
+   "tw": "設為我的住宿"
+  },
+  "usedhotel": {
+   "en": "Saved as my hotel",
+   "ko": "내 숙소로 저장했습니다",
+   "ja": "登録しました",
+   "zh": "已设为我的住宿",
+   "tw": "已設為我的住宿"
+  },
+  "onmap": {
+   "en": "Map",
+   "ko": "지도",
+   "ja": "地図",
+   "zh": "地图",
+   "tw": "地圖"
+  },
+  "driver": {
+   "en": "Show a taxi driver",
+   "ko": "택시 기사님께 보여 주기",
+   "ja": "タクシー運転手に見せる",
+   "zh": "给出租车司机看",
+   "tw": "給計程車司機看"
+  },
+  "stale": {
+   "en": "This has not been checked since the date below. Check the official page first.",
+   "ko": "아래 날짜 뒤로 다시 확인하지 않았습니다. 공식 화면을 먼저 보세요.",
+   "ja": "下の日付以降、再確認していません。先に公式ページをご確認ください。",
+   "zh": "自以下日期后未再核实。请先查看官方页面。",
+   "tw": "自以下日期後未再核實。請先查看官方頁面。"
+  },
+  "night": {
+   "en": "Few trains and buses run at this hour. Check the first or last one, or plan a taxi.",
+   "ko": "이 시각에는 기차와 버스가 거의 없습니다. 첫차나 막차를 확인하거나 택시를 준비하세요.",
+   "ja": "この時間は電車やバスがほとんどありません。始発・終電を確認するか、タクシーを手配してください。",
+   "zh": "此时段列车和巴士很少。请确认首末班车,或安排出租车。",
+   "tw": "此時段列車和巴士很少。請確認首末班車,或安排計程車。"
+  },
+  "per": {
+   "en": "per",
+   "ko": "기준",
+   "ja": "あたり",
+   "zh": "每",
+   "tw": "每"
+  },
+  "portion": {
+   "en": "portion",
+   "ko": "인분",
+   "ja": "人前",
+   "zh": "人份",
+   "tw": "人份"
+  },
+  "orderthis": {
+   "en": "Ask and order",
+   "ko": "묻고 주문하기",
+   "ja": "聞いて注文",
+   "zh": "询问并点餐",
+   "tw": "詢問並點餐"
+  },
+  "pickdish": {
+   "en": "Choose a dish, or type it",
+   "ko": "음식을 고르거나 적으세요",
+   "ja": "料理を選ぶか入力",
+   "zh": "选择菜品或输入",
+   "tw": "選擇餐點或輸入"
+  },
+  "point": {
+   "en": "Not written in Korean. Point to the dish on the menu when you show the card.",
+   "ko": "한국어 이름이 아닙니다. 화면을 보여 줄 때 메뉴판의 음식을 함께 가리키세요.",
+   "ja": "韓国語名ではありません。見せる時にメニューの料理を指さしてください。",
+   "zh": "不是韩语菜名。出示时请同时指菜单上的菜。",
+   "tw": "不是韓語菜名。出示時請同時指菜單上的餐點。"
+  },
+  "webmap": {
+   "en": "Map did not open? Use the web map",
+   "ko": "지도가 안 열리면 웹 지도로 보기",
+   "ja": "地図が開かない場合はWeb地図へ",
+   "zh": "地图打不开?使用网页地图",
+   "tw": "地圖打不開?使用網頁地圖"
+  },
+  "near2": {
+   "en": "Not an exact match. Check the phone number with your booking before you save.",
+   "ko": "이름이 꼭 맞는 곳은 아닙니다. 저장하기 전에 예약 확인서의 전화번호와 맞춰 보세요.",
+   "ja": "完全に一致していません。保存する前に予約の電話番号と照らし合わせてください。",
+   "zh": "名称不完全一致。保存前请与预订单上的电话核对。",
+   "tw": "名稱不完全一致。儲存前請與訂單上的電話核對。"
+  },
+  "noshop": {
+   "en": "No listed shop here. Look on the map instead.",
+   "ko": "이 목록에는 없습니다. 지도에서 찾아보세요.",
+   "ja": "このリストにはありません。地図で探してください。",
+   "zh": "名单中没有。请在地图上查找。",
+   "tw": "名單中沒有。請在地圖上查找。"
+  },
+  "nightbus": {
+   "en": "Night buses between Seoul and Incheon Airport",
+   "ko": "서울과 인천공항 사이 심야버스",
+   "ja": "ソウル〜仁川空港の深夜バス",
+   "zh": "首尔与仁川机场间的深夜巴士",
+   "tw": "首爾與仁川機場間的深夜巴士"
+  },
+  "goto": {
+   "en": "Tell the driver where to go",
+   "ko": "기사님께 갈 곳 보여주기",
+   "ja": "運転手に行き先を見せる",
+   "zh": "告诉司机目的地",
+   "tw": "告訴司機目的地"
+  },
+  "here119": {
+   "en": "I am at my hotel: show 119 card",
+   "ko": "숙소에 있어요: 119 카드 보이기",
+   "ja": "ホテルにいます: 119のカードを見せる",
+   "zh": "我在酒店:出示119卡片",
+   "tw": "我在飯店:出示119卡片"
+  },
+  "child": {
+   "en": "It is for my child",
+   "ko": "제 아이가 먹을 음식입니다",
+   "ja": "子どもが食べます",
+   "zh": "是给我的孩子吃的",
+   "tw": "是給我的孩子吃的"
+  },
+  "vegan": {
+   "en": "No meat, seafood, egg or milk",
+   "ko": "고기, 해산물, 달걀, 우유 모두 안 먹음",
+   "ja": "肉・魚介・卵・乳製品すべてなし",
+   "zh": "不吃肉、海鲜、蛋、奶",
+   "tw": "不吃肉、海鮮、蛋、奶"
+  },
+  "typeplace": {
+   "en": "Another place (Korean works best)",
+   "ko": "다른 곳 적기",
+   "ja": "ほかの場所(韓国語が確実)",
+   "zh": "其他地点(最好用韩语)",
+   "tw": "其他地點(最好用韓語)"
+  },
+  "typehint": {
+   "en": "Not in Korean. The driver may not be able to read it. Copy the Korean name from the map if you can.",
+   "ko": "한글이 아니면 기사님이 읽지 못할 수 있습니다.",
+   "ja": "韓国語ではないので、運転手が読めないことがあります。できれば地図から韓国語の名前を写してください。",
+   "zh": "不是韩语,司机可能看不懂。可以的话,请从地图上复制韩语名称。",
+   "tw": "不是韓語,司機可能看不懂。可以的話,請從地圖上複製韓語名稱。"
+  },
+  "ownhotel": {
+   "en": "Write my hotel myself",
+   "ko": "숙소 직접 적기",
+   "ja": "ホテルを自分で書く",
+   "zh": "自己填写酒店",
+   "tw": "自己填寫飯店"
+  }
+ },
+ "recheckBy": "2027-01-02",
+ "dishes": [
+  {
+   "ko": "김치찌개",
+   "re": "김치찌[개게]",
+   "t": {
+    "en": "Kimchi stew",
+    "ko": "김치찌개",
+    "ja": "キムチチゲ",
+    "zh": "泡菜汤",
+    "tw": "泡菜湯"
+   }
+  },
+  {
+   "ko": "된장찌개",
+   "re": "된장찌[개게]",
+   "t": {
+    "en": "Soybean paste stew",
+    "ko": "된장찌개",
+    "ja": "テンジャンチゲ",
+    "zh": "大酱汤",
+    "tw": "大醬湯"
+   }
+  },
+  {
+   "ko": "비빔밥",
+   "re": "비빔밥",
+   "t": {
+    "en": "Bibimbap",
+    "ko": "비빔밥",
+    "ja": "ビビンバ",
+    "zh": "拌饭",
+    "tw": "拌飯"
+   }
+  },
+  {
+   "ko": "삼겹살",
+   "re": "삼겹살",
+   "t": {
+    "en": "Grilled pork belly",
+    "ko": "삼겹살",
+    "ja": "サムギョプサル",
+    "zh": "烤五花肉",
+    "tw": "烤五花肉"
+   }
+  },
+  {
+   "ko": "돼지갈비",
+   "re": "돼지갈비",
+   "t": {
+    "en": "Grilled pork ribs",
+    "ko": "돼지갈비",
+    "ja": "豚カルビ",
+    "zh": "烤猪排",
+    "tw": "烤豬排"
+   }
+  },
+  {
+   "ko": "불고기",
+   "re": "불고기",
+   "t": {
+    "en": "Bulgogi",
+    "ko": "불고기",
+    "ja": "プルコギ",
+    "zh": "烤肉(Bulgogi)",
+    "tw": "烤肉(Bulgogi)"
+   }
+  },
+  {
+   "ko": "국밥",
+   "re": "국밥",
+   "t": {
+    "en": "Rice in soup",
+    "ko": "국밥",
+    "ja": "クッパ",
+    "zh": "汤饭",
+    "tw": "湯飯"
+   }
+  },
+  {
+   "ko": "칼국수",
+   "re": "칼국수",
+   "t": {
+    "en": "Knife-cut noodles",
+    "ko": "칼국수",
+    "ja": "カルグクス",
+    "zh": "刀切面",
+    "tw": "刀切面"
+   }
+  },
+  {
+   "ko": "냉면",
+   "re": "냉면",
+   "t": {
+    "en": "Cold noodles",
+    "ko": "냉면",
+    "ja": "冷麺",
+    "zh": "冷面",
+    "tw": "冷麵"
+   }
+  },
+  {
+   "ko": "순두부",
+   "re": "순두부",
+   "t": {
+    "en": "Soft tofu stew",
+    "ko": "순두부",
+    "ja": "スンドゥブ",
+    "zh": "嫩豆腐汤",
+    "tw": "嫩豆腐湯"
+   }
+  },
+  {
+   "ko": "삼계탕",
+   "re": "삼계탕",
+   "t": {
+    "en": "Ginseng chicken soup",
+    "ko": "삼계탕",
+    "ja": "サムゲタン",
+    "zh": "参鸡汤",
+    "tw": "蔘雞湯"
+   }
+  },
+  {
+   "ko": "갈비탕",
+   "re": "갈비탕",
+   "t": {
+    "en": "Beef rib soup",
+    "ko": "갈비탕",
+    "ja": "カルビタン",
+    "zh": "牛排骨汤",
+    "tw": "牛排骨湯"
+   }
+  },
+  {
+   "ko": "김밥",
+   "re": "김밥",
+   "t": {
+    "en": "Gimbap",
+    "ko": "김밥",
+    "ja": "キンパ",
+    "zh": "紫菜包饭",
+    "tw": "紫菜包飯"
+   }
+  },
+  {
+   "ko": "떡볶이",
+   "re": "떡볶이",
+   "t": {
+    "en": "Tteokbokki",
+    "ko": "떡볶이",
+    "ja": "トッポッキ",
+    "zh": "辣炒年糕",
+    "tw": "辣炒年糕"
+   }
+  },
+  {
+   "ko": "짜장면",
+   "re": "[짜자]장면",
+   "t": {
+    "en": "Black bean noodles",
+    "ko": "짜장면",
+    "ja": "ジャージャー麺",
+    "zh": "炸酱面",
+    "tw": "炸醬麵"
+   }
+  },
+  {
+   "ko": "돈가스",
+   "re": "돈[까가]스",
+   "t": {
+    "en": "Pork cutlet",
+    "ko": "돈가스",
+    "ja": "とんかつ",
+    "zh": "炸猪排",
+    "tw": "炸豬排"
+   }
+  },
+  {
+   "ko": "치킨",
+   "re": "치킨(?!\\s*[까가]스)",
+   "t": {
+    "en": "Fried chicken",
+    "ko": "치킨",
+    "ja": "チキン",
+    "zh": "炸鸡",
+    "tw": "炸雞"
+   }
+  },
+  {
+   "ko": "낙지",
+   "re": "낙지",
+   "t": {
+    "en": "Small octopus",
+    "ko": "낙지",
+    "ja": "テナガダコ",
+    "zh": "章鱼",
+    "tw": "章魚"
+   }
+  },
+  {
+   "ko": "장어",
+   "re": "장어",
+   "t": {
+    "en": "Eel",
+    "ko": "장어",
+    "ja": "ウナギ・アナゴ",
+    "zh": "鳗鱼",
+    "tw": "鰻魚"
+   }
+  },
+  {
+   "ko": "간장게장",
+   "re": "간장게장",
+   "t": {
+    "en": "Soy-marinated crab",
+    "ko": "간장게장",
+    "ja": "カンジャンケジャン",
+    "zh": "酱油蟹",
+    "tw": "醬油蟹"
+   }
+  }
+ ],
+ "regions": {
+  "seoul": {
+   "en": "Seoul",
+   "ko": "서울",
+   "ja": "ソウル",
+   "zh": "首尔",
+   "tw": "首爾"
+  },
+  "busan": {
+   "en": "Busan",
+   "ko": "부산",
+   "ja": "釜山",
+   "zh": "釜山",
+   "tw": "釜山"
+  },
+  "jeju": {
+   "en": "Jeju",
+   "ko": "제주",
+   "ja": "済州",
+   "zh": "济州",
+   "tw": "濟州"
+  },
+  "incheon": {
+   "en": "Incheon",
+   "ko": "인천",
+   "ja": "仁川",
+   "zh": "仁川",
+   "tw": "仁川"
+  },
+  "gyeonggi": {
+   "en": "Gyeonggi-do",
+   "ko": "경기",
+   "ja": "京畿",
+   "zh": "京畿",
+   "tw": "京畿"
+  },
+  "gangwon": {
+   "en": "Gangwon",
+   "ko": "강원",
+   "ja": "江原",
+   "zh": "江原",
+   "tw": "江原"
+  },
+  "gyeongbuk": {
+   "en": "Gyeongbuk (Gyeongju, Andong)",
+   "ko": "경북(경주·안동)",
+   "ja": "慶北(慶州・安東)",
+   "zh": "庆北(庆州、安东)",
+   "tw": "慶北(慶州、安東)"
+  },
+  "gyeongnam": {
+   "en": "Gyeongnam (Tongyeong, Changwon)",
+   "ko": "경남(통영·창원)",
+   "ja": "慶南(統営・昌原)",
+   "zh": "庆南(统营、昌原)",
+   "tw": "慶南(統營、昌原)"
+  },
+  "jeonbuk": {
+   "en": "Jeonbuk (Jeonju)",
+   "ko": "전북(전주)",
+   "ja": "全北(全州)",
+   "zh": "全北(全州)",
+   "tw": "全北(全州)"
+  },
+  "jeonnam": {
+   "en": "Jeonnam & Gwangju",
+   "ko": "전남·광주",
+   "ja": "全南・光州",
+   "zh": "全南、光州",
+   "tw": "全南、光州"
+  },
+  "chungbuk": {
+   "en": "Chungbuk",
+   "ko": "충북",
+   "ja": "忠北",
+   "zh": "忠北",
+   "tw": "忠北"
+  },
+  "chungnam": {
+   "en": "Chungnam",
+   "ko": "충남",
+   "ja": "忠南",
+   "zh": "忠南",
+   "tw": "忠南"
+  },
+  "daegu": {
+   "en": "Daegu",
+   "ko": "대구",
+   "ja": "大邱",
+   "zh": "大邱",
+   "tw": "大邱"
+  },
+  "daejeon": {
+   "en": "Daejeon",
+   "ko": "대전",
+   "ja": "大田",
+   "zh": "大田",
+   "tw": "大田"
+  },
+  "ulsan": {
+   "en": "Ulsan",
+   "ko": "울산",
+   "ja": "蔚山",
+   "zh": "蔚山",
+   "tw": "蔚山"
+  },
+  "sejong": {
+   "en": "Sejong",
+   "ko": "세종",
+   "ja": "世宗",
+   "zh": "世宗",
+   "tw": "世宗"
+  }
+ },
+ "version": "2.1"
+}
