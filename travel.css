@@ -1,0 +1,89 @@
+:root{--ink:#14231e;--soft:#55645d;--line:#d5ddd8;--bg:#fff;--tint:#eaf2ee;--green:#1f6350;--red:#c0322b;--amber:#7a4b00;--amberbg:#fff3d9}
+*,::before,::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:16px}
+body{margin:0;padding-bottom:calc(76px + env(safe-area-inset-bottom));color:var(--ink);background:var(--bg);font:17px/1.5 system-ui,-apple-system,"Apple SD Gothic Neo","Hiragino Sans","PingFang SC","PingFang TC","Noto Sans CJK KR",sans-serif;overflow-wrap:anywhere}
+:lang(ko){word-break:keep-all}
+header,main,footer{max-width:620px;margin:0 auto;padding:12px 20px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:700;color:var(--green);text-decoration:none;padding:10px 0}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+header select{width:auto;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px}
+h1{font-size:1.85rem;line-height:1.2;margin:12px 0 20px;text-wrap:balance}
+h2{font-size:1.1rem;margin:32px 0 8px}
+main:focus{outline:none}
+:focus-visible{outline:3px solid #4b9bea;outline-offset:2px}
+label{display:block;margin:12px 0}
+label>span{display:block;font-size:.95rem;color:var(--soft);margin-bottom:4px}
+input:not([type=checkbox]){width:100%;min-height:50px;padding:0 14px;border:1px solid #82908a;border-radius:10px;background:var(--bg)}
+.check{display:flex;gap:10px;align-items:center;min-height:44px}
+.check input{width:22px;height:22px;flex:none;accent-color:var(--green)}
+.check span{margin:0;color:var(--ink);font-size:1rem}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;padding:10px 16px;margin:8px 0;border:1px solid var(--green);border-radius:10px;background:var(--bg);color:var(--green);font-weight:600;text-align:center;text-decoration:none}
+.btn.main{background:var(--green);color:#fff}
+.btn.sos{background:var(--red);border-color:var(--red);color:#fff}
+.btn[aria-disabled=true]{opacity:.45}
+.small{font-size:.92rem;color:var(--soft);margin:6px 0}
+.small a{color:var(--green)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{display:inline-flex;align-items:center;min-height:44px;padding:4px 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);text-decoration:none}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+/* 여정은 지하철 노선처럼 한 줄로 잇는다 */
+.line{list-style:none;margin:28px 0 0;padding:0}
+.line li{position:relative;margin:0}
+.line li::before{content:"";position:absolute;left:13px;top:0;bottom:0;width:6px;background:var(--green)}
+.line li:first-child::before{top:50%}
+.line li:last-child::before{bottom:50%}
+.stop{position:relative;display:flex;align-items:center;gap:18px;min-height:76px;padding:10px 8px 10px 0;color:var(--ink);text-decoration:none;border-radius:10px}
+.stop::before{content:"";flex:none;width:32px;height:32px;border:6px solid var(--green);border-radius:50%;background:var(--bg)}
+.stop.help::before{border-color:var(--red)}
+.stop b{display:block;font-size:1.2rem;line-height:1.3}
+.stop span span{color:var(--soft);font-size:.95rem}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:600;text-decoration:none}
+details{border-top:1px solid var(--line)}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:62px;padding:10px 0;font-size:1.1rem;font-weight:600;cursor:pointer;list-style:none}
+summary:focus-visible{outline-offset:-3px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font-size:1.5rem;font-weight:400;color:var(--green)}
+details[open]>summary::after{content:"–"}
+.body{padding:0 0 22px}
+ol{margin:0 0 12px;padding-left:1.4em}
+li p{margin:0}
+.body ol li{margin:0 0 8px}
+.un{margin:12px 0;padding:10px 14px;border-radius:10px;background:var(--amberbg);color:var(--amber);font-size:.95rem}
+.box{margin:20px 0 0;padding:16px;border-radius:14px;background:var(--tint)}
+.box p{margin:0 0 4px}
+.step{margin:20px 0 0;font-weight:700}
+.big{font-size:2rem;font-weight:700;margin:4px 0;font-variant-numeric:tabular-nums}
+footer{font-size:.9rem;color:var(--soft)}
+#sos{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+#sos a{flex:1;max-width:196px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:56px;border-radius:10px;background:var(--tint);color:var(--ink);text-decoration:none;font-size:.8rem;line-height:1.25;text-align:center}
+#sos b{font-size:1.15rem}
+#sos a.red{background:var(--red);color:#fff}
+dialog{overflow-y:auto;width:min(620px,100%);max-width:100%;height:100dvh;max-height:100dvh;margin:0 auto;padding:28px 24px;border:0;background:#fff;color:#000}
+dialog[open]{display:flex;flex-direction:column}
+#card-ko{margin:auto 0 0;font-size:clamp(1.9rem,8vw,2.8rem);line-height:1.4;font-weight:700;white-space:pre-line}
+#card-my{margin:20px 0 auto;color:var(--soft);white-space:pre-line}
+#card-close{position:sticky;bottom:0;box-shadow:0 28px 0 #fff;flex:none;margin-top:20px;min-height:54px;border:1px solid var(--ink);border-radius:10px;background:#fff;font-weight:600}
+select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;border-radius:10px;background:var(--bg)}
+.found{list-style:none;margin:8px 0;padding:0}
+.found li{padding:14px 0;border-top:1px solid var(--line)}
+.found p{margin:2px 0}
+
+.unit{display:inline-block;margin-left:8px;padding:0 8px;border-radius:6px;background:var(--amberbg);color:var(--amber);font-size:.9rem;font-weight:600}
+.long #card-ko{font-size:clamp(1.35rem,6.4vw,2.2rem)}
+.addr{white-space:pre-line;font-weight:600}
+/* 한국 전화번호나 카드 없이 되는지 */
+.passlink{display:block;padding:16px 18px;border-radius:14px;background:var(--green);color:#fff;text-decoration:none}
+.passlink b{display:block;font-size:1.2rem;line-height:1.3}
+.passlink span{font-size:.95rem}
+.grade{display:inline-block;padding:2px 14px;border-radius:8px;background:var(--tint);color:var(--green)}
+.grade.way{background:var(--amberbg);color:var(--amber)}
+.grade.no{background:#fdeaea;color:#a11d1d}
+.pass h3{font-size:1.1rem;margin:0}
+.pass .facts{font-weight:600;font-size:.95rem}
+.pass .chip{margin-top:8px}
+#net{max-width:580px;margin:0 auto 4px}
+@media(max-width:620px){#net{margin:0 20px 4px}}

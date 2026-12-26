@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Korea Universe</title>
+<meta name="description" content="Free help for visitors to Korea: arrival, transport, food cards, emergencies, and what works without a Korean phone or card. English, 日本語, 简体中文, 繁體中文, 한국어.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="travel.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#">Korea Universe</a>
+  <select id="lang" aria-label="Language">
+    <option value="en">English</option>
+    <option value="ja">日本語</option>
+    <option value="zh">简体中文</option>
+    <option value="tw">繁體中文</option>
+    <option value="ko">한국어</option>
+  </select>
+</header>
+<main id="main" tabindex="-1"></main>
+<footer id="foot"></footer>
+<nav id="sos"></nav>
+<dialog id="card"><p id="card-ko" lang="ko"></p><p id="card-my"></p><button type="button" id="card-close"></button></dialog>
+<script src="travel.js"></script>
+</body>
+</html>
