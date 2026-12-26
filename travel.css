@@ -82,8 +82,8 @@ select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;b
 .grade{display:inline-block;padding:2px 14px;border-radius:8px;background:var(--tint);color:var(--green)}
 .grade.way{background:var(--amberbg);color:var(--amber)}
 .grade.no{background:#fdeaea;color:#a11d1d}
-.pass h3{font-size:1.1rem;margin:0}
-.pass .facts{font-weight:600;font-size:.95rem}
-.pass .chip{margin-top:8px}
+.pass .grade{display:table;margin-top:4px;font-size:.85rem}
+.pass .facts{font-weight:600;font-size:.95rem;margin:0 0 8px}
+.pass .body p{margin-top:0}
 #net{max-width:580px;margin:0 auto 4px}
 @media(max-width:620px){#net{margin:0 20px 4px}}

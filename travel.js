@@ -226,23 +226,24 @@ function home() {
   const pass = a('passlink', '#pass', ''); pass.append(el('b', null, U('passt')), el('span', null, U('passs')));
   return [el('h1', null, U('title')), pass, line, el('h2', null, U('where')), TOOL.place(), mine];
 }
-// 한국 전화번호나 카드 없이 되는지 알려 준다. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다
-const passView = () => lazy(['pass'], (box, P) => {
+// 막히는 순간 30가지. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다. id를 주면 그 답을 펼친다
+const passView = id => lazy(['pass'], (box, P) => {
   const W = k => T(P.ui[k]);
   box.append(el('h1', null, W('title')), el('p', 'small', W('note')));
   if (today() > P.recheckBy) box.append(el('p', 'un', U('stale')));
-  for (const g of ['ok', 'way', 'no']) {
-    const ul = el('ul', 'found pass ' + g);
-    ul.append(...P.items.filter(x => x.g === g).map(x => {
-      const li = el('li'), src = el('p', 'small', U('sources') + ': ');
-      x.src.forEach(([k, n, u], i) => src.append(i ? ', ' : '', a('', u, n, true), ` (${W(k)})`));
-      li.append(el('h3', null, T(x.t)), el('p', 'facts', `${W('ph')}: ${W('ph_' + x.ph)} · ${W('card')}: ${W('card_' + x.card)}`), el('p', null, T(x.s)));
-      if (x.url) li.append(a('chip', x.url, `${W('open')}: ${new URL(x.url).hostname.replace('www.', '')}`, true));
-      li.append(src); return li;
-    }));
-    box.append(el('h2', 'grade ' + g, W(g)), ul);
-  }
-  box.append(el('p', 'small', `${U('checked')}`));
+  for (const c of ['move', 'pay', 'eat', 'more']) box.append(el('h2', null, W('c_' + c)), ...P.items.filter(x => x.c === c).map(x => {
+    const d = el('details', 'pass'), h = el('summary'), t = el('span'), b = el('div', 'body'), src = el('p', 'small', U('sources') + ': ');
+    d.id = 'pass-' + x.id; t.append(el('span', null, T(x.t)), el('span', 'grade ' + x.g, W(x.g))); h.append(t);
+    const facts = [x.ph && `${W('ph')}: ${W('ph_' + x.ph)}`, x.card && `${W('card')}: ${W('card_' + x.card)}`].filter(Boolean).join(' · ');
+    if (facts) b.append(el('p', 'facts', facts));
+    b.append(el('p', null, T(x.s)));
+    if (x.go) b.append(a('btn main', '#' + x.go, W('go')));
+    if (x.url) b.append(a('btn', x.url, `${W('open')}: ${new URL(x.url).hostname.replace('www.', '')}`, true));
+    x.src.forEach(([k, n, u], i) => src.append(i ? ', ' : '', a('', u, n, true), ` (${W(k)})`));
+    b.append(src); d.append(h, b); return d;
+  }));
+  box.append(el('p', 'small', U('checked')), a('btn', P.feedback, W('fb'), true), el('p', 'small', W('fbnote')));
+  const one = id && $('pass-' + id); if (one) { one.open = true; one.scrollIntoView({ block: 'start' }); }
 });
 function sosBar() {
   $('sos').setAttribute('aria-label', T(SAFE.emer));
@@ -268,7 +269,7 @@ function render(focus) {
   document.documentElement.lang = HTML_LANG[lang]; $('lang').value = lang; netNote();
   sosBar();
   document.title = (g ? T(g.name) + ' · ' : '') + 'Korea Universe';
-  if (gid === 'pass') m.replaceChildren(a('back', '#', '← ' + U('back')), passView());
+  if (gid === 'pass') m.replaceChildren(a('back', '#', '← ' + U('back')), passView(tid));
   else if (g) { m.replaceChildren(a('back', '#', '← ' + U('back')), el('h1', null, T(g.name)), ...g.tasks.map(t => task(g, t, t.id === tid))); } else m.replaceChildren(...home());
   if (focus) { const d = g && tid && $(`${gid}-${tid}`); if (d) { d.scrollIntoView({ block: 'start' }); d.firstChild.focus({ preventScroll: true }); } else { scrollTo(0, 0); m.focus({ preventScroll: true }); } }
 }
