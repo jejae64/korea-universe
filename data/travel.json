@@ -3655,6 +3655,55 @@
    "ja": "話せません。助けて",
    "zh": "我不能说话,请帮忙",
    "tw": "我不能說話,請幫忙"
+  },
+  "inst": {
+   "en": "Put this on your phone or computer",
+   "ko": "휴대전화나 컴퓨터에 설치하기",
+   "ja": "スマートフォンやパソコンに入れる",
+   "zh": "安装到手机或电脑",
+   "tw": "安裝到手機或電腦"
+  },
+  "instgo": {
+   "en": "Install",
+   "ko": "설치하기",
+   "ja": "インストール",
+   "zh": "安装",
+   "tw": "安裝"
+  },
+  "instwhy": {
+   "en": "Free. It opens like an app, even without internet.",
+   "ko": "무료입니다. 앱처럼 열리고 인터넷이 없어도 됩니다.",
+   "ja": "無料です。アプリのように開き、インターネットがなくても使えます。",
+   "zh": "免费。像应用一样打开,没有网络也能用。",
+   "tw": "免費。像應用程式一樣開啟,沒有網路也能用。"
+  },
+  "inst_ios": {
+   "en": "Tap Share, then “Add to Home Screen”.",
+   "ko": "공유를 누르고 “홈 화면에 추가”를 고르세요.",
+   "ja": "「共有」を押し、「ホーム画面に追加」を選びます。",
+   "zh": "点“分享”,再选“添加到主屏幕”。",
+   "tw": "點「分享」,再選「加入主畫面」。"
+  },
+  "inst_android": {
+   "en": "Open the browser menu (⋮), then tap “Install app” or “Add to Home screen”.",
+   "ko": "브라우저 메뉴(⋮)에서 “앱 설치”나 “홈 화면에 추가”를 고르세요.",
+   "ja": "ブラウザのメニュー(⋮)で「アプリをインストール」か「ホーム画面に追加」を選びます。",
+   "zh": "打开浏览器菜单(⋮),选“安装应用”或“添加到主屏幕”。",
+   "tw": "開啟瀏覽器選單(⋮),選「安裝應用程式」或「加到主畫面」。"
+  },
+  "inst_mac": {
+   "en": "Safari (macOS 14 or later): open the File menu, then “Add to Dock”.",
+   "ko": "사파리(맥OS 14부터): 파일 메뉴에서 “Dock에 추가”를 고르세요.",
+   "ja": "Safari(macOS 14以降): 「ファイル」メニューで「Dockに追加」を選びます。",
+   "zh": "Safari(macOS 14或更高版本):在“文件”菜单中选“添加到程序坞”。",
+   "tw": "Safari(macOS 14或以上版本):在「檔案」選單中選「加入Dock」。"
+  },
+  "inst_pc": {
+   "en": "Chrome or Edge: press the install icon at the right end of the address bar.",
+   "ko": "크롬이나 엣지: 주소창 오른쪽 끝의 설치 아이콘을 누르세요.",
+   "ja": "ChromeかEdge: アドレスバーの右端にあるインストールのアイコンを押します。",
+   "zh": "Chrome或Edge:点地址栏右端的安装图标。",
+   "tw": "Chrome或Edge:點網址列右端的安裝圖示。"
   }
  },
  "recheckBy": "2027-01-02",
@@ -3994,5 +4043,5 @@
    "tw": "世宗"
   }
  },
- "version": "3.1"
+ "version": "3.2"
 }
