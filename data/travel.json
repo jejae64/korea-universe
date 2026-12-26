@@ -3384,11 +3384,11 @@
    "tw": "按機場3小時計算,退稅另加1小時。請以航空公司通知為準。"
   },
   "foot": {
-   "en": "Free to use. We do not book, take payment or track you.",
-   "ko": "무료입니다. 예약이나 결제를 대신하지 않고 위치를 추적하지 않습니다.",
-   "ja": "無料です。予約・決済の代行や位置追跡はしません。",
-   "zh": "免费使用。我们不代订、不收款、不追踪位置。",
-   "tw": "免費使用。我們不代訂、不收款、不追蹤位置。"
+   "en": "Free to use. We do not book or take payment. We count visits and cards shown with GoatCounter, without names or cookies: only country, language, device type and the site you came from. We never collect your hotel, searches or food choices.",
+   "ko": "무료입니다. 예약이나 결제를 대신하지 않습니다. 방문 수와 카드를 띄운 횟수만 GoatCounter로 셉니다. 이름이나 쿠키 없이 나라, 언어, 기기 종류, 어디서 왔는지만 봅니다. 숙소, 검색어, 고른 음식은 모으지 않습니다.",
+   "ja": "無料です。予約・決済の代行はしません。訪問数とカードの表示回数だけをGoatCounterで数えます。名前やクッキーは使わず、国、言語、端末の種類、どのサイトから来たかだけです。宿、検索語、選んだ食べ物は集めません。",
+   "zh": "免费使用。我们不代订、不收款。我们只用GoatCounter统计访问次数和卡片显示次数,不使用姓名或Cookie,只看国家、语言、设备类型和来源网站。不收集您的住处、搜索词或所选食物。",
+   "tw": "免費使用。我們不代訂、不收款。我們只用GoatCounter統計造訪次數和卡片顯示次數,不使用姓名或Cookie,只看國家、語言、裝置類型和來源網站。不收集您的住處、搜尋詞或所選食物。"
   },
   "fail": {
    "en": "Could not load. For help call 1330, in an emergency 119.",
@@ -4085,5 +4085,5 @@
    "tw": "世宗"
   }
  },
- "version": "3.4"
+ "version": "3.5"
 }
