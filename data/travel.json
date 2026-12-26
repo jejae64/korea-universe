@@ -2995,8 +2995,8 @@
  "ui": {
   "offline": {"en": "No internet. This is the copy saved on your phone. Maps and links will not open.", "ko": "인터넷이 없습니다. 이 기기에 저장해 둔 내용입니다. 지도와 바깥 링크는 열리지 않습니다.", "ja": "インターネットに接続していません。端末に保存した内容です。地図と外部リンクは開きません。", "zh": "没有网络。这是保存在您手机上的内容。地图和外部链接无法打开。", "tw": "沒有網路。這是儲存在您手機上的內容。地圖和外部連結無法開啟。"},
   "kept": {"en": "Saved on this phone. It opens without internet.", "ko": "이 기기에 저장했습니다. 인터넷이 없어도 열립니다.", "ja": "この端末に保存しました。インターネットがなくても開きます。", "zh": "已保存在此手机上,没有网络也能打开。", "tw": "已儲存在此手機上,沒有網路也能開啟。"},
-  "passt": {"en": "No Korean phone or card?", "ko": "한국 전화번호나 카드가 없나요?", "ja": "韓国の電話番号やカードがない?", "zh": "没有韩国手机号或银行卡?", "tw": "沒有韓國手機號碼或信用卡?"},
-  "passs": {"en": "See what works, and what to do if it does not", "ko": "되는 것과, 안 될 때 할 일을 봅니다", "ja": "使えるものと、使えないときの方法", "zh": "看看哪些能用,不能用时怎么办", "tw": "看看哪些能用,不能用時怎麼辦"},
+  "passt": {"en": "Stuck? 30 quick answers", "ko": "막혔나요? 30가지 바로 답", "ja": "困った? 30の答え", "zh": "遇到困难?30个解答", "tw": "遇到困難?30個解答"},
+  "passs": {"en": "No Korean phone or card, sold-out trains, closed days", "ko": "한국 번호나 카드가 없을 때, 매진, 쉬는 날", "ja": "韓国の番号やカードがない、満席、休みの日", "zh": "没有韩国号码或银行卡、车票售罄、休息日", "tw": "沒有韓國號碼或卡片、車票售罄、休息日"},
   "title": {
    "en": "What do you want to do now?",
    "ko": "지금 무엇을 하고 싶으세요?",
@@ -3895,5 +3895,5 @@
    "tw": "世宗"
   }
  },
- "version": "2.1"
+ "version": "3.0"
 }
