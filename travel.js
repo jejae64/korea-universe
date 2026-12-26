@@ -297,12 +297,17 @@ const passView = id => lazy(['pass'], (box, P) => {
   box.append(el('p', 'small', U('checked')), a('btn', P.feedback, W('fb'), true), el('p', 'small', W('fbnote')));
   const one = id && $('pass-' + id); if (one) { one.open = true; one.scrollIntoView({ block: 'start' }); }
 });
+// 크롬 같은 브라우저의 자동 번역이 우리 글을 다시 번역해 망가뜨리지 않게 한다. 영어 화면만 다른 언어로 번역할 수 있게 둔다
+function guard() {
+  const r = document.documentElement, no = lang !== 'en'; r.lang = HTML_LANG[lang]; r.translate = !no; r.classList.toggle('notranslate', no);
+  let m = document.querySelector('meta[name="google"]'); if (no && !m) { m = document.createElement('meta'); m.name = 'google'; m.content = 'notranslate'; document.head.append(m); } if (!no) m?.remove();
+}
 function sosBar() {
   $('sos').setAttribute('aria-label', T(SAFE.emer));
   $('sos').replaceChildren(...[['119', 'n119', 'red'], ['112', 'n112', 'red'], ['1330', 'n1330', '']].map(([n, k, c]) => { const x = a(c, 'tel:' + n); x.append(el('b', null, n), el('span', null, T(SAFE[k]))); return x; }));
 }
 function failed() {
-  document.documentElement.lang = HTML_LANG[lang]; $('lang').value = lang; sosBar();
+  guard(); $('lang').value = lang; sosBar();
   $('main').replaceChildren(el('h1', null, 'Korea Universe'), el('p', null, T(SAFE.fail)));
 }
 // 인터넷이 없으면 저장해 둔 내용이라고 알린다. 저장이 끝난 기기에서는 그 사실을 맨 아래에 적는다
@@ -318,7 +323,7 @@ if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').ca
 function render(focus) {
   if (!D) { if (broken) failed(); return; }
   const [gid, tid] = location.hash.slice(1).split('/'), g = D.groups.find(x => x.id === gid), m = $('main');
-  document.documentElement.lang = HTML_LANG[lang]; $('lang').value = lang; netNote();
+  guard(); $('lang').value = lang; netNote();
   sosBar();
   document.title = (g ? T(g.name) + ' · ' : '') + 'Korea Universe';
   if (gid === 'pass') m.replaceChildren(a('back', '#', '← ' + U('back')), passView(tid));
@@ -334,6 +339,7 @@ addEventListener('pageshow', e => { const l = store.get('lang'); if (e.persisted
 const asked = new URLSearchParams(location.search).get('lang'), want = LANGS.includes(asked) ? asked : store.get('lang'), nl = navigator.language || 'en';
 const auto = /^zh/i.test(nl) ? (/hant|tw|hk|mo/i.test(nl) ? 'tw' : 'zh') : nl.slice(0, 2);
 lang = LANGS.includes(want) ? want : LANGS.includes(auto) ? auto : 'en';
+guard();
 fetch('data/travel.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   D = d;
   if (LANGS.includes(asked) && store.set('lang', asked)) history.replaceState(null, '', location.pathname + location.hash); // 주소에 남은 옛 언어가 다음 선택을 덮지 않게 한다

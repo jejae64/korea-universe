@@ -244,9 +244,14 @@ function renderReview() {
   box.replaceChildren(...section('조사 사례 14개', items, '과거 후기의 상황이며 현재 운영 정보로 쓰지 않습니다. 버튼을 누르면 현재 자료로 판정합니다.'));
 }
 const SOS = [['119', 'red', { en: 'Ambulance, fire', ko: '구급차, 소방', ja: '救急・消防', zh: '急救、消防', tw: '急救、消防' }], ['112', 'red', { en: 'Police', ko: '경찰', ja: '警察', zh: '警察', tw: '警察' }], ['1330', '', { en: 'Travel help', ko: '관광 안내', ja: '観光案内', zh: '旅游咨询', tw: '旅遊諮詢' }]], SOS_NAME = { en: 'Emergency', ko: '긴급', ja: '緊急', zh: '紧急', tw: '緊急' };
+// 크롬 같은 브라우저의 자동 번역이 우리 글을 다시 번역해 망가뜨리지 않게 한다. 영어 화면만 다른 언어로 번역할 수 있게 둔다
+function guard() {
+  const r = document.documentElement, no = lang !== 'en'; r.lang = HTML_LANG[lang]; r.translate = !no; r.classList.toggle('notranslate', no);
+  let m = document.querySelector('meta[name="google"]'); if (no && !m) { m = document.createElement('meta'); m.name = 'google'; m.content = 'notranslate'; document.head.append(m); } if (!no) m?.remove();
+}
 function applyLang() {
   const t = T[lang];
-  document.documentElement.lang = HTML_LANG[lang];
+  guard();
   document.querySelector('.home').href = `index.html?lang=${lang}#see/open`;
   document.querySelectorAll('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   $('sos').setAttribute('aria-label', SOS_NAME[lang]);
