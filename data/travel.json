@@ -1478,6 +1478,13 @@
        "tw": "許多商店可當場退稅:每次低於100萬韓元,全程累計不超過500萬韓元。已當場退稅的無需在機場再辦理。"
       },
       {
+       "en": "Refunded at a downtown desk or machine? You are not finished. Keep the slip and the goods, and get customs confirmation at the airport before you fly. If you skip it, you may have to pay the refund back.",
+       "ko": "시내 창구나 기계에서 환급받았다면 아직 끝난 것이 아닙니다. 전표와 물건을 가지고 있다가 출국 전에 공항에서 세관 확인을 받으세요. 빠뜨리면 환급받은 돈을 도로 내야 할 수 있습니다.",
+       "ja": "市内の窓口や機械で還付を受けた場合は、まだ終わりではありません。伝票と商品を保管し、出国前に空港で税関の確認を受けてください。受けないと、還付金の返還を求められることがあります。",
+       "zh": "在市内柜台或机器退税后,手续还没有结束。请保留退税单和商品,出境前在机场办理海关确认。如未办理,可能需要退还已退的税款。",
+       "tw": "在市內櫃檯或機器退稅後,手續還沒有結束。請保留退稅單和商品,出境前在機場辦理海關確認。如未辦理,可能需要退還已退的稅款。"
+      },
+      {
        "en": "Otherwise, keep the refund slip. Do not open or use the goods. Leave Korea within 3 months.",
        "ko": "아니면 환급 전표를 받아 두세요. 물건은 뜯거나 쓰지 말고, 3개월 안에 출국해야 합니다.",
        "ja": "それ以外は還付伝票を保管。商品は開封・使用せず、3か月以内に出国してください。",
@@ -2322,11 +2329,11 @@
      },
      "s": [
       {
-       "en": "Did the shop already take the tax off? Then there is nothing to do for that purchase.",
-       "ko": "가게에서 이미 세금을 빼 주었다면 그 물건은 할 일이 없습니다.",
-       "ja": "店ですでに税金分が引かれていれば、その商品の手続きは不要です。",
-       "zh": "如果商店已当场退税,该商品无需再办理。",
-       "tw": "如果商店已當場退稅,該商品無需再辦理。"
+       "en": "Did the shop take the tax off as you paid? Then there is nothing to do for that purchase. If you were refunded at a downtown desk or machine, you still need the steps below.",
+       "ko": "가게에서 계산할 때 세금을 빼 주었다면 그 물건은 할 일이 없습니다. 시내 창구나 기계에서 환급받았다면 아래 순서를 꼭 거쳐야 합니다.",
+       "ja": "店で支払うときに税金分が引かれていれば、その商品の手続きは不要です。市内の窓口や機械で還付を受けた場合は、下の手続きが必要です。",
+       "zh": "如果商店在付款时已直接扣税,该商品无需再办理。如果是在市内柜台或机器退的税,仍需办理以下手续。",
+       "tw": "如果商店在付款時已直接扣稅,該商品無需再辦理。如果是在市內櫃檯或機器退的稅,仍需辦理以下手續。"
       },
       {
        "en": "Goods in your carry-on: check in, then take your passport, slips and goods to the refund machine in the departure hall.",
@@ -2960,7 +2967,7 @@
   {
    "ko": "콩",
    "t": {
-    "en": "Soy",
+    "en": "Soybeans",
     "ko": "콩",
     "ja": "大豆",
     "zh": "大豆",
@@ -4085,5 +4092,5 @@
    "tw": "世宗"
   }
  },
- "version": "3.5"
+ "version": "3.6"
 }
