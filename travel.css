@@ -107,3 +107,7 @@ select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;b
 .part{margin-top:40px}
 .line{margin-top:8px}
 :lang(ja) .lead,:lang(ja) .face span{word-break:auto-phrase}
+.stick{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));box-shadow:0 0 0 8px var(--bg)}
+.face{margin-bottom:12px}
+.passlink{margin-bottom:28px}
+.body ol{margin-top:18px}

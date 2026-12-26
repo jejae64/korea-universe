@@ -160,7 +160,9 @@ const TOOL = {
     const sync = () => { bs.forEach((b, k) => b.setAttribute('aria-pressed', on.has(k))); all.setAttribute('aria-pressed', VEGAN.every(k => on.has(k))); msg.textContent = ''; };
     sync(); chips.append(...bs);
     const [l, al] = tick(U('allergy')), [l2, kid] = tick(U('child')), pre2 = el('div', 'chips'); pre2.append(all);
-    box.append(pre2, chips, l, l2, button('btn main', U('show'), () => {
+    al.checked = location.hash.split('/')[2] === 'allergy'; // 알레르기 카드로 들어왔으면 미리 표시한다. 채식을 고르면 푼다
+    all.addEventListener('click', () => { al.checked = false; });
+    box.append(l, pre2, chips, l2, button('btn main stick', U('show'), () => {
       if (!on.size) return void (msg.textContent = U('pick'));
       const has = ko => on.has(at(ko)), p = [...on].sort((x, y) => x - y).map(k => D.avoid[k]);
       const who = al.checked ? (kid.checked ? '제 아이의 알레르기입니다. 먹으면 위험합니다.' : '알레르기가 있어요. 먹으면 위험합니다.') : kid.checked ? '제 아이는 이것을 먹지 못합니다.' : VEGAN.every(k => on.has(k)) ? '저는 채식을 합니다. 이것을 먹지 못합니다.' : '저는 이것을 먹지 못합니다.';
@@ -169,7 +171,7 @@ const TOOL = {
       if (has('밀')) ask.push('간장, 고추장, 튀김가루에 밀이 들어 있나요?');
       if (has('생선')) ask.push('멸치 국물이나 액젓을 쓰나요?');
       if (al.checked) ask.push('같은 도구로 조리하나요?');
-      show(`${who}\n\n${p.map(x => x.ko).join(', ')}\n\n${ask.join('\n')}`, [kid.checked && U('child'), al.checked && U('allergy')].filter(Boolean).map(x => x + '. ').join('') + '✕ ' + p.map(x => T(x.t)).join(', '));
+      show(`${who}\n\n${p.map(x => x.ko).join(', ')}\n\n${ask.join('\n')}`, [kid.checked && U('child'), al.checked && U('allergy')].filter(Boolean).map(x => x + '. ').join('') + '✕ ' + p.map(x => T(x.t)).join(', ') + '\n\n' + U('unclear'));
     }), msg);
     return box;
   },
@@ -209,7 +211,7 @@ function action(x) {
 function task(g, t, open) {
   const d = el('details'), b = el('div', 'body'), ol = el('ol'); d.id = `${g.id}-${t.id}`; d.open = open;
   ol.append(...t.s.filter(s => (!s.until || today() <= s.until) && (!s.from || today() >= s.from)).map(s => el('li', null, T(s))));
-  const tools = t.a.map(x => x.type === 'tool' && ['hotels', 'prices'].includes(x.n) ? [x, el('div')] : [x, action(x)]); b.append(ol, ...tools.map(x => x[1]));
+  const tools = t.a.map(x => x.type === 'tool' && ['hotels', 'prices'].includes(x.n) ? [x, el('div')] : [x, action(x)]); const first = tools.filter((_, i) => t.lead?.includes(i)), rest = tools.filter((_, i) => !t.lead?.includes(i)); b.append(...first.map(x => x[1]), ol, ...rest.map(x => x[1]));
   const wake = () => tools.forEach(([x, e]) => { if (d.open && x.type === 'tool' && e.isConnected && !e.firstChild) e.append(action(x)); });
   d.ontoggle = wake;
   if (t.un) b.append(el('p', 'un', `${U('unk')}: ${T(t.un)}`));
@@ -250,7 +252,7 @@ function finder() {
   i.oninput = draw; box.onsubmit = e => { e.preventDefault(); out.querySelector('a')?.focus(); }; box.append(l, out); return box;
 }
 // 첫 화면의 얼굴. 직원이 보게 될 한국어를 그대로 보여 주고, 누르면 카드를 만드는 곳으로 간다
-const FACE = [['eat/avoid', '알레르기가 있어요', 'c1'], ['move/taxi', '이곳으로 가 주세요', 'c2'], ['eat/order', '혼자 왔습니다', 'c3'], ['help/silent', '도와주세요', 'c4']];
+const FACE = [['eat/avoid/allergy', '알레르기가 있어요', 'c1'], ['move/taxi', '이곳으로 가 주세요', 'c2'], ['eat/order', '혼자 왔습니다', 'c3'], ['help/silent', '도와주세요', 'c4']];
 function cards() {
   const ul = el('ul', 'face');
   ul.append(...FACE.map(([to, ko, k]) => { const li = el('li'), x = a(to === 'help/silent' ? 'urgent' : '', '#' + to), b = el('b', 'notranslate', ko); b.lang = 'ko'; b.translate = false; x.append(b); if (lang !== 'ko') x.append(el('span', null, U(k))); li.append(x); return li; }));
@@ -278,7 +280,7 @@ function home() {
   if (stay.name || stay.addr) mine.append(el('p', 'small', U('mystay')), el('p', null, stay.name || stay.addr), naver('btn', stay.addr || stay.name, U('gostay')), action({ type: 'staysay' }));
   else mine.append(a('btn', '#stay/mine', U('addstay')));
   const pass = a('passlink', '#pass', ''); pass.append(el('b', null, U('passt')), el('span', null, U('passs')));
-  return [el('h1', 'hero', U('hero')), el('p', 'lead', U('herosub')), cards(), finder(), pass, el('h2', 'part', U('trip')), line, TOOL.place(), mine, installer()];
+  return [el('h1', 'hero', U('hero')), el('p', 'lead', U('herosub')), cards(), pass, finder(), el('h2', 'part', U('trip')), line, TOOL.place(), mine, installer()];
 }
 // 막히는 순간 30가지. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다. id를 주면 그 답을 펼친다
 const passView = id => lazy(['pass'], (box, P) => {
