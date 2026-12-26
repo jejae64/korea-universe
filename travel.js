@@ -38,6 +38,9 @@ const getApp = () => { const p = el('p', 'small'); if (IOS) p.append(a('', 'http
 function field(label, value = '', attrs = {}) { const l = el('label'), i = el('input'); i.value = value; Object.assign(i, attrs); l.append(el('span', null, label), i); return [l, i]; }
 function tick(label) { const l = el('label', 'check'), i = el('input'); i.type = 'checkbox'; l.append(i, el('span', null, label)); return [l, i]; }
 
+// 못 먹는 음식 카드의 첫 문장. 알레르기가 채식보다 늘 먼저다
+const whoSays = (allergy, child, vegan) => allergy ? (child ? '제 아이의 알레르기입니다. 먹으면 위험합니다.' : '알레르기가 있어요. 먹으면 위험합니다.') : child ? '제 아이는 이것을 먹지 못합니다.' : vegan ? '저는 채식을 합니다. 이것을 먹지 못합니다.' : '저는 이것을 먹지 못합니다.';
+
 // 방문 수와 카드를 띄운 횟수만 센다(GoatCounter). 고른 음식, 숙소, 검색어, 카드 문장은 보내지 않는다.
 // 공개 주소에서만 세고, 브라우저가 거부 신호(DNT, GPC)를 보내면 세지 않는다. 실패해도 앱에는 영향이 없다
 const COUNT = 'https://korea-universe.goatcounter.com/count', INSTALLED = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
@@ -170,12 +173,11 @@ const TOOL = {
     const sync = () => { bs.forEach((b, k) => b.setAttribute('aria-pressed', on.has(k))); all.setAttribute('aria-pressed', VEGAN.every(k => on.has(k))); msg.textContent = ''; };
     sync(); chips.append(...bs);
     const [l, al] = tick(U('allergy')), [l2, kid] = tick(U('child')), pre2 = el('div', 'chips'); pre2.append(all);
-    al.checked = location.hash.split('/')[2] === 'allergy'; // 알레르기 카드로 들어왔으면 미리 표시한다. 채식을 고르면 푼다
-    all.addEventListener('click', () => { al.checked = false; });
+    al.checked = location.hash.split('/')[2] === 'allergy'; // 알레르기 카드로 들어왔으면 미리 표시한다. 여행객이 직접 끌 때만 꺼진다. 다른 단추가 끄면 위험하다
     box.append(l, pre2, chips, l2, button('btn main stick', U('show'), () => {
       if (!on.size) return void (msg.textContent = U('pick'));
       const has = ko => on.has(at(ko)), p = [...on].sort((x, y) => x - y).map(k => D.avoid[k]);
-      const who = al.checked ? (kid.checked ? '제 아이의 알레르기입니다. 먹으면 위험합니다.' : '알레르기가 있어요. 먹으면 위험합니다.') : kid.checked ? '제 아이는 이것을 먹지 못합니다.' : VEGAN.every(k => on.has(k)) ? '저는 채식을 합니다. 이것을 먹지 못합니다.' : '저는 이것을 먹지 못합니다.';
+      const who = whoSays(al.checked, kid.checked, VEGAN.every(k => on.has(k)));
       // 겉으로 보이지 않는 재료는 고른 것에 맞춰 따로 묻는다
       const ask = ['이 음식에 들어 있나요? 국물과 양념에도 들어 있나요?'];
       if (has('밀')) ask.push('간장, 고추장, 튀김가루에 밀이 들어 있나요?');
