@@ -217,6 +217,43 @@ function task(g, t, open) {
   if (t.src.length) { const p = el('p', 'small', `${U('checked')} · ${U('sources')}: `); t.src.forEach((k, i) => { const [n, u] = D.src[k]; if (i) p.append(', '); p.append(u ? a('', u, n, true) : n); }); b.append(p); }
   d.append(el('summary', null, T(t.t)), b); return d;
 }
+// 첫 화면의 찾기. 할 일과 30가지 답을 함께 찾는다. 여행객이 흔히 쓰는 다른 말은 KW에 둔다
+const KW = {
+  'move/taxi': 'uber grab cab kakao k.ride ウーバー 打车 叫车 的士 우버 카카오', 'pass/taxi': 'uber grab cab kakao ウーバー 打车 叫车 的士 우버 카카오', 'move/map': 'google maps navigation directions lost way グーグル 谷歌 구글', 'move/last': 'metro midnight 終電 末班车 末班車 막차', 'move/train': 'ktx srt korail busan 新幹線 高铁 高鐵', 'move/bus': 'coach intercity 長距離',
+  'arrive/net': 'wifi wi-fi sim esim data roaming ネット 上网 上網 流量 와이파이 유심', 'arrive/pay': 'credit card visa mastercard money currency exchange atm cash tmoney metro 両替 换钱 換錢 환전', 'arrive/city': 'arex airport train 空港 机场 機場 공항철도', 'arrive/keta': 'immigration entry 비자', 'pass/cash': 'withdraw withdrawal money 引き出し 取钱 提款 取款 출금',
+  'eat/avoid': 'allergy allergic vegan vegetarian halal gluten peanut nuts pork アレルギー ベジタリアン ハラル 过敏 過敏 素食 清真 알레르기 채식 할랄', 'eat/near': 'restaurant food hungry dinner lunch breakfast レストラン 餐厅 餐廳 맛집', 'eat/price': 'cheap budget 安い 便宜 싼', 'eat/order': 'alone solo single 一人 ひとり 혼밥',
+  'help/sick': 'ambulance hospital emergency injured fire 救急車 救护车 救護車 병원', 'help/doctor': 'hospital pharmacy medicine clinic fever 病院 薬 医院 醫院 药 藥 약국 병원', 'help/police': 'stolen theft crime 盗難 被偷 도둑', 'help/lost': 'phone wallet bag left behind lost 忘れ物 落とし物 丢 遺失 분실', 'help/passport': 'embassy 大使館 大使馆 대사관', 'help/silent': 'text deaf mute 聴覚 听障 聽障', 'help/talk': 'translate translation interpreter english papago 翻訳 翻译 翻譯 번역 통역',
+  'see/tax': 'vat duty free refund 免税 退税 退稅', 'see/open': 'closed hours holiday gyeongbokgung palace 休館 休馆 休館 휴관', 'see/links': 'luggage locker storage weather prayer wheelchair rental car ロッカー 荷物 行李 寄存 날씨 짐', 'leave/when': 'flight airport 空港 机场 機場 공항', 'leave/refund': 'vat tax 免税 退税 退稅', 'leave/left': 't-money tmoney balance refund 残高 余额 餘額 잔액'
+};
+const STOP = new Set('a an the i my me is it in on of to do does can for and or how what where when with use using work works need get have no not korea korean seoul'.split(' '));
+const grams = q => q.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean).flatMap(w => /[\u3040-\u9fff가-힣]/.test(w) ? (w.length < 3 ? [w] : [...w].slice(1).map((c, i) => w[i] + c)) : STOP.has(w) ? [] : [w.length > 3 ? w.replace(/(es|s)$/, '') : w]);
+function search(q, rows) {
+  const ws = [...new Set(grams(q))]; if (!ws.length) return [];
+  const hit = (h, w) => /[\u3040-\u9fff가-힣]/.test(w) ? h.includes(w) : new RegExp('(^|[^a-z0-9])' + w.replace(/[^a-z0-9]/g, '')).test(h);
+  return rows.map(r => { let n = 0, p = 0; for (const w of ws) { const v = hit(r.head, w) ? 4 : hit(r.body, w) ? 1 : 0; if (v) n++; p += v; } return { r, p, ok: n >= Math.ceil(ws.length / 2) }; }).filter(x => x.ok && x.p > 1).sort((x, y) => y.p - x.p).slice(0, 6).map(x => x.r);
+}
+const plain = s => s.toLowerCase().replace(/t-money/g, 't-money tmoney').replace(/wi-fi/g, 'wifi');
+const rowsOf = (tasks, items, l) => {
+  const two = o => [o[l], o.en].filter(Boolean).join(' ');
+  return [...items.map(x => ({ to: 'pass/' + x.id, t: x.q, head: plain([two(x.t), two(x.q), KW['pass/' + x.id] || ''].join(' ')), body: plain(two(x.s)) })), ...tasks.map(({ g, t }) => ({ to: g + '/' + t.id, t: t.t, head: plain([two(t.t), KW[g + '/' + t.id] || ''].join(' ')), body: plain(t.s.map(two).join(' ')) }))];
+};
+function finder() {
+  const box = el('form', 'finder'), [l, i] = field(U('findl'), '', { type: 'search', placeholder: U('find'), autocomplete: 'off', enterKeyHint: 'search' }), out = el('div'); out.setAttribute('role', 'status');
+  let rows = null;
+  const draw = async () => {
+    const q = i.value.trim(); if (!q) return out.replaceChildren();
+    if (!rows) { const P = await load('pass').catch(() => ({ items: [] })); rows = rowsOf(D.groups.flatMap(g => g.tasks.map(t => ({ g: g.id, t }))), P.items, lang); if (q !== i.value.trim()) return draw(); }
+    const got = search(q, rows); if (!got.length && !grams(q).length) return out.replaceChildren();
+    const ul = el('ul', 'hits'); ul.append(...got.map(r => { const li = el('li'); li.append(a('', '#' + r.to, T(r.t))); return li; }));
+    out.replaceChildren(got.length ? ul : el('p', 'small', U('nofind')));
+  };
+  i.oninput = draw; box.onsubmit = e => { e.preventDefault(); out.querySelector('a')?.focus(); }; box.append(l, out); return box;
+}
+function cards() {
+  const box = el('section', 'box cards'), c = el('div', 'chips');
+  c.append(a('chip', '#eat/avoid', U('c1')), a('chip', '#move/taxi', U('c2')), a('chip', '#eat/order', U('c3')), a('chip', '#help/silent', U('c4')));
+  box.append(el('h2', null, U('cards')), c); return box;
+}
 function home() {
   const line = el('ol', 'line');
   line.append(...D.groups.map(g => { const li = el('li'), s = a('stop' + (g.id === 'help' ? ' help' : ''), '#' + g.id), w = el('span'); w.append(el('b', null, T(g.name)), el('span', null, T(g.sub))); s.append(w); li.append(s); return li; }));
@@ -224,7 +261,7 @@ function home() {
   if (stay.name || stay.addr) mine.append(el('p', 'small', U('mystay')), el('p', null, stay.name || stay.addr), naver('btn', stay.addr || stay.name, U('gostay')), action({ type: 'staysay' }));
   else mine.append(a('btn', '#stay/mine', U('addstay')));
   const pass = a('passlink', '#pass', ''); pass.append(el('b', null, U('passt')), el('span', null, U('passs')));
-  return [el('h1', null, U('title')), pass, line, el('h2', null, U('where')), TOOL.place(), mine];
+  return [el('h1', null, U('title')), finder(), pass, cards(), line, el('h2', null, U('where')), TOOL.place(), mine];
 }
 // 막히는 순간 30가지. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다. id를 주면 그 답을 펼친다
 const passView = id => lazy(['pass'], (box, P) => {
@@ -259,7 +296,7 @@ function netNote() {
   if (!D) return;
   let n = $('net'); if (!n) { n = el('p', 'un'); n.id = 'net'; n.setAttribute('role', 'status'); $('main').before(n); }
   n.hidden = navigator.onLine; n.textContent = navigator.onLine ? '' : U('offline');
-  $('foot').textContent = U('foot') + (ready ? ' ' + U('kept') : '');
+  $('foot').textContent = U('foot') + (ready ? ' ' + U('kept') : '') + ' ' + U('about');
 }
 addEventListener('online', netNote); addEventListener('offline', netNote);
 if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => {}); navigator.serviceWorker.ready.then(() => { ready = true; netNote(); }).catch(() => {}); }
@@ -275,7 +312,7 @@ function render(focus) {
 }
 $('card-close').onclick = () => $('card').close();
 $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); const open = [...document.querySelectorAll('details[open]')].map(d => d.id); render(); open.forEach(id => { const d = $(id); if (d) d.open = true; }); };
-addEventListener('hashchange', () => render(true));
+addEventListener('hashchange', () => { if ($('card').open) $('card').close(); render(true); }); // 뒤로 가면 띄워 둔 카드도 닫는다
 // 뒤로 가기로 돌아오면 다른 화면에서 바꾼 언어를 따른다
 addEventListener('pageshow', e => { const l = store.get('lang'); if (e.persisted && D && LANGS.includes(l) && l !== lang) { lang = l; render(); } });
 

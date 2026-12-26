@@ -87,3 +87,8 @@ select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;b
 .pass .body p{margin-top:0}
 #net{max-width:580px;margin:0 auto 4px}
 @media(max-width:620px){#net{margin:0 20px 4px}}
+/* 첫 화면의 찾기와 카드 */
+.finder label{margin:0 0 12px}
+.hits{list-style:none;margin:0 0 16px;padding:0}
+.hits a{display:flex;align-items:center;min-height:48px;padding:8px 0;border-top:1px solid var(--line);color:var(--green);font-weight:600;text-decoration:none}
+.cards h2{margin:0 0 8px}

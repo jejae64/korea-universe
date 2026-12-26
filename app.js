@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const T = {
   en: {
     title: 'Is it open when I get there?', place: 'Place', part: 'What do you want to visit?', date: 'Visit date', time: 'Arrival time (Korea)',
-    choose: 'Choose a place', ask: 'Choose a place, date and arrival time to see the result.',
+    choose: 'Choose a place', ask: 'Choose a place, date and arrival time to see the result.', askPart: 'One more step: choose what you want to visit above.',
     status: { OPEN: 'Scheduled to be open', CHECK: 'Scheduled, but confirm on the day', LISTED: 'Hours listed, not confirmed by the operator', CLOSED: 'Closed', PARTIAL: 'Partly closed', BEFORE_OPEN: 'Not open yet at that time', TOO_LATE: 'Too late to enter', CONFLICT: 'Official sources disagree', UNKNOWN: 'Not confirmed', STALE: 'Information is out of date', INVALID: 'Check the date and time' },
     advice: { OPEN: 'This is the published schedule, not a live check.', CHECK: 'Check the official page before you leave.', LISTED: 'This comes from a tourism site only. Ask the operator before you go.', PARTIAL: 'See which part is closed below.', CONFLICT: 'Do not rely on either one. Ask the operator before you go.', UNKNOWN: 'We cannot say it is open. Check with the operator before you go.', STALE: 'Open the official page and check again before you go.' },
     why: 'Exceptions and conditions', alt: 'Alternatives', src: 'Sources', hints: 'Other information we found', hintNote: 'Not enough to say it is open.',
@@ -12,11 +12,11 @@ const T = {
     level: { operator: 'Operator', public: 'Public tourism site', reference: 'Reference only' }, checked: 'Checked', recheckBy: 'Check again by', orig: 'Original text', olang: { ko: 'Korean', en: 'English', es: 'Spanish', zh: 'Chinese' },
     week: tm => `Same time (${tm}), 7 days`, daily: 'Every day',
     map: 'Open in Google Maps', through: 'Confirmed through', loadFail: 'The data could not be loaded. Do not assume the place is open. Check the operator’s official page.',
-    foot: 'Prototype. Schedules were checked by hand on 26 December 2026 and are not live. No account, ads or location tracking.', virtual: 'VIRTUAL TEST DATA. Not real places.', days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], last: s => `Last known result: ${s}.`, weakNo: 'This comes from a tourism site, not the operator.', later: l => `${l.effect === 'closed' ? 'It closes' : 'Part of it closes'} at ${l.from} that day.`, recheck: d => `Your visit is after our next check date (${d}). Check again before you go.`, period: 'Published / applies', can: 'You can enter', cannot: 'You cannot enter'
+    foot: 'Schedules were checked by hand on 26 December 2026 and are not live. No account, ads or location tracking.', virtual: 'VIRTUAL TEST DATA. Not real places.', days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], last: s => `Last known result: ${s}.`, weakNo: 'This comes from a tourism site, not the operator.', later: l => `${l.effect === 'closed' ? 'It closes' : 'Part of it closes'} at ${l.from} that day.`, recheck: d => `Your visit is after our next check date (${d}). Check again before you go.`, period: 'Published / applies', can: 'You can enter', cannot: 'You cannot enter'
   },
   ko: {
     title: '도착할 때 열려 있을까요?', place: '장소', part: '무엇을 보러 가나요?', date: '방문일', time: '도착 시각(한국시간)',
-    choose: '장소를 고르세요', ask: '장소, 날짜, 도착 시각을 고르면 결과가 나옵니다.',
+    choose: '장소를 고르세요', ask: '장소, 날짜, 도착 시각을 고르면 결과가 나옵니다.', askPart: '하나 남았습니다. 위에서 볼 곳을 고르세요.',
     status: { OPEN: '운영 예정', CHECK: '예정돼 있으나 당일 확인 필요', LISTED: '관광 안내에만 있는 시간, 운영자 미확인', CLOSED: '운영하지 않음', PARTIAL: '일부 통제', BEFORE_OPEN: '그 시각에는 아직 열지 않음', TOO_LATE: '입장하기에 늦음', CONFLICT: '공식 안내가 서로 다름', UNKNOWN: '확인되지 않음', STALE: '정보가 오래됨', INVALID: '날짜와 시각을 확인하세요' },
     advice: { OPEN: '공개된 일정이며 실시간 확인 결과가 아닙니다.', CHECK: '출발하기 전에 공식 화면을 확인하세요.', LISTED: '공공 관광 안내에서만 찾은 시간입니다. 출발하기 전에 운영자에게 확인하세요.', PARTIAL: '통제되는 구역을 아래에서 확인하세요.', CONFLICT: '어느 쪽도 믿고 출발하지 마세요. 운영자에게 먼저 확인하세요.', UNKNOWN: '열려 있다고 말할 수 없습니다. 운영자에게 먼저 확인하세요.', STALE: '공식 화면을 열어 다시 확인하세요.' },
     why: '예외와 조건', alt: '대안', src: '출처', hints: '그 밖에 찾은 정보', hintNote: '열려 있다고 판단하기에는 부족합니다.',
@@ -25,11 +25,11 @@ const T = {
     level: { operator: '운영자', public: '공공 관광 안내', reference: '참고용' }, checked: '확인', recheckBy: '재확인 기한', orig: '원문', olang: { ko: '한국어', en: '영어', es: '스페인어', zh: '중국어' },
     week: tm => `같은 시각(${tm})으로 7일 비교`, daily: '매일',
     map: '구글 지도에서 열기', through: '확인된 기간', loadFail: '자료를 불러오지 못했습니다. 열려 있다고 생각하지 말고 운영자의 공식 화면을 확인하세요.',
-    foot: '시제품입니다. 2026년 12월 26일에 사람이 확인한 일정이며 실시간 정보가 아닙니다. 계정, 광고, 위치 추적이 없습니다.', virtual: '가상 시험 자료입니다. 실제 장소가 아닙니다.', days: ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'], last: s => `마지막으로 확인한 결과: ${s}.`, weakNo: '운영자가 아닌 관광 안내에서 찾은 내용입니다.', later: l => `이날 ${l.from}부터 ${l.effect === 'closed' ? '문을 닫습니다' : '일부를 통제합니다'}.`, recheck: d => `방문일이 재확인 기한(${d})보다 뒤입니다. 가기 전에 다시 확인하세요.`, period: '게시·적용', can: '입장 가능', cannot: '입장 불가'
+    foot: '2026년 12월 26일에 사람이 확인한 일정이며 실시간 정보가 아닙니다. 계정, 광고, 위치 추적이 없습니다.', virtual: '가상 시험 자료입니다. 실제 장소가 아닙니다.', days: ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'], last: s => `마지막으로 확인한 결과: ${s}.`, weakNo: '운영자가 아닌 관광 안내에서 찾은 내용입니다.', later: l => `이날 ${l.from}부터 ${l.effect === 'closed' ? '문을 닫습니다' : '일부를 통제합니다'}.`, recheck: d => `방문일이 재확인 기한(${d})보다 뒤입니다. 가기 전에 다시 확인하세요.`, period: '게시·적용', can: '입장 가능', cannot: '입장 불가'
   },
   ja: {
     title: '着いた時に開いていますか?', place: '場所', part: '何を見に行きますか?', date: '行く日', time: '到着時刻(韓国時間)',
-    choose: '場所を選んでください', ask: '場所、日付、到着時刻を選ぶと結果が出ます。',
+    choose: '場所を選んでください', ask: '場所、日付、到着時刻を選ぶと結果が出ます。', askPart: 'あと一つです。上で見たい所を選んでください。',
     status: { OPEN: '開いている予定です', CHECK: '予定はありますが、当日に確認してください', LISTED: '観光案内だけにある時間です。運営者には未確認', CLOSED: '休みです', PARTIAL: '一部が閉まっています', BEFORE_OPEN: 'その時刻はまだ開いていません', TOO_LATE: '入場に間に合いません', CONFLICT: '公式の案内が食い違っています', UNKNOWN: '確認できていません', STALE: '情報が古くなっています', INVALID: '日付と時刻を確認してください' },
     advice: { OPEN: '公表された予定です。今の状況を確かめたものではありません。', CHECK: '出発前に公式ページを確認してください。', LISTED: '観光サイトだけで見つけた時間です。行く前に運営者に確認してください。', PARTIAL: '閉まっている場所を下で確認してください。', CONFLICT: 'どちらも当てにせず、先に運営者に確認してください。', UNKNOWN: '開いているとは言えません。先に運営者に確認してください。', STALE: '行く前に公式ページを開いて、もう一度確認してください。' },
     why: '例外と条件', alt: '代わりの案', src: '出典', hints: 'そのほかに見つけた情報', hintNote: '開いていると判断するには足りません。',
@@ -38,11 +38,11 @@ const T = {
     level: { operator: '運営者', public: '公共の観光サイト', reference: '参考' }, checked: '確認', recheckBy: '再確認の期限', orig: '原文', olang: { ko: '韓国語', en: '英語', es: 'スペイン語', zh: '中国語' },
     week: tm => `同じ時刻(${tm})で7日間を比べる`, daily: '毎日',
     map: 'Googleマップで開く', through: '確認済みの期間', loadFail: '情報を読み込めませんでした。開いているとは考えず、運営者の公式ページを確認してください。',
-    foot: '試作品です。2026年12月26日に人が確認した予定で、リアルタイムの情報ではありません。登録、広告、位置の追跡はありません。', virtual: '仮のテスト用データです。実在の場所ではありません。', days: ['日曜日', '月曜日', '火曜日', '水曜日', '木曜日', '金曜日', '土曜日'], last: s => `最後に確認した結果: ${s}。`, weakNo: '運営者ではなく、観光サイトの情報です。', later: l => `この日は${l.from}から${l.effect === 'closed' ? '閉まります' : '一部が閉まります'}。`, recheck: d => `行く日が再確認の期限(${d})より後です。行く前にもう一度確認してください。`, period: '掲載・適用', can: '入れる', cannot: '入れない'
+    foot: '2026年12月26日に人が確認した予定で、リアルタイムの情報ではありません。登録、広告、位置の追跡はありません。', virtual: '仮のテスト用データです。実在の場所ではありません。', days: ['日曜日', '月曜日', '火曜日', '水曜日', '木曜日', '金曜日', '土曜日'], last: s => `最後に確認した結果: ${s}。`, weakNo: '運営者ではなく、観光サイトの情報です。', later: l => `この日は${l.from}から${l.effect === 'closed' ? '閉まります' : '一部が閉まります'}。`, recheck: d => `行く日が再確認の期限(${d})より後です。行く前にもう一度確認してください。`, period: '掲載・適用', can: '入れる', cannot: '入れない'
   },
   zh: {
     title: '到达时开放吗?', place: '地点', part: '想参观什么?', date: '前往日期', time: '到达时间(韩国时间)',
-    choose: '请选择地点', ask: '选择地点、日期和到达时间后显示结果。',
+    choose: '请选择地点', ask: '选择地点、日期和到达时间后显示结果。', askPart: '还差一步:请在上方选择想参观的部分。',
     status: { OPEN: '预计开放', CHECK: '有安排,但请当天确认', LISTED: '仅旅游网站列出时间,运营方未确认', CLOSED: '不开放', PARTIAL: '部分关闭', BEFORE_OPEN: '那时还没开门', TOO_LATE: '已来不及入场', CONFLICT: '官方信息不一致', UNKNOWN: '未能确认', STALE: '信息已过期', INVALID: '请检查日期和时间' },
     advice: { OPEN: '这是公布的安排,不是实时确认的结果。', CHECK: '出发前请查看官方页面。', LISTED: '这个时间只来自旅游网站。出发前请向运营方确认。', PARTIAL: '请在下方查看哪些区域关闭。', CONFLICT: '两种说法都不要轻信。请先向运营方确认。', UNKNOWN: '不能说它开放。请先向运营方确认。', STALE: '出发前请打开官方页面再次确认。' },
     why: '例外与条件', alt: '其他选择', src: '来源', hints: '找到的其他信息', hintNote: '不足以判断是否开放。',
@@ -51,11 +51,11 @@ const T = {
     level: { operator: '运营方', public: '公共旅游网站', reference: '仅供参考' }, checked: '确认于', recheckBy: '再次确认期限', orig: '原文', olang: { ko: '韩语', en: '英语', es: '西班牙语', zh: '中文' },
     week: tm => `同一时间(${tm})的7天对比`, daily: '每天',
     map: '在谷歌地图中打开', through: '已确认至', loadFail: '无法加载信息。请不要认为它开放,请查看运营方的官方页面。',
-    foot: '这是试用版。安排由人工于2026年12月26日确认,不是实时信息。无需账号,没有广告,不追踪位置。', virtual: '虚拟测试数据,并非真实地点。', days: ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'], last: s => `上次确认的结果:${s}。`, weakNo: '这来自旅游网站,不是运营方。', later: l => `当天${l.from}起${l.effect === 'closed' ? '关闭' : '部分关闭'}。`, recheck: d => `前往日期晚于再次确认期限(${d})。出发前请再次确认。`, period: '发布 / 适用', can: '可以入场', cannot: '不能入场'
+    foot: '安排由人工于2026年12月26日确认,不是实时信息。无需账号,没有广告,不追踪位置。', virtual: '虚拟测试数据,并非真实地点。', days: ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'], last: s => `上次确认的结果:${s}。`, weakNo: '这来自旅游网站,不是运营方。', later: l => `当天${l.from}起${l.effect === 'closed' ? '关闭' : '部分关闭'}。`, recheck: d => `前往日期晚于再次确认期限(${d})。出发前请再次确认。`, period: '发布 / 适用', can: '可以入场', cannot: '不能入场'
   },
   tw: {
     title: '到達時開放嗎?', place: '地點', part: '想參觀什麼?', date: '前往日期', time: '到達時間(韓國時間)',
-    choose: '請選擇地點', ask: '選擇地點、日期和到達時間後會顯示結果。',
+    choose: '請選擇地點', ask: '選擇地點、日期和到達時間後會顯示結果。', askPart: '還差一步:請在上方選擇想參觀的部分。',
     status: { OPEN: '預計開放', CHECK: '有安排,但請當天確認', LISTED: '僅旅遊網站列出時間,營運單位未確認', CLOSED: '不開放', PARTIAL: '部分關閉', BEFORE_OPEN: '那時還沒開門', TOO_LATE: '已來不及入場', CONFLICT: '官方資訊不一致', UNKNOWN: '未能確認', STALE: '資訊已過期', INVALID: '請檢查日期和時間' },
     advice: { OPEN: '這是公布的安排,不是即時確認的結果。', CHECK: '出發前請查看官方頁面。', LISTED: '這個時間只來自旅遊網站。出發前請向營運單位確認。', PARTIAL: '請在下方查看哪些區域關閉。', CONFLICT: '兩種說法都不要輕信。請先向營運單位確認。', UNKNOWN: '不能說它開放。請先向營運單位確認。', STALE: '出發前請打開官方頁面再次確認。' },
     why: '例外與條件', alt: '其他選擇', src: '來源', hints: '找到的其他資訊', hintNote: '不足以判斷是否開放。',
@@ -64,7 +64,7 @@ const T = {
     level: { operator: '營運單位', public: '公共旅遊網站', reference: '僅供參考' }, checked: '確認於', recheckBy: '再次確認期限', orig: '原文', olang: { ko: '韓語', en: '英語', es: '西班牙語', zh: '中文' },
     week: tm => `同一時間(${tm})的7天比較`, daily: '每天',
     map: '在Google地圖中開啟', through: '已確認至', loadFail: '無法載入資訊。請不要認為它開放,請查看營運單位的官方頁面。',
-    foot: '這是試用版。安排由人工於2026年12月26日確認,不是即時資訊。無需帳號,沒有廣告,不追蹤位置。', virtual: '虛擬測試資料,並非真實地點。', days: ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'], last: s => `上次確認的結果:${s}。`, weakNo: '這來自旅遊網站,不是營運單位。', later: l => `當天${l.from}起${l.effect === 'closed' ? '關閉' : '部分關閉'}。`, recheck: d => `前往日期晚於再次確認期限(${d})。出發前請再次確認。`, period: '發布 / 適用', can: '可以入場', cannot: '不能入場'
+    foot: '安排由人工於2026年12月26日確認,不是即時資訊。無需帳號,沒有廣告,不追蹤位置。', virtual: '虛擬測試資料,並非真實地點。', days: ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六'], last: s => `上次確認的結果:${s}。`, weakNo: '這來自旅遊網站,不是營運單位。', later: l => `當天${l.from}起${l.effect === 'closed' ? '關閉' : '部分關閉'}。`, recheck: d => `前往日期晚於再次確認期限(${d})。出發前請再次確認。`, period: '發布 / 適用', can: '可以入場', cannot: '不能入場'
   }
 };
 // 결과의 이유 문장. 판정은 engine.js가 하고 여기서는 말만 바꾼다. h는 시간 이유, notice는 공지 문장이 없을 때
@@ -189,7 +189,7 @@ function altItem(a) {
 }
 function render() {
   const t = T[lang], out = $('result'), f = part && fac(part), d = $('date').value, tm = $('time').value;
-  if (!f || !d || !tm) return out.replaceChildren(el('p', 'prompt', t.ask));
+  if (!f || !d || !tm) return out.replaceChildren(el('p', 'prompt', $('place').value && !f && d && tm ? t.askPart : t.ask));
   const r = Engine.evaluate(f, data.sources, d, tm, now());
   const box = el('div', 'status ' + COLOR[r.status]);
   box.dataset.status = r.status;
