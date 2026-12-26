@@ -38,8 +38,18 @@ const getApp = () => { const p = el('p', 'small'); if (IOS) p.append(a('', 'http
 function field(label, value = '', attrs = {}) { const l = el('label'), i = el('input'); i.value = value; Object.assign(i, attrs); l.append(el('span', null, label), i); return [l, i]; }
 function tick(label) { const l = el('label', 'check'), i = el('input'); i.type = 'checkbox'; l.append(i, el('span', null, label)); return [l, i]; }
 
+// 방문 수와 카드를 띄운 횟수만 센다(GoatCounter). 고른 음식, 숙소, 검색어, 카드 문장은 보내지 않는다.
+// 공개 주소에서만 세고, 브라우저가 거부 신호(DNT, GPC)를 보내면 세지 않는다. 실패해도 앱에는 영향이 없다
+const COUNT = 'https://korea-universe.goatcounter.com/count', INSTALLED = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+function tally(path, event) {
+  if (location.hostname !== 'jejae64.github.io' || navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  const q = new URLSearchParams({ p: path, rnd: Math.random().toString(36).slice(2, 8) }); if (event) q.set('e', 'true');
+  try { const from = document.referrer && new URL(document.referrer); if (!event && from && from.host !== location.host) q.set('r', from.origin); } catch { /* 주소가 이상하면 보내지 않는다 */ }
+  fetch(`${COUNT}?${q}`, { mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true, cache: 'no-store' }).catch(() => {});
+}
+
 // 긴 문장은 글자를 줄이고, 넘치면 위아래로 밀어 끝까지 읽게 한다
-function show(ko, mine) { $('card-ko').textContent = ko; $('card').classList.toggle('long', ko.length > 60); $('card-my').textContent = lang === 'ko' ? '' : mine; $('card-close').textContent = U('close'); $('card').showModal(); $('card').scrollTop = 0; }
+function show(ko, mine, kind) { $('card-ko').textContent = ko; $('card').classList.toggle('long', ko.length > 60); $('card-my').textContent = lang === 'ko' ? '' : mine; $('card-close').textContent = U('close'); $('card').showModal(); $('card').scrollTop = 0; const g = location.hash.slice(1).split('/')[0]; tally('card-' + (kind || (D.groups.some(x => x.id === g) ? g : 'home')), true); }
 const sayBtn = (ko, t) => button('btn', lang === 'ko' ? ko : T(t), () => show(ko, T(t)));
 
 // 정부 목록에서 고르는 도구. 목록은 도구를 펼칠 때만 불러온다
@@ -171,7 +181,7 @@ const TOOL = {
       if (has('밀')) ask.push('간장, 고추장, 튀김가루에 밀이 들어 있나요?');
       if (has('생선')) ask.push('멸치 국물이나 액젓을 쓰나요?');
       if (al.checked) ask.push('같은 도구로 조리하나요?');
-      show(`${who}\n\n${p.map(x => x.ko).join(', ')}\n\n${ask.join('\n')}`, [kid.checked && U('child'), al.checked && U('allergy')].filter(Boolean).map(x => x + '. ').join('') + '✕ ' + p.map(x => T(x.t)).join(', ') + '\n\n' + U('unclear'));
+      show(`${who}\n\n${p.map(x => x.ko).join(', ')}\n\n${ask.join('\n')}`, [kid.checked && U('child'), al.checked && U('allergy')].filter(Boolean).map(x => x + '. ').join('') + '✕ ' + p.map(x => T(x.t)).join(', ') + '\n\n' + U('unclear'), 'food');
     }), msg);
     return box;
   },
@@ -272,7 +282,7 @@ function installer() {
 }
 function drawInstaller() { const old = $('install'); if (!old) return; const open = old.open, next = installer(); if (next) next.open = open; old.replaceWith(next); }
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); asker = e; drawInstaller(); });
-addEventListener('appinstalled', () => { asker = null; $('install')?.remove(); });
+addEventListener('appinstalled', () => { tally('installed', true); asker = null; $('install')?.remove(); });
 function home() {
   const line = el('ol', 'line');
   line.append(...D.groups.map(g => { const li = el('li'), s = a('stop' + (g.id === 'help' ? ' help' : ''), '#' + g.id), w = el('span'); w.append(el('b', null, T(g.name)), el('span', null, T(g.sub))); s.append(w); li.append(s); return li; }));
@@ -349,4 +359,5 @@ fetch('data/travel.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw ne
   if (LANGS.includes(asked) && store.set('lang', asked)) history.replaceState(null, '', location.pathname + location.hash); // 주소에 남은 옛 언어가 다음 선택을 덮지 않게 한다
   try { const s = JSON.parse(store.get('stay')); if (s) { stay = { name: String(s.name || ''), addr: String(s.addr || '') }; if (D.regions[s.r]) { stay.r = s.r; stay.d = String(s.d || ''); area = { r: s.r, d: stay.d }; } } } catch { /* 깨진 값은 버린다 */ }
   render(!!location.hash.slice(1));
+  tally(`/${INSTALLED ? 'installed' : 'web'}/${lang}`);
 }).catch(() => { broken = true; failed(); });
