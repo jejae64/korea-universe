@@ -464,11 +464,18 @@
        "tw": "海外信用卡不能直接刷地鐵閘門或公車。請在便利商店購買T-money卡。"
       },
       {
-       "en": "Use cash to add money to T-money.",
-       "ko": "티머니 충전은 현금으로 하세요.",
-       "ja": "T-moneyのチャージは現金で。",
-       "zh": "请用现金为T-money充值。",
-       "tw": "請用現金為T-money充值。"
+       "en": "Adding money to a plastic T-money card: use cash.",
+       "ko": "플라스틱 티머니 카드는 현금으로 충전하세요.",
+       "ja": "プラスチックのT-moneyカードは現金でチャージします。",
+       "zh": "实体T-money卡请用现金充值。",
+       "tw": "實體T-money卡請用現金加值。"
+      },
+      {
+       "en": "On a phone, a foreign card works. iPhone: Mobile Tmoney takes Mastercard, Amex and UnionPay, but Visa was not included at launch. Android: use the Korea Tour Card app.",
+       "ko": "휴대전화로는 해외 카드로 충전할 수 있습니다. 아이폰은 모바일 티머니에서 마스터카드, 아멕스, 유니온페이가 되고, 비자는 시작할 때 빠졌습니다. 안드로이드는 모바일 코리아투어카드 앱을 쓰세요.",
+       "ja": "スマートフォンなら海外カードでチャージできます。iPhoneはモバイルTmoneyでMastercard、Amex、UnionPayが使え、Visaは開始時に対象外でした。AndroidはKorea Tour Cardアプリを使ってください。",
+       "zh": "用手机可以刷境外卡充值。iPhone:Mobile Tmoney支持Mastercard、Amex和银联,推出时不含Visa。安卓:请用Korea Tour Card应用。",
+       "tw": "用手機可以刷海外卡加值。iPhone:Mobile Tmoney支援Mastercard、Amex和銀聯,推出時不含Visa。Android:請用Korea Tour Card應用程式。"
       },
       {
        "en": "In Seoul, new machines on Lines 1–8 take foreign cards for single tickets and the Climate Card pass.",
@@ -501,6 +508,7 @@
      "src": [
       "kiosk",
       "tmoneyop",
+      "topupnews",
       "tmoney",
       "climate",
       "money",
@@ -2604,6 +2612,10 @@
   "tmoneyop": [
    "Tmoney",
    "https://pay.tmoney.co.kr/ncs/pct/ugd/ReadFrgnGd.dev"
+  ],
+  "topupnews": [
+   "SBS Biz, 2026-03-19",
+   "https://biz.sbs.co.kr/amp/article/20000298518"
   ]
  },
  "foods": [
@@ -2993,10 +3005,34 @@
   }
  ],
  "ui": {
-  "offline": {"en": "No internet. This is the copy saved on your phone. Maps and links will not open.", "ko": "인터넷이 없습니다. 이 기기에 저장해 둔 내용입니다. 지도와 바깥 링크는 열리지 않습니다.", "ja": "インターネットに接続していません。端末に保存した内容です。地図と外部リンクは開きません。", "zh": "没有网络。这是保存在您手机上的内容。地图和外部链接无法打开。", "tw": "沒有網路。這是儲存在您手機上的內容。地圖和外部連結無法開啟。"},
-  "kept": {"en": "Saved on this phone. It opens without internet.", "ko": "이 기기에 저장했습니다. 인터넷이 없어도 열립니다.", "ja": "この端末に保存しました。インターネットがなくても開きます。", "zh": "已保存在此手机上,没有网络也能打开。", "tw": "已儲存在此手機上,沒有網路也能開啟。"},
-  "passt": {"en": "Stuck? 30 quick answers", "ko": "막혔나요? 30가지 바로 답", "ja": "困った? 30の答え", "zh": "遇到困难?30个解答", "tw": "遇到困難?30個解答"},
-  "passs": {"en": "No Korean phone or card, sold-out trains, closed days", "ko": "한국 번호나 카드가 없을 때, 매진, 쉬는 날", "ja": "韓国の番号やカードがない、満席、休みの日", "zh": "没有韩国号码或银行卡、车票售罄、休息日", "tw": "沒有韓國號碼或卡片、車票售罄、休息日"},
+  "offline": {
+   "en": "No internet. This is the copy saved on your phone. Maps and links will not open.",
+   "ko": "인터넷이 없습니다. 이 기기에 저장해 둔 내용입니다. 지도와 바깥 링크는 열리지 않습니다.",
+   "ja": "インターネットに接続していません。端末に保存した内容です。地図と外部リンクは開きません。",
+   "zh": "没有网络。这是保存在您手机上的内容。地图和外部链接无法打开。",
+   "tw": "沒有網路。這是儲存在您手機上的內容。地圖和外部連結無法開啟。"
+  },
+  "kept": {
+   "en": "Saved on this phone. It opens without internet.",
+   "ko": "이 기기에 저장했습니다. 인터넷이 없어도 열립니다.",
+   "ja": "この端末に保存しました。インターネットがなくても開きます。",
+   "zh": "已保存在此手机上,没有网络也能打开。",
+   "tw": "已儲存在此手機上,沒有網路也能開啟。"
+  },
+  "passt": {
+   "en": "Stuck? 30 quick answers",
+   "ko": "막혔나요? 30가지 바로 답",
+   "ja": "困った? 30の答え",
+   "zh": "遇到困难?30个解答",
+   "tw": "遇到困難?30個解答"
+  },
+  "passs": {
+   "en": "No Korean phone or card, sold-out trains, closed days",
+   "ko": "한국 번호나 카드가 없을 때, 매진, 쉬는 날",
+   "ja": "韓国の番号やカードがない、満席、休みの日",
+   "zh": "没有韩国号码或银行卡、车票售罄、休息日",
+   "tw": "沒有韓國號碼或卡片、車票售罄、休息日"
+  },
   "title": {
    "en": "What do you want to do now?",
    "ko": "지금 무엇을 하고 싶으세요?",
@@ -3556,6 +3592,69 @@
    "ja": "ホテルを自分で書く",
    "zh": "自己填写酒店",
    "tw": "自己填寫飯店"
+  },
+  "about": {
+   "en": "Made in Korea by an individual. Not a government or company site.",
+   "ko": "한국의 개인이 만들었습니다. 정부나 기업의 사이트가 아닙니다.",
+   "ja": "韓国の個人が作りました。政府や企業のサイトではありません。",
+   "zh": "由韩国的个人制作,不是政府或企业网站。",
+   "tw": "由韓國的個人製作,不是政府或企業網站。"
+  },
+  "find": {
+   "en": "Search: taxi, T-money, allergy…",
+   "ko": "검색: 택시, 티머니, 알레르기…",
+   "ja": "検索: タクシー、T-money、アレルギー…",
+   "zh": "搜索:出租车、T-money、过敏…",
+   "tw": "搜尋:計程車、T-money、過敏…"
+  },
+  "findl": {
+   "en": "What do you need?",
+   "ko": "무엇이 필요하세요?",
+   "ja": "何が必要ですか?",
+   "zh": "您需要什么?",
+   "tw": "您需要什麼?"
+  },
+  "nofind": {
+   "en": "No answer here yet. Try another word, or ask 1330.",
+   "ko": "아직 답이 없습니다. 다른 말로 찾거나 1330에 물어보세요.",
+   "ja": "まだ答えがありません。別の言葉で探すか、1330に聞いてください。",
+   "zh": "暂无解答。请换个词,或咨询1330。",
+   "tw": "暫無解答。請換個詞,或諮詢1330。"
+  },
+  "cards": {
+   "en": "Show a card in Korean",
+   "ko": "한국어로 보여 주는 카드",
+   "ja": "韓国語で見せるカード",
+   "zh": "用韩语出示的卡片",
+   "tw": "用韓語出示的卡片"
+  },
+  "c1": {
+   "en": "Food I cannot eat",
+   "ko": "못 먹는 음식",
+   "ja": "食べられない物",
+   "zh": "我不能吃的食物",
+   "tw": "我不能吃的食物"
+  },
+  "c2": {
+   "en": "Take me here (taxi)",
+   "ko": "이곳으로 가 주세요(택시)",
+   "ja": "ここへ行ってください(タクシー)",
+   "zh": "请带我去这里(出租车)",
+   "tw": "請帶我去這裡(計程車)"
+  },
+  "c3": {
+   "en": "Order for one",
+   "ko": "혼자 주문하기",
+   "ja": "一人で注文",
+   "zh": "一个人点餐",
+   "tw": "一個人點餐"
+  },
+  "c4": {
+   "en": "I cannot speak. Help",
+   "ko": "말을 못 해요. 도와주세요",
+   "ja": "話せません。助けて",
+   "zh": "我不能说话,请帮忙",
+   "tw": "我不能說話,請幫忙"
   }
  },
  "recheckBy": "2027-01-02",
@@ -3895,5 +3994,5 @@
    "tw": "世宗"
   }
  },
- "version": "3.0"
+ "version": "3.1"
 }
