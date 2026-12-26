@@ -254,6 +254,21 @@ function cards() {
   c.append(a('chip', '#eat/avoid', U('c1')), a('chip', '#move/taxi', U('c2')), a('chip', '#eat/order', U('c3')), a('chip', '#help/silent', U('c4')));
   box.append(el('h2', null, U('cards')), c); return box;
 }
+// 설치 안내. 브라우저가 허락하면 단추로 바로 설치하고, 아니면 그 기기의 방법을 적는다. 이미 설치한 창에서는 보이지 않는다
+let asker = null;
+const MAC = /Macintosh/.test(UA) && !IOS, SAFARI = /Safari\//.test(UA) && !/Chrome|Chromium|Edg|OPR/.test(UA);
+const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const howto = () => IOS ? ['inst_ios'] : ANDROID ? ['inst_android'] : MAC ? (SAFARI ? ['inst_mac'] : ['inst_pc', 'inst_mac']) : ['inst_pc'];
+function installer() {
+  if (installed()) return '';
+  const d = el('details', 'install'), b = el('div', 'body'); d.id = 'install'; b.append(el('p', 'small', U('instwhy')));
+  if (asker) b.append(button('btn main', U('instgo'), async () => { const x = asker; asker = null; await x.prompt(); await x.userChoice.catch(() => {}); drawInstaller(); }));
+  else b.append(...howto().map(k => el('p', null, U(k))));
+  d.append(el('summary', null, U('inst')), b); return d;
+}
+function drawInstaller() { const old = $('install'); if (!old) return; const open = old.open, next = installer(); if (next) next.open = open; old.replaceWith(next); }
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); asker = e; drawInstaller(); });
+addEventListener('appinstalled', () => { asker = null; $('install')?.remove(); });
 function home() {
   const line = el('ol', 'line');
   line.append(...D.groups.map(g => { const li = el('li'), s = a('stop' + (g.id === 'help' ? ' help' : ''), '#' + g.id), w = el('span'); w.append(el('b', null, T(g.name)), el('span', null, T(g.sub))); s.append(w); li.append(s); return li; }));
@@ -261,7 +276,7 @@ function home() {
   if (stay.name || stay.addr) mine.append(el('p', 'small', U('mystay')), el('p', null, stay.name || stay.addr), naver('btn', stay.addr || stay.name, U('gostay')), action({ type: 'staysay' }));
   else mine.append(a('btn', '#stay/mine', U('addstay')));
   const pass = a('passlink', '#pass', ''); pass.append(el('b', null, U('passt')), el('span', null, U('passs')));
-  return [el('h1', null, U('title')), finder(), pass, cards(), line, el('h2', null, U('where')), TOOL.place(), mine];
+  return [el('h1', null, U('title')), finder(), pass, cards(), line, el('h2', null, U('where')), TOOL.place(), mine, installer()];
 }
 // 막히는 순간 30가지. 근거의 종류(공식, 언론, 민간)를 숨기지 않는다. id를 주면 그 답을 펼친다
 const passView = id => lazy(['pass'], (box, P) => {
