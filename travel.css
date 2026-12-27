@@ -111,3 +111,6 @@ select.wide{width:100%;min-height:50px;padding:0 12px;border:1px solid #82908a;b
 .face{margin-bottom:12px}
 .passlink{margin-bottom:28px}
 .body ol{margin-top:18px}
+/* 검색용 알레르기 쪽 */
+#tool{margin:4px 0 24px}
+.other{display:flex;align-items:center;min-height:44px;color:var(--green);font-weight:600}

@@ -4,6 +4,8 @@ const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const LANGS = ['en', 'ja', 'zh', 'tw', 'ko'], HTML_LANG = { en: 'en', ja: 'ja', zh: 'zh-Hans', tw: 'zh-Hant', ko: 'ko' };
 const VISIT = { en: 'https://english.visitkorea.or.kr/', ja: 'https://japanese.visitkorea.or.kr/', zh: 'https://chinese.visitkorea.or.kr/', tw: 'https://big5chinese.visitkorea.or.kr/', ko: 'https://korean.visitkorea.or.kr/' };
+// 검색용 안내 쪽(en/diet.html 등)도 이 파일을 그대로 불러 알레르기 카드만 쓴다. 카드의 문장과 경고는 여기 한 곳에만 있다
+const ROOT = new URL('.', document.currentScript.src).href, BOX = $('tool');
 const APP = 'korea-universe', UA = navigator.userAgent;
 const ANDROID = /Android/i.test(UA), IOS = /iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
 // 자료를 못 불러와도 쓸 수 있게 긴급 번호와 실패 안내는 여기에 따로 둔다. 문구는 travel.json의 ui와 같다
@@ -56,7 +58,7 @@ function show(ko, mine, kind) { $('card-ko').textContent = ko; $('card').classLi
 const sayBtn = (ko, t) => button('btn', lang === 'ko' ? ko : T(t), () => show(ko, T(t)));
 
 // 정부 목록에서 고르는 도구. 목록은 도구를 펼칠 때만 불러온다
-const cache = {}, load = n => cache[n] ||= fetch(`data/${n}.json`, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete cache[n]; throw e; });
+const cache = {}, load = n => cache[n] ||= fetch(`${ROOT}data/${n}.json`, { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).catch(e => { delete cache[n]; throw e; });
 // 외국어 이름으로도 찾게 널리 쓰는 말만 한국어로 바꾼다
 const ALIAS = [['シーラ', '신라'], ['ステイ', '스테이'], ['東横inn', '토요코인'], ['東橫inn', '토요코인'], ['东横inn', '토요코인'], ['skypark', '스카이파크'], ['four seasons', '포시즌스'], ['西面', '서면'], ['釜山', '부산'], ['首尔', '서울'], ['首爾', '서울'], ['ソウル', '서울'], ['济州', '제주'], ['濟州', '제주'], ['済州', '제주'], ['four points', '포포인츠'], ['nine tree', '나인트리'], ['best western', '베스트웨스턴'], ['holiday inn', '홀리데이'], ['toyoko inn', '토요코'], ['shilla stay', '신라스테이'], ['新罗舒泰', '신라스테이'], ['新羅舒泰', '신라스테이'], ['lotte', '롯데'], ['ロッテ', '롯데'], ['乐天', '롯데'], ['樂天', '롯데'], ['shilla', '신라'], ['新罗', '신라'], ['新羅', '신라'], ['hilton', '힐튼'], ['novotel', '노보텔'], ['ibis', '이비스'], ['mercure', '머큐어'], ['courtyard', '코트야드'], ['marriott', '메리어트'], ['hyatt', '하얏트'], ['intercontinental', '인터컨티넨탈'], ['ramada', '라마다'], ['westin', '웨스틴'], ['sheraton', '쉐라톤'], ['fairfield', '페어필드'], ['aloft', '알로프트'], ['moxy', '목시'], ['stanford', '스탠포드'], ['koreana', '코리아나'], ['president', '프레지던트'], ['plaza', '플라자'], ['grand', '그랜드'], ['ambassador', '앰배서더'], ['paradise', '파라다이스'], ['myeongdong', '명동'], ['明洞', '명동'], ['hongdae', '홍대'], ['弘大', '홍대'], ['gangnam', '강남'], ['江南', '강남'], ['mapo', '마포'], ['麻浦', '마포'], ['dongdaemun', '동대문'], ['東大門', '동대문'], ['东大门', '동대문'], ['haeundae', '해운대'], ['海云台', '해운대'], ['海雲台', '해운대'], ['seoul', '서울'], ['busan', '부산'], ['jeju', '제주'], ['stay', '스테이'], ['hotel', '호텔'], ['ホテル', '호텔'], ['酒店', '호텔'], ['飯店', '호텔']];
 const toKo = q => { const w = ALIAS.reduce((s, [x, y]) => s.split(x).join(' ' + y + ' '), q.trim().toLowerCase()).split(/\s+/).filter(x => /[가-힣]/.test(x)), own = w.filter(x => !['서울', '부산', '제주', '호텔'].includes(x)); return own.length ? own : w; };
@@ -173,7 +175,7 @@ const TOOL = {
     const sync = () => { bs.forEach((b, k) => b.setAttribute('aria-pressed', on.has(k))); all.setAttribute('aria-pressed', VEGAN.every(k => on.has(k))); msg.textContent = ''; };
     sync(); chips.append(...bs);
     const [l, al] = tick(U('allergy')), [l2, kid] = tick(U('child')), pre2 = el('div', 'chips'); pre2.append(all);
-    al.checked = location.hash.split('/')[2] === 'allergy'; // 알레르기 카드로 들어왔으면 미리 표시한다. 여행객이 직접 끌 때만 꺼진다. 다른 단추가 끄면 위험하다
+    al.checked = !!BOX || location.hash.split('/')[2] === 'allergy'; // 알레르기 카드로 들어왔으면 미리 표시한다. 여행객이 직접 끌 때만 꺼진다. 다른 단추가 끄면 위험하다
     box.append(l, pre2, chips, l2, button('btn main stick', U('show'), () => {
       if (!on.size) return void (msg.textContent = U('pick'));
       const has = ko => on.has(at(ko)), p = [...on].sort((x, y) => x - y).map(k => D.avoid[k]);
@@ -323,6 +325,7 @@ function sosBar() {
   $('sos').replaceChildren(...[['119', 'n119', 'red'], ['112', 'n112', 'red'], ['1330', 'n1330', '']].map(([n, k, c]) => { const x = a(c, 'tel:' + n); x.append(el('b', null, n), el('span', null, T(SAFE[k]))); return x; }));
 }
 function failed() {
+  if (BOX) return sosBar(); // 안내 쪽에는 앱으로 가는 단추가 남아 있다
   guard(); $('lang').value = lang; sosBar();
   $('main').replaceChildren(el('h1', null, 'Korea Universe'), el('p', null, T(SAFE.fail)));
 }
@@ -330,14 +333,16 @@ function failed() {
 let ready = false;
 function netNote() {
   if (!D) return;
+  if (BOX) { $('foot').textContent = U('foot'); return; } // 만든 사람 안내는 안내 쪽에 이미 있다
   let n = $('net'); if (!n) { n = el('p', 'un'); n.id = 'net'; n.setAttribute('role', 'status'); $('main').before(n); }
   n.hidden = navigator.onLine; n.textContent = navigator.onLine ? '' : U('offline');
   $('foot').textContent = U('foot') + (ready ? ' ' + U('kept') : '') + ' ' + U('about');
 }
 addEventListener('online', netNote); addEventListener('offline', netNote);
-if ('serviceWorker' in navigator) { navigator.serviceWorker.register('sw.js').catch(() => {}); navigator.serviceWorker.ready.then(() => { ready = true; netNote(); }).catch(() => {}); }
+if ('serviceWorker' in navigator) { navigator.serviceWorker.register(ROOT + 'sw.js').catch(() => {}); navigator.serviceWorker.ready.then(() => { ready = true; netNote(); }).catch(() => {}); }
 function render(focus) {
   if (!D) { if (broken) failed(); return; }
+  if (BOX) { guard(); netNote(); sosBar(); BOX.replaceChildren(TOOL.avoid()); return; }
   const [gid, tid] = location.hash.slice(1).split('/'), g = D.groups.find(x => x.id === gid), m = $('main');
   guard(); $('lang').value = lang; netNote();
   sosBar();
@@ -347,19 +352,19 @@ function render(focus) {
   if (focus) { const d = g && tid && $(`${gid}-${tid}`); if (d) { d.scrollIntoView({ block: 'start' }); d.firstChild.focus({ preventScroll: true }); } else { scrollTo(0, 0); m.focus({ preventScroll: true }); } }
 }
 $('card-close').onclick = () => $('card').close();
-$('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); const open = [...document.querySelectorAll('details[open]')].map(d => d.id); render(); open.forEach(id => { const d = $(id); if (d) d.open = true; }); };
-addEventListener('hashchange', () => { if ($('card').open) $('card').close(); render(true); }); // 뒤로 가면 띄워 둔 카드도 닫는다
+if (!BOX) $('lang').onchange = e => { lang = e.target.value; store.set('lang', lang); const open = [...document.querySelectorAll('details[open]')].map(d => d.id); render(); open.forEach(id => { const d = $(id); if (d) d.open = true; }); };
+if (!BOX) addEventListener('hashchange', () => { if ($('card').open) $('card').close(); render(true); }); // 뒤로 가면 띄워 둔 카드도 닫는다
 // 뒤로 가기로 돌아오면 다른 화면에서 바꾼 언어를 따른다
-addEventListener('pageshow', e => { const l = store.get('lang'); if (e.persisted && D && LANGS.includes(l) && l !== lang) { lang = l; render(); } });
+addEventListener('pageshow', e => { const l = store.get('lang'); if (e.persisted && D && !BOX && LANGS.includes(l) && l !== lang) { lang = l; render(); } });
 
 const asked = new URLSearchParams(location.search).get('lang'), want = LANGS.includes(asked) ? asked : store.get('lang'), nl = navigator.language || 'en';
 const auto = /^zh/i.test(nl) ? (/hant|tw|hk|mo/i.test(nl) ? 'tw' : 'zh') : nl.slice(0, 2);
-lang = LANGS.includes(want) ? want : LANGS.includes(auto) ? auto : 'en';
+lang = BOX ? BOX.dataset.lang : LANGS.includes(want) ? want : LANGS.includes(auto) ? auto : 'en';
 guard();
-fetch('data/travel.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
+fetch(ROOT + 'data/travel.json', { cache: 'no-store' }).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => {
   D = d;
   if (LANGS.includes(asked) && store.set('lang', asked)) history.replaceState(null, '', location.pathname + location.hash); // 주소에 남은 옛 언어가 다음 선택을 덮지 않게 한다
   try { const s = JSON.parse(store.get('stay')); if (s) { stay = { name: String(s.name || ''), addr: String(s.addr || '') }; if (D.regions[s.r]) { stay.r = s.r; stay.d = String(s.d || ''); area = { r: s.r, d: stay.d }; } } } catch { /* 깨진 값은 버린다 */ }
   render(!!location.hash.slice(1));
-  tally(`/${INSTALLED ? 'installed' : 'web'}/${lang}`);
+  tally(`/${BOX ? 'diet' : INSTALLED ? 'installed' : 'web'}/${lang}`);
 }).catch(() => { broken = true; failed(); });
